@@ -7,6 +7,6 @@ Changes in 4.0:
 
 Before the 4.0 release:
 
-* We'll be updating the visual design and graphics. It currently says “Processing 3”.
+* We'll be updating the visual design and graphics. It currently says “Processing 3”. [Issue 48](https://github.com/processing/processing4/issues/48)
 
 You can also read about the [changes in 3.x](https://github.com/processing/processing/wiki/Changes-in-3.0)
