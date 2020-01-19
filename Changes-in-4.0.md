@@ -6,6 +6,7 @@ Changes in 4.0:
 
 * We're using Java 11 instead of Java 8. This is a significant shift, and may cause things to break. We're doing our best to minimize that. For most people, it will seem like nothing is different.
 * It's possible the Library, Mode, or Tool contributions won't work with this release. We recommend using a separate sketchbook folder for your Processing 4 projects, so that you can install Libraries, Modes, and Tools that you know will work properly.
+* There will be no 32-bit support. The supported platforms will be Windows 10 (64-bit), Linux (Ubuntu 18.04, 64-bit), and macOS Mojave and Catalina. 
 
 Before the 4.0 release:
 
