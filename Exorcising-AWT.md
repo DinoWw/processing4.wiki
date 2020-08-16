@@ -38,8 +38,11 @@ The exact path forward isn't quite clear, since there are several considerations
 
 Related:
 
-* <https://github.com/processing/processing4/pull/97>
-* <https://github.com/processing/processing4/pull/98>
-* <https://github.com/processing/processing4/pull/109>
+* Move `loadImage()` into `Surface`, and AWT out of `PImage`
+    * <https://github.com/processing/processing4/issues/56>
+* PRs to handle different implementations
+    * <https://github.com/processing/processing4/pull/97>
+    * <https://github.com/processing/processing4/pull/98>
+    * <https://github.com/processing/processing4/pull/109>
 
 At the moment (alpha 2), the load/save code is in `ShimAWT`, but that doesn't feel great.
