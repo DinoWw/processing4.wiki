@@ -36,4 +36,10 @@ The exact path forward isn't quite clear, since there are several considerations
     * `ImageIO` performance is dreadful
     * Who knows what else relies on our implementations in specific ways (i.e. the multithreaded image saving or anything else)
 
+Related:
+
+* <https://github.com/processing/processing4/pull/97>
+* <https://github.com/processing/processing4/pull/98>
+* <https://github.com/processing/processing4/pull/109>
+
 At the moment (alpha 2), the load/save code is in `ShimAWT`, but that doesn't feel great.
