@@ -15,6 +15,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * macOS ~~10.13 or~~ 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
     * Ubuntu 18.04 and later
 
+
 ## Renderers
 
 * Switch OpenGL from JOGL to LWJGL
@@ -26,6 +27,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * This would simply mean using Import Library > JavaFX in sketches.
     * Our intent was to eventually replace the “default” (Java2D) renderer with JavaFX as the default. However, given the quirks of JavaFX and lack of time, we've never gotten there. With Oracle kicking JavaFX out of the main distribution, its future is also muddy, so we probably won't be able to rely upon it this way.
 
+
 ## New API
 
 * Fixed aspect ratio option/“designed” width/height
@@ -34,6 +36,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * High-level events for swipes, taps, etc
 * Better handling of `surface`
     * The `surface` variable was introduced in 3.x, however we had no idea quite how many people were using those features in their sketches. Because it's so common, we need a better API that doesn't require use of the `surface` object. (And for more testing across renderers to ensure that those methods work, which is the major reason they live in `surface` as an advanced feature.)
+
 
 ## Rebuilding the PDE
 
@@ -48,6 +51,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
 * Remove requirement for the strict sketch folder layout
     * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name.
     * This comes from a shift in priorities since we first started. When we began, we didn't even have multiple tabs, and it was common to have single `.pde` files for entire sketches. We didn't want to make things needlessly complex by adding another file that just pointed to the first file. Nowadays, many/most sketches have multiple tabs, and folks don't mind project files all that much.
+
 
 ## Other nuts and bolts
 
@@ -65,6 +69,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * When started, we were looking for a lightweight (a few Kb) way to do SVG. Nowadays, size footprint isn't much of an issue, so it might be better to get improved support by using something like [Batik](https://xmlgraphics.apache.org/batik/) underneath.
 * Move more of the utility functions in `PApplet` into a `PUtil` class that doesn't require a `PApplet` instance. I often wind up building quasi versions of this in professional work, which undermines the point of reusable code.
 * Reworking parts of the `processing.data` classes for concurrency (one of the primary reasons to use Java for data handling work). 
+
 
 ## More fun, but even more work
 
@@ -90,10 +95,18 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
 
 ## Goodbye Java?
-Sun has never been supportive of our project in spite of the large number of users we bring to the platform. And they've never made up their mind about how much they do/do not care about Java on the desktop. In recent years, it's been even more frustrating watching Oracle make a mess of Java in general. Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (e.g. working with a lot of data) or mature (e.g. working with threads, etc) as Java in many places. Python is terrific, but there aren't a lot of readily available pieces in place for doing interactive graphics (i.e. a well-supported, complete OpenGL implementation). When we started in 2001, Java was the best of both worlds (well sorta) because we had decent performance (a lot better than JS or ActionScript) and could easily distribute over the web (with applets). 
+
+Sun has never been supportive of our project in spite of the large number of users we bring to the platform. And they've never made up their mind about how much they do/do not care about Java on the desktop. In recent years, it's been even more frustrating watching Oracle make a mess of Java in general. 
+
+Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (e.g. working with a lot of data) or mature (e.g. working with threads, etc) as Java in many places. Python is terrific, but there aren't a lot of readily available pieces in place for doing interactive graphics (i.e. a well-supported, complete OpenGL implementation). When we started in 2001, Java was the best of both worlds (well sorta) because we had decent performance (a lot better than JS or ActionScript) and could easily distribute over the web (with applets). 
+
+A few approaches, sometimes with pros and cons:
 
 * A full port of Processing to JavaScript/Node/etc
-    * p5.js is not a port—nor should it be.
+    * p5.js is not a port—nor should it be
+    * …though done the wrong way, this could be a lot of duplicate effort
+    * Would be nice to be able to port over existing work in a more line-by-line way
+    * Sharing via the web is hugely important
 * Porting the entire library to Python
     * The [Jython implementation](https://py.processing.org/) is great, but it'd be awesome to have available NumPy and all those other things that make Python wonderful.
 * Implement things on Apple's Swift
