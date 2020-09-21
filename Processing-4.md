@@ -1,16 +1,18 @@
-Some of these are covered in more detail on the [Project List](https://github.com/processing/processing/wiki/Project-List) page.
+Some of these items have been started, or are covered in more detail on the [Project List](https://github.com/processing/processing/wiki/Project-List) page.
 
 ## Changes under the hood
 
 * Move to Java 11
-    * Some of this work is [in progress](https://github.com/processing/processing/pull/5753)
-    * If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.
+    * ~~Some of this work is [in progress](https://github.com/processing/processing/pull/5753)~~
+    * ~~If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.~~
+    * We're now using Java 11, and in September 2021, we'll use Java 17.
 * Drop 32-bit support
     * People who need 32-bit support can use Processing 3.
     * This is a bummer for the ARM side of things, where most devices are still 32-bit. 
+    * The build process is currently 64-bit only, and there are no plans to change that.
 * Change base platforms that are supported/tested
-    * Windows 10 and later – support for Windows 7 ends in 2018
-    * macOS 10.13 or 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't be extending beyond that. (Because we cannot.)
+    * Windows 10 and later – support for Windows 7 ended in 2018
+    * macOS ~~10.13 or~~ 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
     * Ubuntu 18.04 and later
 
 ## Renderers
@@ -22,7 +24,6 @@ Some of these are covered in more detail on the [Project List](https://github.co
 * Move JavaFX out of core and into a Library
     * Oracle has removed it from the JDK, so it's now a heavyweight addition.
     * This would simply mean using Import Library > JavaFX in sketches.
-* Whither JavaFX? 
     * Our intent was to eventually replace the “default” (Java2D) renderer with JavaFX as the default. However, given the quirks of JavaFX and lack of time, we've never gotten there. With Oracle kicking JavaFX out of the main distribution, its future is also muddy, so we probably won't be able to rely upon it this way.
 
 ## New API
@@ -71,13 +72,13 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * Having refactored to a Language Server setup, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors.
 * Automatic version control of sketches
     * Some sort of semi-automated way of running Git behind the scenes for sketches, but without requiring people to learn Git. This would harken back to the “History” feature we started with in 2001, but never finally implemented.
-* Sketchbook sync to Dropbox and/or S3
+* Sketchbook sync to Box or S3 or Dropbox or…
 * Improving the startup and examples experience for the PDE
     * Have an easier way of getting started—a useful welcome page that also covers recent updates
 * Implement a better way to browse examples
     * We have hundreds of examples and they're central to how people learn. They need to be easier to introduce, navigate, and encourage modification.
 * Focus on large-scale, full screen work
-    * Since most smaller projects are moving to p5.js, the desktop version should be about more advanced use.
+    * With many smaller projects using p5.js, the desktop version could instead focus on more advanced use.
     * This might also involve redoing the examples to use a larger area, or at least making them more adjustable.
     * Working from 4K and larger displays
 * Generally speaking, covering the split between what can't be done with JS (performance or implementation-wise) and what's still difficult to do with C++ and others. 
@@ -89,11 +90,12 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
 
 ## Goodbye Java?
-Sun has never been supportive of our project in spite of the large number of users we bring to the platform. And they've never made up their mind about how much they do/do not care about Java on the desktop. In recent years, it's been even more frustrating watching Oracle make a mess of Java in general. Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (e.g. working with a lot of data) or mature (e.g. working with threads, etc) as Java in many places. Python is nice, but there aren't a lot of readily available pieces in place for doing interactive graphics (i.e. a well-supported, complete OpenGL implementation).
+Sun has never been supportive of our project in spite of the large number of users we bring to the platform. And they've never made up their mind about how much they do/do not care about Java on the desktop. In recent years, it's been even more frustrating watching Oracle make a mess of Java in general. Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (e.g. working with a lot of data) or mature (e.g. working with threads, etc) as Java in many places. Python is terrific, but there aren't a lot of readily available pieces in place for doing interactive graphics (i.e. a well-supported, complete OpenGL implementation). When we started in 2001, Java was the best of both worlds (well sorta) because we had decent performance (a lot better than JS or ActionScript) and could easily distribute over the web (with applets). 
 
 * A full port of Processing to JavaScript/Node/etc
     * p5.js is not a port—nor should it be.
 * Porting the entire library to Python
-    * The [Jython implementation](https://py.processing.org/) is great, but it'd be awesome to have NumPy and all those other things that make Python wonderful available.
+    * The [Jython implementation](https://py.processing.org/) is great, but it'd be awesome to have available NumPy and all those other things that make Python wonderful.
 * Implement things on Apple's Swift
-    * Nice performance, works on iOS too, but Apple's rules are [in many ways antithetical](https://benfry.com/writing/archives/608/) to our core values: requiring everyone use Xcode, the app store as a gateway on distribution, etc.
+    * Excellent performance, works on iOS, macOS, watchOS tvOS… but Apple's rules are [antithetical](https://benfry.com/writing/archives/608/) to many of our core values. App store approval is a gateway to distribution, everyone must use Xcode, etc.
+* Rust seems excellent, providing C/C++ level performance without… making everyone learn C++.
