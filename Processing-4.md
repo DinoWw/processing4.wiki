@@ -5,27 +5,33 @@ Some of these items have been started, or are covered in more detail on the [Pro
 * Move to Java 11
     * ~~Some of this work is [in progress](https://github.com/processing/processing/pull/5753)~~
     * ~~If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.~~
-    * We're now using Java 11, and in September 2021, we'll use Java 17.
+    * Done: We're now using Java 11, and in September 2021, we'll use Java 17.
 * Drop 32-bit support
     * People who need 32-bit support can use Processing 3.
     * This is a bummer for the ARM side of things, where most devices are still 32-bit. 
-    * The build process is currently 64-bit only, and there are no plans to change that.
+    * Done: The build process is currently 64-bit only, and there are no plans to change that.
 * Change base platforms that are supported/tested
     * Windows 10 and later – support for Windows 7 ended in 2018
     * macOS ~~10.13 or~~ 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
     * Ubuntu 18.04 and later
+    * We won't be removing any of the code for ARM and ARM64 at the moment, but without a maintainer, there's not much we can do to move it along.
+    * Todo: need to update/write documentation for supported platforms for 4.x.
 
 
 ## Renderers
 
-* Switch OpenGL from JOGL to LWJGL
-    * The JOGL project hasn't been receiving updates lately, but LWJGL is quite active.
-    * This work has been started in a branch, but needs to be completed.
-    * It may also make sense to move OpenGL back out of core as a result.
+* ~~Switch OpenGL from JOGL to LWJGL~~
+    * ~~The JOGL project hasn't been receiving updates lately, but LWJGL is quite active.~~
+    * ~~It may also make sense to move OpenGL back out of core as a result.~~
+    * Status: it looks like JOGL 2.4 is likely to happen soon (before the end of 2020?), so we'd like to stick with JOGL for 4.0, to maintain compatibility for existing sketches.
+* Include an LWJGL renderer
+    * This work has been started in a branch, but needs to be completed. It'll require some PDE modifications to make it happen, due to threading changes (different options to be passed to the JVM on launch).
+    * This has been in progress, and might be useful as a future default (or recommendation), but let's ship a version 
 * Move JavaFX out of core and into a Library
     * Oracle has removed it from the JDK, so it's now a heavyweight addition.
     * This would simply mean using Import Library > JavaFX in sketches.
-    * Our intent was to eventually replace the “default” (Java2D) renderer with JavaFX as the default. However, given the quirks of JavaFX and lack of time, we've never gotten there. With Oracle kicking JavaFX out of the main distribution, its future is also muddy, so we probably won't be able to rely upon it this way.
+    * Our intent was to eventually replace the “default” (Java2D) renderer with JavaFX. However, given the quirks of JavaFX and lack of time, we've never gotten there. With Oracle kicking JavaFX out of the main distribution, its future is also muddy, so we probably won't be able to rely upon it this way.
+    * The JFX download we comes from Gluon, who are only providing 11.0.2 as a “public release” and requiring payment for the 11.0.8 “LTS” version, which doesn't feel like a direction that seems sustainable for a dependency.
 
 
 ## New API
