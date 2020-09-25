@@ -20,10 +20,11 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## Renderers
 
-* ~~Switch OpenGL from JOGL to LWJGL~~
+* ~~Switch OpenGL from JOGL to LWJGL~~ Update JOGL to 2.4
     * ~~The JOGL project hasn't been receiving updates lately, but LWJGL is quite active.~~
     * ~~It may also make sense to move OpenGL back out of core as a result.~~
-    * Status: it looks like JOGL 2.4 is likely to happen soon (before the end of 2020?), so we'd like to stick with JOGL for 4.0, to maintain compatibility for existing sketches.
+    * We're currently using the most recent RC or “release candidate” build of JOGL. It already fixes many issues that folks are having with 3.5.4.
+    * Status: it sounds like JOGL 2.4 is likely to happen soon (before the end of 2020?), so we'd like to stick with JOGL for 4.0, to maintain compatibility for existing sketches.
 * Include an LWJGL renderer
     * This work has been started in a branch, but needs to be completed. It'll require some PDE modifications to make it happen, due to threading changes (different options to be passed to the JVM on launch).
     * This has been in progress, and might be useful as a future default (or recommendation), but let's ship a version 
