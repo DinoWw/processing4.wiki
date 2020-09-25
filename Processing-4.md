@@ -68,6 +68,10 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 * Reworking parts of the `processing.data` classes for concurrency (one of the primary reasons to use Java for data handling work). 
 
+* Implement a single-file archive format for sketches, i.e. `.psk`
+    * This would be a zipped sketch folder, and would allow users to double click a single file, or click a link to one from the web, and install/run the sketch immediately.
+    * This todo has been around a long time: <https://github.com/processing/processing/issues/73>
+
 
 ## Things we *should* do
 
