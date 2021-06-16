@@ -2,17 +2,17 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## Changes under the hood
 
-* Move to Java 11
+* Move to Java 11 (done)
     * ~~Some of this work is [in progress](https://github.com/processing/processing/pull/5753)~~
     * ~~If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.~~
     * Done: We're now using Java 11, and in September 2021, we'll use Java 17.
 
-* Drop 32-bit support
+* Drop 32-bit support (done)
     * People who need 32-bit support can use Processing 3.
     * This is a bummer for the ARM side of things, where most devices are still 32-bit. 
     * Done: The build process is currently 64-bit only, and there are no plans to change that.
 
-* Change base platforms that are supported/tested
+* Change base platforms that are supported/tested (in progress)
     * Windows 10 and later – support for Windows 7 ended in 2018
     * macOS ~~10.13 or~~ 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
     * Ubuntu 18.04 and later
@@ -22,7 +22,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## Renderers
 
-* ~~Switch OpenGL from JOGL to LWJGL~~ Update JOGL to 2.4
+* ~~Switch OpenGL from JOGL to LWJGL~~ Update JOGL to 2.4 (resolved)
     * ~~The JOGL project hasn't been receiving updates lately, but LWJGL is quite active.~~
     * ~~It may also make sense to move OpenGL back out of core as a result.~~
     * We're currently using the most recent RC or “release candidate” build of JOGL. It already fixes many issues that folks are having with 3.5.4.
@@ -36,7 +36,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * Oracle has removed it from the JDK, so it's now a heavyweight addition.
     * This would simply mean using Import Library > JavaFX in sketches.
     * Our intent was to eventually replace the “default” (Java2D) renderer with JavaFX. However, given the quirks of JavaFX and lack of time, we've never gotten there. With Oracle kicking JavaFX out of the main distribution, its future is also muddy, so we probably won't be able to rely upon it this way.
-    * The JFX download we comes from Gluon, who are only providing 11.0.2 as a “public release” and requiring payment for the 11.0.8 “LTS” version, which doesn't feel like a direction that seems sustainable for a dependency.
+    * The JFX download [comes from Gluon](https://gluonhq.com/products/javafx/), who are only providing 11.0.2 as a “public release” and requiring payment for the 11.0.8 “LTS” version, which doesn't feel like a direction that seems sustainable for a dependency.
 
 
 ## Rebuilding the PDE
@@ -45,18 +45,21 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * [It's fragile](https://github.com/processing/processing/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Apreprocessor+) and newer Java language features are [not supported](https://github.com/processing/processing/issues/3054).
     * Status: done! Sam Pottinger has completely rebuilt the preprocessor for us to support new language features.
 
-* Use a new Editor text area component
+* Use a new Editor text area component (unlikely)
     * This would give us a better Undo implementation, and fewer quirks in the editor.
-    * Attempted this with [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea), but the changes are invasive enough (breaks all Modes, requires rewriting custom UI) that the amount of time necessary for the changes is probably better spent on a Language Server implementation (see below)
+    * Attempted this with [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea), but the changes are invasive (breaks all Modes, requires rewriting custom UI) 
+    * The amount of time necessary for the changes is probably better spent on a Language Server implementation (see below)
 
 * Moving to a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
     * This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.
     * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions, and exposing the code handling via a series of Language Server endpoints.
-    * More discussion can be seen [here](https://github.com/processing/processing/issues/5423).
+    * More discussion can be seen [here](https://github.com/processing/processing4/issues/117).
 
 * Remove requirement for the strict sketch folder layout
-    * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name.
+    * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name. More likely, it'd be better to use a file with a different name, so that double-clicking it would launch the PDE.
     * This comes from a shift in priorities since we first started. When we began, we didn't even have multiple tabs, and it was common to have single `.pde` files for entire sketches. We didn't want to make things needlessly complex by adding another file that just pointed to the first file. Nowadays, many/most sketches have multiple tabs, and folks don't mind project files all that much.
+    * This is a high priority because having the main `.pde` named the same thing as its enclosing folder makes version control difficult.
+    * Would really like to do this, but it's a potentially massive change. Hard to say how much this might break.
 
 
 ## Things I'd *like* to do
@@ -65,6 +68,8 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * Something like `aspect(1920, 1080)`, which would maintain that aspect ratio, no matter how the window might be resized. Mouse coordinates will be scaled to the original code, while aspect ratio is maintained even as the sketch window size is changed. I use this on a regular basis in my own work, but don't have a good idea for how to name it properly, otherwise we'd include it now.
 
 * Move more of the utility functions in `PApplet` into a `PUtil` class that doesn't require a `PApplet` instance. I often wind up building quasi versions of this in professional work, which undermines the point of reusable code.
+
+* Move the essentials into a `PSketch` class that can be the base. Make `PApplet` a compatibility layer that subclasses `PSketch` and automatically imports `PUtil` and anything like it. This would allow other kinds of projects to build against something more streamlined than `PApplet` without breaking compatibility for others.
 
 * Reworking parts of the `processing.data` classes for concurrency (one of the primary reasons to use Java for data handling work). 
 
