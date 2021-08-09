@@ -1,5 +1,3 @@
-This is currently an “alpha” release. For a reliable version, or real work, you should continue using 3.x versions.
-
 The primary goal of this release is to keep your code running for a long time. Between new OS updates and restrictions, and changes to the Java platform and its licensing, it's necessary to make significant modifications behind the scenes. 
 
 Changes in 4.0:
