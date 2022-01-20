@@ -2,10 +2,11 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## Changes under the hood
 
-* Move to Java 11 (done)
+* Move to Java ~~11~~17 (done)
     * ~~Some of this work is [in progress](https://github.com/processing/processing/pull/5753)~~
     * ~~If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.~~
-    * Done: We're now using Java 11, and in September 2021, we'll use Java 17.
+    * ~~Done: We're now using Java 11, and in September 2021, we'll use Java 17.~~
+    * As of 4.0 beta 3, we're using Java 17.
 
 * Drop 32-bit support (done)
     * People who need 32-bit support can use Processing 3.
@@ -13,11 +14,12 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * Done: The build process is currently 64-bit only, and there are no plans to change that.
 
 * Change base platforms that are supported/tested (in progress)
-    * Windows 10 and later – support for Windows 7 ended in 2018
-    * macOS ~~10.13 or~~ 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
-    * Ubuntu 18.04 and later
-    * We won't be removing any of the code for ARM and ARM64 at the moment, but without a maintainer, there's not much we can do to move it along.
-    * Todo: need to update/write documentation for supported platforms for 4.x.
+    1. macOS 10.15 (Catalina), 11 (Big Sur), 12 (Monterey) on Intel hardware – Apple is upgrading once a year, we are forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
+    2. macOS 12 (Monterey) on Apple Silicon – [we don't have support for this yet](https://github.com/processing/processing4/issues/128), but would like to before the final version of 4.0. 
+    3. Windows 10 (64-bit) – support for Windows 7 ended in 2018. We are not currently (as of 20 January 2022) testing on Windows 11 and therefore cannot recommend it.
+    4. Linux (Ubuntu 20.04, 64-bit) – will change to 22.04 as soon as it's available in April 2022. If you're using a different Linux, please help us make improvements so that it runs on your platform of choice. We just can't do everything.
+    5. Linux on Raspberry Pi (32-bit, armv6hf) – We don't currently have a maintainer, but would at least like to support RPi as a base platform.
+    * Todo: need to update/write Wiki page for supported platforms for 4.x.
 
 
 ## Renderers
