@@ -2,22 +2,23 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## Changes under the hood
 
-* Move to Java ~~11~~17 (done)
+* Move to Java 17 (done)
     * ~~Some of this work is [in progress](https://github.com/processing/processing/pull/5753)~~
     * ~~If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.~~
     * ~~Done: We're now using Java 11, and in September 2021, we'll use Java 17.~~
     * As of 4.0 beta 3, we're using Java 17.
 
-* Drop 32-bit support (done)
+* Drop most 32-bit support (done)
     * People who need 32-bit support can use Processing 3.
-    * This is a bummer for the ARM side of things, where most devices are still 32-bit. 
+    * ~~This is a bummer for the ARM side of things, where most devices are still 32-bit.~~ Because we'll have to support Apple Silicon as a variant, the code for “variants” of a platform will still be maintained, so we'd like to keep supporting Raspberry Pi devices which are still overwhelmingly 32-bit.
     * Done: The build process is currently 64-bit only, and there are no plans to change that.
 
 * Change base platforms that are supported/tested (in progress)
+
     1. macOS 10.15 (Catalina), 11 (Big Sur), 12 (Monterey) on Intel hardware – Apple is upgrading once a year, we are forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
-    2. macOS 12 (Monterey) on Apple Silicon – [we don't have support for this yet](https://github.com/processing/processing4/issues/128), but would like to before the final version of 4.0. 
+    2. macOS 12 (Monterey) on Apple Silicon – [we don't have support for this yet](https://github.com/processing/processing4/issues/128), but would like to before the final version of 4.0. This will be a separate download.
     3. Windows 10 (64-bit) – support for Windows 7 ended in 2018. We are not currently (as of 20 January 2022) testing on Windows 11 and therefore cannot recommend it.
-    4. Linux (Ubuntu 20.04, 64-bit) – will change to 22.04 as soon as it's available in April 2022. If you're using a different Linux, please help us make improvements so that it runs on your platform of choice. We just can't do everything.
+    4. Linux (Ubuntu 20.04, 64-bit) – will change to 22.04 as soon as it's available in April. If you're using a different Linux, please help us make improvements so that it runs on your platform of choice. We just can't do everything.
     5. Linux on Raspberry Pi (32-bit, armv6hf) – We don't currently have a maintainer, but would at least like to support RPi as a base platform.
     * Todo: need to update/write Wiki page for supported platforms for 4.x.
 
@@ -30,29 +31,31 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * We're currently using the most recent RC or “release candidate” build of JOGL. It already fixes many issues that folks are having with 3.5.4.
     * Status: it sounds like JOGL 2.4 is likely to happen soon (before the end of 2020?), so we'd like to stick with JOGL for 4.0, to maintain compatibility for existing sketches.
 
-* Include an LWJGL renderer
+* ~~Include an LWJGL renderer~~ (won't be happening for 4.x)
     * This work has been started in a branch, but needs to be completed. It'll require some PDE modifications to make it happen, due to threading changes (different options to be passed to the JVM on launch).
     * This has been in progress, and might be useful as a future default (or recommendation), but let's ship a version 
 
-* Move JavaFX out of core and into a Library
+* Move JavaFX out of core and into a Library (done)
     * Oracle has removed it from the JDK, so it's now a heavyweight addition.
     * This would simply mean using Import Library > JavaFX in sketches.
     * Our intent was to eventually replace the “default” (Java2D) renderer with JavaFX. However, given the quirks of JavaFX and lack of time, we've never gotten there. With Oracle kicking JavaFX out of the main distribution, its future is also muddy, so we probably won't be able to rely upon it this way.
-    * The JFX download [comes from Gluon](https://gluonhq.com/products/javafx/), who are only providing 11.0.2 as a “public release” and requiring payment for the 11.0.8 “LTS” version, which doesn't feel like a direction that seems sustainable for a dependency.
+    * Unfortunately this breaks the two Tools that use JavaFX, but it's not worth doubling the download size of Processing itself.
+    * As of 4.0 beta 4, JavaFX will be available from the Contributions Manager. [#348](https://github.com/processing/processing4/issues/348)
 
 
 ## Rebuilding the PDE
 
 * Rebuild the preprocessor (done!)
-    * [It's fragile](https://github.com/processing/processing/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Apreprocessor+) and newer Java language features are [not supported](https://github.com/processing/processing/issues/3054).
+    * [It's a little fragile](https://github.com/processing/processing/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Apreprocessor+) and newer Java language features are [not supported](https://github.com/processing/processing/issues/3054).
     * Status: done! Sam Pottinger has completely rebuilt the preprocessor for us to support new language features.
 
-* Use a new Editor text area component (unlikely)
+* ~~Use a new Editor text area component~~ (nope)
     * This would give us a better Undo implementation, and fewer quirks in the editor.
     * Attempted this with [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea), but the changes are invasive (breaks all Modes, requires rewriting custom UI) 
     * The amount of time necessary for the changes is probably better spent on a Language Server implementation (see below)
+    * Final decision: after spending several more hours exploring a move to `RSyntaxArea`, it's just not gonna happen. The gory details can be found in the README [here](https://github.com/processing/processing4/tree/master/app/src/processing/app/syntax).
 
-* Moving to a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
+* Add a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
     * This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.
     * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions, and exposing the code handling via a series of Language Server endpoints.
     * More discussion can be seen [here](https://github.com/processing/processing4/issues/117).
@@ -139,7 +142,8 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * [Multiple](https://codea.io/) [projects](http://omz-software.com/pythonista/) have released paid, closed-source software that use our API and approach (even to the point of copying our documentation), received significant recognition and revenue for it, and also failed to attribute where it all came from. It'd be nice to at least have a venue for paid support of the project outside of asking for donations.
     * This would automate update handling too, which isn't fun at the moment.
     * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
-* Generally speaking, covering the split between what can't be done with JS (performance or implementation-wise) and what's still difficult to do with C++ and others. 
+
+* Generally speaking, covering the split between what can't be done in languages like JavaScript or Python (performance or implementation-wise) and what's still difficult to do with C++ and others. 
 
 
 ## Goodbye Java?
