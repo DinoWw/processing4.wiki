@@ -22,6 +22,14 @@ Some of these items have been started, or are covered in more detail on the [Pro
     5. Linux on Raspberry Pi (32-bit, armv6hf) – We don't currently have a maintainer, but would at least like to support RPi as a base platform.
     * Todo: need to update/write Wiki page for supported platforms for 4.x.
 
+* Clean up per-platform handling inside Libraries
+    * We started Processing in 2001 with `windows`, `linux`, `macos9`, and `macosx`. We later dropped `macos9`. Then we split things into 32- and 64-bit with `windows32`, `windows64`, `linux32`, and `linux64`. `macosx` was unchanged because it included both PPC and Intel versions of the software, and then later 32-bit and 64-bit Intel versions of the software. Then we hacked in support for Raspberry Pi with `linux-armv6hf` and `linux-arm64`.
+    * Starting in beta 4, these will be cleaned up to use the platform name, plus the `os.arch` property for that platform.
+        * `macosx` becomes `macos-x86_64` and `macos-aarch64`. The `x` also goes away because it's now macOS not Mac OS X. The `x86_64` suffix is unfortunate, but that's what Apple chose to call the 64-bit version their Intel hardware.
+        * `windows64` becomes `windows-amd64`, and is the only supported Windows platform.
+        * `linux64` becomes `linux-amd64`.
+        * `linux-armv6hf` becomes `linux-arm` (32-bit RPi Linux) and `linux-arm64` is `linux-aarch64`.
+    * More at the [Supported Platforms](https://github.com/processing/processing4/wiki/Supported-Platforms) page.
 
 ## Renderers
 
