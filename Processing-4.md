@@ -45,7 +45,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## Rebuilding the PDE
 
-* Rebuild the preprocessor (done!)
+* Rebuild the preprocessor (done)
     * [It's a little fragile](https://github.com/processing/processing/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Apreprocessor+) and newer Java language features are [not supported](https://github.com/processing/processing/issues/3054).
     * Status: done! Sam Pottinger has completely rebuilt the preprocessor for us to support new language features.
 
@@ -78,10 +78,10 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 * Reworking parts of the `processing.data` classes for concurrency (one of the primary reasons to use Java for data handling work). 
 
-* Implement a single-file archive format for sketches, i.e. `.psk`
+* Implement a single-file archive format for sketches, i.e. `.psk` (done)
     * This would be a zipped sketch folder, and would allow users to double click a single file, or click a link to one from the web, and install/run the sketch immediately.
     * This todo has been around a long time: <https://github.com/processing/processing/issues/73>
-
+    * Included in 4.0 beta 1. A `.pdez` file is a sketch, and a `.pdex` file can be used to store a Library, Mode, Tool, or Example set. Check out an image of the [original issue](https://github.com/processing/processing/issues/73#issuecomment-894586857) filed (by me) back in 2005.
 
 ## Things we *should* do
 
