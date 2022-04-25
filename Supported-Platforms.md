@@ -8,7 +8,7 @@ As a result of these changes, the subfolders used to identify native libraries f
 
 | Hardware/OS | `os.arch` | bits | 4.0 library folder name | old library folder name | download suffix |
 | --- | --- | --- | --- | --- | --- |
-| macOS (Intel 64-bit) (i.e. M1) | aarch64 | 64 | macos-aarch64 | — | macos-aarch64 | 
+| macOS (Intel 64-bit) | aarch64 | 64 | macos-aarch64 | — | macos-aarch64 | 
 | macOS (Apple Silicon) | x86_64 | 64 | macos-x86_64 | macosx | macos-x64
 | Windows (Intel 64-bit) | amd64 | 64 | windows-amd64 | windows64 | windows-x64
 | Linux (Intel 64-bit) | amd64 | 64 | linux-amd64 | linux64 | linux-x64
