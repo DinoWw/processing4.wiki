@@ -8,13 +8,15 @@ As a result of these changes, the subfolders used to identify native libraries f
 
 | Hardware/OS | `os.arch` | bits | 4.0 library folder name | old library folder name | download suffix |
 | --- | --- | --- | --- | --- | --- |
-| Apple Silicon (i.e. M1) | aarch64 | 64 | macos-aarch64 | — | macos-aarch64 | 
-| Apple Intel | x86_64 | 64 | macos-x86_64 | macosx | macos-x64
-| Windows 10 (64-bit) | amd64 | 64 | windows-amd64 | windows64 | windows-x64
-| Linux (Ubuntu 64-bit) | amd64 | 64 | linux-amd64 | linux64 | linux-x64
-| Raspberry Pi OS | arm | 32 | linux-arm | linux-armv6hf | linux-arm32
-| Raspberry Pi OS (64-bit beta) | aarch64 | 64 | linux-aarch64 | linux-arm64 | linux-arm64
+| macOS (Intel 64-bit) (i.e. M1) | aarch64 | 64 | macos-aarch64 | — | macos-aarch64 | 
+| macOS (Apple Silicon) | x86_64 | 64 | macos-x86_64 | macosx | macos-x64
+| Windows (Intel 64-bit) | amd64 | 64 | windows-amd64 | windows64 | windows-x64
+| Linux (Intel 64-bit) | amd64 | 64 | linux-amd64 | linux64 | linux-x64
+| Linux (Raspberry Pi 32-bit) | arm | 32 | linux-arm | linux-armv6hf | linux-arm32
+| Linux (Raspberry Pi 64-bit) | aarch64 | 64 | linux-aarch64 | linux-arm64 | linux-arm64
 
 (The “bits” column is equivalent to `sun.arch.data.model`)
+
+Technically, the Raspberry Pi releases may run on other ARM Linux installations, but they aren't tested that way. And the Raspberry Pi version includes additional libraries that are specific to the Pi. Put another way, generic Linux on ARM is not a supported platform, so we don't list it as “Linux (ARM 32-bit)” in places like Export to Application.
 
 You can also view the [Supported Platforms](https://github.com/processing/processing/wiki/Supported-Platforms) from 3.x, though half that information will be out of date.
