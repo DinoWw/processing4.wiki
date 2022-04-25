@@ -6,7 +6,7 @@ This new {os}-{arch} helps drastically simplify the code inside the PDE, and als
 
 As a result of these changes, the subfolders used to identify native libraries for each platform are different. As long as they used the old naming convention, old libraries will still work. But use these new names so that your library is ready for other platforms like Apple Silicon, or ARM on the  Raspberry Pi.
 
-| Hardware/OS | `os.arch` | bits | 4.0 library folder name | old library folder name | download suffix |
+| Hardware/OS | `os.arch` | bits | 4.0 library folder | old library folder | download suffix |
 | --- | --- | --- | --- | --- | --- |
 | macOS (Intel 64-bit) | aarch64 | 64 | macos-aarch64 | — | macos-aarch64 | 
 | macOS (Apple Silicon) | x86_64 | 64 | macos-x86_64 | macosx | macos-x64
