@@ -16,7 +16,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
 * Change base platforms that are supported/tested (in progress)
 
     1. macOS 10.15 (Catalina), 11 (Big Sur), 12 (Monterey) on Intel hardware – Apple is upgrading once a year, we are forced to chase them. Major OS releases are supported just 3 years, we shouldn't (can't, for lack of time) be extending beyond that. 
-    2. macOS 12 (Monterey) on Apple Silicon – ~~we don't have support for this yet, but would like to before the final version of 4.0. This will be a separate download.~~ We're now shipping an Apple Silicon version as of beta 8! [A few more tidbits remain]((https://github.com/processing/processing4/issues/128) but we're mostly there.
+    2. macOS 12 (Monterey) on Apple Silicon – ~~we don't have support for this yet, but would like to before the final version of 4.0. This will be a separate download.~~ We're now shipping an Apple Silicon version as of beta 8! [A few more tidbits remain](https://github.com/processing/processing4/issues/128) but we're mostly there.
     3. Windows 10 (64-bit) – support for Windows 7 ended in 2018. We are not currently (as of 20 January 2022) testing on Windows 11 and therefore cannot recommend it.
     4. Linux (Ubuntu 22.04, 64-bit) – ~~will change to 22.04 as soon as it's available in April.~~ If you're using a different Linux, please help us make improvements so that it runs on your platform of choice. We just can't do everything.
     5. Linux on Raspberry Pi (32- and 64-bit) – We don't currently have a maintainer, but we're doing releases for 32- and 64-bit. Please help!
