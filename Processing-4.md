@@ -22,7 +22,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     5. Linux on Raspberry Pi (32-bit, armv6hf) – We don't currently have a maintainer, but would at least like to support RPi as a base platform.
     * Todo: need to update/write Wiki page for supported platforms for 4.x.
 
-* Clean up per-platform handling inside Libraries
+* Clean up per-platform handling inside Libraries (done in beta 4)
     * We started Processing in 2001 with `windows`, `linux`, `macos9`, and `macosx`. We later dropped `macos9`. Then we split things into 32- and 64-bit with `windows32`, `windows64`, `linux32`, and `linux64`. `macosx` was unchanged because it included both PPC and Intel versions of the software, and then later 32-bit and 64-bit Intel versions of the software. Then we hacked in support for Raspberry Pi with `linux-armv6hf` and `linux-arm64`.
     * Starting in beta 4, these will be cleaned up to use the platform name, plus the `os.arch` property for that platform.
         * `macosx` becomes `macos-x86_64` and `macos-aarch64`. The `x` also goes away because it's now macOS not Mac OS X. The `x86_64` suffix is unfortunate, but that's what Apple chose to call the 64-bit version their Intel hardware.
@@ -57,7 +57,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * [It's a little fragile](https://github.com/processing/processing/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Apreprocessor+) and newer Java language features are [not supported](https://github.com/processing/processing/issues/3054).
     * Status: done! Sam Pottinger has completely rebuilt the preprocessor for us to support new language features.
 
-* ~~Use a new Editor text area component~~ (nope)
+* ~~Use a new Editor text area component~~ (nope, see below)
     * This would give us a better Undo implementation, and fewer quirks in the editor.
     * Attempted this with [RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea), but the changes are invasive (breaks all Modes, requires rewriting custom UI) 
     * The amount of time necessary for the changes is probably better spent on a Language Server implementation (see below)
@@ -68,17 +68,19 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions, and exposing the code handling via a series of Language Server endpoints.
     * More discussion can be seen [here](https://github.com/processing/processing4/issues/117).
 
-* Remove requirement for the strict sketch folder layout
+* Remove requirement for the strict sketch folder layout (done, see below)
     * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name. More likely, it'd be better to use a file with a different name, so that double-clicking it would launch the PDE.
     * This comes from a shift in priorities since we first started. When we began, we didn't even have multiple tabs, and it was common to have single `.pde` files for entire sketches. We didn't want to make things needlessly complex by adding another file that just pointed to the first file. Nowadays, many/most sketches have multiple tabs, and folks don't mind project files all that much.
     * This is a high priority because having the main `.pde` named the same thing as its enclosing folder makes version control difficult.
     * Would really like to do this, but it's a potentially massive change. Hard to say how much this might break.
+    * Starting in beta 6, it's possible to rename the main tab. We're keeping the default behavior the same as before, so that it doesn't break expectations and documentation, but for people who want this, it's now available.
 
 
 ## Things I'd *like* to do
 
-* Fixed aspect ratio option/“designed” width/height
+* Fixed aspect ratio option/“designed” width/height (done in beta 6)
     * Something like `aspect(1920, 1080)`, which would maintain that aspect ratio, no matter how the window might be resized. Mouse coordinates will be scaled to the original code, while aspect ratio is maintained even as the sketch window size is changed. I use this on a regular basis in my own work, but don't have a good idea for how to name it properly, otherwise we'd include it now.
+    * It's called `windowRatio()` in beta 6. Check out the [changes](https://github.com/processing/processing4/blob/master/build/shared/changes.md) page for more details on how to use it.
 
 * Move more of the utility functions in `PApplet` into a `PUtil` class that doesn't require a `PApplet` instance. I often wind up building quasi versions of this in professional work, which undermines the point of reusable code.
 
