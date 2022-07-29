@@ -67,7 +67,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions, and exposing the code handling via a series of Language Server endpoints.
     * More discussion can be seen [here](https://github.com/processing/processing4/issues/117).
 
-* Remove requirement for the strict sketch folder layout (done, see below)
+* Remove requirement for the strict sketch folder layout (done, details below)
     * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name. More likely, it'd be better to use a file with a different name, so that double-clicking it would launch the PDE.
     * This comes from a shift in priorities since we first started. When we began, we didn't even have multiple tabs, and it was common to have single `.pde` files for entire sketches. We didn't want to make things needlessly complex by adding another file that just pointed to the first file. Nowadays, many/most sketches have multiple tabs, and folks don't mind project files all that much.
     * This is a high priority because having the main `.pde` named the same thing as its enclosing folder makes version control difficult.
@@ -91,6 +91,15 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * This would be a zipped sketch folder, and would allow users to double click a single file, or click a link to one from the web, and install/run the sketch immediately.
     * This todo has been around a long time: <https://github.com/processing/processing/issues/73>
     * Included in 4.0 beta 1. A `.pdez` file is a sketch, and a `.pdex` file can be used to store a Library, Mode, Tool, or Example set. Check out an image of the [original issue](https://github.com/processing/processing/issues/73#issuecomment-894586857) filed (by me) back in 2005.
+
+* Improving the startup and examples experience for the PDE
+    * The “I just opened up this app called Processing” experience isn't great. 
+    * Have an easier way to get people into the examples and start playing with things.
+    * A useful welcome page that also covers recent updates.
+
+* Implement a better way to browse examples
+    * We have hundreds of examples and they're central to how people learn. They need to be easier to introduce, navigate, and encourage modification.
+
 
 ## Things we *should* do
 
@@ -122,21 +131,13 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 ## More fun, but even more work
 
-* HTML/CSS/JavaScript version of the PDE
-    * If we move to a Language Server implementation, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors. [Theia](https://theia-ide.org/) seems like a good starting point.
-
 * Automatic version control of sketches
     * Some sort of semi-automated way of running Git behind the scenes for sketches, but without requiring people to learn Git. This would harken back to the “History” feature we started with in 2001, but never finally implemented.
 
+* HTML/CSS/JavaScript version of the PDE
+    * If we move to a Language Server implementation, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors. [Theia](https://theia-ide.org/) seems like a good starting point.
+
 * Sketchbook sync to Box or S3 or Dropbox or…
-
-* Improving the startup and examples experience for the PDE
-    * The “I just opened up this app called Processing” experience isn't great. 
-    * Have an easier way to get people into the examples and start playing with things.
-    * A useful welcome page that also covers recent updates.
-
-* Implement a better way to browse examples
-    * We have hundreds of examples and they're central to how people learn. They need to be easier to introduce, navigate, and encourage modification.
 
 * Focus on large-scale, full screen work
     * With many smaller projects using p5.js, the desktop version could instead focus on more advanced use.
