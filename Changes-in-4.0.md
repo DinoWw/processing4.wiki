@@ -12,4 +12,4 @@ Larger changes in 4.0:
 * There will be no 32-bit support, except for on the Raspberry Pi. The supported platforms will be Windows 10 (64-bit), Linux (Ubuntu 20.04, 64-bit), and macOS Big Sur and Monterey. 
 
 
-You can also read about the [changes in 3.x](https://github.com/processing/processing/wiki/Changes-in-3.0), or in [1.x and 2.x](https://github.com/processing/processing/wiki/Changes).
+You can also read about the [changes in 3.x](https://github.com/processing/processing/wiki/Changes-in-3.0), or in [1.x and 2.x](https://github.com/processing/processing/wiki/Changes-in-2.x-and-earlier).
