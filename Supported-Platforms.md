@@ -2,9 +2,9 @@
 
 The final decision is that a “variant” should consist of the OS name (`windows`, `macos`, or `linux`) followed by a the naming from the `os.arch` value returned by `System.getProperty()`. Because those names can vary across JDK implementations, we'll be using the name used by the JDK included with the Processing download, which is currently from [Adoptium](https://adoptium.net/). 
 
-This new {os}-{arch} helps drastically simplify the code inside the PDE, and also gets us out of the business of deciding how to rename each platform. While the naming is sometimes awkward (i.e. `macos-x86_64`), the alternatives are inelegant as well, so we'll err on the side of simplicity by inheriting how the platform handles naming. Users should never see those awkward names, only Library developers.
+This `{name}-{arch}` naming style helps drastically simplify the code inside the PDE, and also gets us out of the business of deciding how to rename each platform. While the naming is sometimes awkward (i.e. `macos-x86_64`), the alternatives are inelegant as well, so we'll err on the side of simplicity by inheriting how the platform handles naming. Users will (should) never see those awkward names! And only Library developers that need additional native code will need to understand the naming, but they should already be somewhat familiar with that nomenclature if they're working with native code.
 
-As a result of these changes, the subfolders used to identify native libraries for each platform are different. As long as they used the old naming convention, old libraries will still work. But use these new names so that your library is ready for other platforms like Apple Silicon, or ARM on the  Raspberry Pi.
+As a result of these changes, the subfolders used to identify native libraries for each platform are different. *Any library that used the old naming convention (`macosx`, `windows64`, etc) correctly will still work.* But use these new names so that your library is ready for other platforms like Apple Silicon, or ARM on the Raspberry Pi.
 
 | Hardware/OS | `os.arch` | bits | 4.0 library folder | old library folder | download suffix |
 | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,6 @@ As a result of these changes, the subfolders used to identify native libraries f
 
 Technically, the Raspberry Pi releases may run on other ARM Linux installations, but they aren't tested that way. And the Raspberry Pi version includes additional libraries that are specific to the Pi. Put another way, generic Linux on ARM is not a supported platform, so we don't list it as “Linux (ARM 32-bit)” in places like Export to Application.
 
-Some libraries did not properly use the old naming system, which will cause them to break in the 4.0 release. For instance, if `dylib` and `dll` files were simply placed in the root of a library, that will no longer work.
+Some libraries did not properly use the old naming system, which will cause them to break in the 4.0 release. For instance, if `dylib` and `dll` files were simply placed in the root of a library, the library will probably not work. Moving the files into subfolders that use the naming conventions above should get them working again. If this sounds confusing, just look at how the `core` folder is laid out in the Processing software itself: it's a single library with native libraries for all six platforms to support OpenGL .
 
 You can also view the [Supported Platforms](https://github.com/processing/processing/wiki/Supported-Platforms) from 3.x, though half that information will be out of date.
