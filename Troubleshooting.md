@@ -317,124 +317,85 @@ Any code that accesses the `pixels[]` array should be placed inside `loadPixels(
 
 ### `saveXxxx()` functions and the `data` folder
 
--   *Why doesn't saveFrame (or saveStrings or saveBytes) write things to
-    the data folder?* All saveXxxx() functions use the path to the
-    sketch folder, rather than its data folder. Once exported, the data
-    folder will be found inside the jar file of the exported application
-    or applet. In this case, it's not possible to save data into the jar
-    file, because it will often be running from a server, or marked
-    in-use if running from a local file system. With this in mind,
-    saving to the data path doesn't make sense anyway. If you know
-    you're running locally, and want to save to the data folder, use
-    `saveXxxx("data/blah.dat")`.
+*Why doesn't saveFrame (or saveStrings or saveBytes) write things to the data folder?* 
 
--   Objects with alpha (lines or shapes with an alpha fill or stroke,
-    images with alpha, all fonts) are displayed in P3D and OpenGL based
-    on their drawing order. This creates some annoying effects like
-    making things opaque if they're drawn out of order with objects
-    above or beneath them. This is simply how most 3D rendering works. 
-    To improve appearance, add `hint(ENABLE_DEPTH_SORT)` to `setup()`. 
-    We don't enable this by default because it would make *all* sketches
-    slower, not just ones that need it.
+All `saveXxxx()` functions use the path to the sketch folder, rather than its data folder. Once exported, the data folder will be embedded inside the application. This makes sure that all `loadXxxx()` functions work properly—whether your app is running on Windows or Linux, or from inside a `.app` package on macOS (which often cannot be modified). But it can be a little confusing if you want to save and then load.
 
--   Names of sketches cannot start with a number, or have spaces inside.
-    This is mostly because of a restriction on the naming of Java
-    classes. I suppose if lots of people find this upsetting, we could
-    add some extra code to unhinge the resulting class name from the
-    sketch name, but it adds complexity, and complexity == bugs. :)
+The simple solution, if you need to save and then load data, is to explicitly include `data/` in the path when saving with `saveXxxx()`. This will write to the `data` folder of your sketch, or when running as an application, it will create a folder named `data` adjacent to the application, where it's safe for use. 
 
--   Mind the capitalization of built-in functions. If a method or
-    variable name is two words, usually the first word is lowercase and
-    the first letter of the second word will be capitalized. For
-    instance: keyPressed, movieEvent, mouseX, etc. If you have a
-    function called mousepressed(), it won't be called when mouse events
-    occur, because it needs the capital P on 'pressed'.
 
--   On Windows, sometimes your programs will run in a window that has a
-    Java coffee cup icon, instead of the usual Processing icon. This
-    simply means that the application is being run outside of Processing
-    as an external application. This happens when extra libraries,
-    multiple source code files (more than one tab), or extra code files
-    in the 'code' folder are employed.
+### Transparency with P2D and P3D
 
--   To use Sound, install the Sound Library via Sketch > Add Library... > Sound. 
-    The ancient `PSound` class no longer exists, and Minim 
-    (the library used in 2.x) is no longer maintained and not included in Processing 3.
+Objects with alpha (lines or shapes with an alpha fill or stroke, images with alpha, all fonts) are displayed in P3D and OpenGL based on their drawing order. This creates some unfortunate effects like making things opaque if they're drawn out of order with objects above or beneath them. This is simply how 3D rendering works. 
 
--   Processing sketches have a default frameRate setting of 60. 
-    This prevents sketches from needlessly running too
-    fast and throttling the CPU. However, this is only the "maximum"
-    frame rate, if a lot of computation is in the code, the sketch will
-    attempt to use as much CPU as is available. On Windows, this can
-    sometimes cause audio hiccups when an MP3 player is running at the
-    same time, or another application is trying to do something
-    simultaneously. To fix the audio issue, add a delay(5) or delay(10)
-    to your code, which will give five or ten milliseconds to other
-    applications so they can breathe. For other applications, you may
-    have to set the frameRate() lower, or use a longer delay().
+To improve appearance, add `hint(ENABLE_DEPTH_SORT)` to `setup()`. We don't enable this by default because it would make *all* sketches slower, not just ones that need it.
 
--   If your sketch is based on Java Mode, where you explicitly say
-    that the class extends PApplet, then the preprocessor assumes that
-    you know what you're doing. You'll have to make sure that your code
-    is named properly. This means that if you have "public class PooTime
-    extends PApplet" at the beginning of your sketch, you bet your a--
-    the tab will need to be named PooTime. If not, your code isn't gonna
-    run. I mean, c'mon... You know what you're doing, right? This is
-    also true when exporting to an application.
 
--   Don't name your sketch the same thing as a library or other class
-    that's used in your sketch. For instance, your sketch shouldn't be
-    named "Server" if you've imported the net library, because it
-    already has something called Server. You can be more creative than
-    that.
+### Sketch Name Restrictions
 
-### Things that we probably can't fix
+Names of sketches cannot start with a number, or have spaces inside. This is mostly because of a restriction on the naming of Java classes. 
 
-Some things are out of our control, or not actually bugs:
+Also: don't name your sketch the same thing as a library or other class that's used in your sketch. For instance, your sketch shouldn't be named “Server” if you've imported the net library, because it already has a class called `Server`. You can be more creative than that.
 
-#### All Platforms
 
--   If you're using coordinates larger than (or near) 16,384 (2^15) or 32,768 (2^16), 
-    you're likely to have problems. This is because of low-level hardware 
-    and operating system limits, and not something that we can control.
-    In fact, it's *so* out of our control that it's difficult when you'll
-    hit these issues: what operating systems, what hardware, etc. 
-    Bottom line: just use smaller numbers.
+### Capitalization of Function Names
 
--   If you're seeing a `sun.dc.pr.PRException`, it's because you're trying
-    to draw something that's waaaaay off screen (like an x coordinate of
-    -100,000 or something nutty like that).
+Mind the capitalization of built-in functions. If a method or variable name is two words, usually the first word is lowercase and the first letter of the second word will be capitalized. For instance: `keyPressed`, `movieEvent`, `mouseX`, etc. 
 
--   A long sketch menu that goes off the edge of the screen? Doesn't
-    scroll properly? There's not much we can do. This is a java issue
-    which happens on most platforms. To get around it, you can organize
-    your sketches into subfolders which will appear as submenus (be sure
-    to quit before reorganizing, and then restart when finished).
+If you have a function called `mousepressed()`, it won't be called when mouse events occur, because it needs the capital P on 'pressed'.
 
-#### Windows
 
--   The system clock sometimes goes weird, especially when using
-    frameRate() or delay(). This is a [long-standing
-    bug](http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=4500388)
-    with the Windows version of the Java VM. According to someone on the
-    Sun web site: “This bug has been fixed in bug no 4500388 and one
-    requires a PRODUCT FLAG to use the fix. This flag and fix are
-    available in 1.3.1\_4, 1.4.0\_2, 1.4.1 and 1.4.2. But for Java to
-    actually use the fix, open your Java Plug-in Control Panel in the
-    section 'Java Runtime Parameters' just enter:
-    -XX:+ForceTimeHighResolution”
+### `frameRate()` can't go any higher
 
--   Create Font sometimes crashes on Windows, bringing down the whole
-    environment. This seems to be a Java bug, because it's not a Java
-    exception, but a full crash.
+Processing sketches have a default `frameRate` setting of 60. This prevents sketches from needlessly running too fast and using up excess CPU and battery. 
 
--   Hard crashses that write `hs_err_pid10XX.txt` files are errors inside
-    the Java VM, and often something that's out of our control.
+However, 60 is only the “maximum” frame rate, if a lot of computation is in the code, the sketch will attempt to use as much CPU as is available. You can see the current `frameRate` by adding this line to your sketch:
 
-#### Linux
+```processing
+println(frameRate);
+```
 
--   The following message (or messages like it) on startup:
+Because printing to the console a lot can slow down the frame rate that you're trying to check, you can also set it to only print on every 10th frame by using `frameCount` and the `%` (modulo) operator:
 
-`Warning: Cannot convert string "-b&h-lucida-medium-r-normal-sans-*-140-*-*-p-*-iso8859-1" to type FontStruct. `
+```processing
+if (frameCount % 10 == 0) {
+  println(frameRate);
+}
+```
+
+
+### Coordinates larger than 16000 or 32000
+
+If you're using coordinates larger than (or near) 16,384 (2^15) or 32,768 (2^16), you're likely to have problems. This is because of low-level hardware and operating system limits, and not something that we can control. In fact, it's *so* out of our control that it's difficult when you'll hit these issues: what operating systems, what hardware, etc. Bottom line: just use smaller numbers.
+
+
+### Too Many Tabs
+
+Processing is designed to make it easy to create quick sketches: short code that might be one or three or even six tabs. It's not great—or intended to be used—for larger projects. This is an intentional design decision to keep it simple for the vast majority of users. We're not trying to create a full-featured IDE.
+
+If you have more then 3-5 tabs, you're better off with IntelliJ or Eclipse or even Visual Studio Code. While the PDE may still work with a dozen tabs, we just don't recommend it, and have no plans to make changes to support it further.
+
+
+### The Windows Clock
+
+> Note: need to verify if this one is still an issue. It was a major problem on Windows years ago, but I'm not sure if that's still the case. [fry 220807]
+
+The system clock sometimes goes weird, especially when using `frameRate()` or `delay()`. This is an [old bug](https://web.archive.org/web/20200510044707/https://bugs.java.com/bugdatabase/view_bug.do?bug_id=4500388) with the Windows version of the Java VM. 
+
+According to someone on the site: “This bug has been fixed in bug no 4500388 and one requires a PRODUCT FLAG to use the fix. This flag and fix are available in 1.3.1\_4, 1.4.0\_2, 1.4.1 and 1.4.2. But for Java to actually use the fix, open your Java Plug-in Control Panel in the section 'Java Runtime Parameters' just enter: `-XX:+ForceTimeHighResolution`”
+
+
+### `hs_err_pidXXXX.txt` Files
+
+Hard crashses that write `hs_err_pid10XX.txt` files are errors inside the Java VM, and almost always something that's out of our control.
+
+
+### “Cannot convert string … to type FontStruct” on Linux
+
+> Note: need to verify if this one is still an issue. It was extremely common on Linux, but we may even be suppressing these messages these days. I can't recall. [fry 220807]
+
+The following message (or messages like it) on startup:
+
+    Warning: Cannot convert string "-b&h-lucida-medium-r-normal-sans-*-140-*-*-p-*-iso8859-1" to type FontStruct.
 
 This is just a Java issue, but doesn't seem to affect anything.
