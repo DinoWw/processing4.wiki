@@ -87,8 +87,4 @@ This means that the application is not fully signed and notarized. To fix, there
 
 # Linux
 
-* The Linux application is just a shell script, which can probably be used on most Unix platforms (there's almost nothing to it).
-
-
-
-
+* The Linux application is just a shell script, which can probably be used on most Unix platforms.
