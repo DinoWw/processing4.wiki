@@ -37,7 +37,7 @@ If you're stuck or want to talk about your work, head over to the [forum](https:
 
 ## I downloaded a new version and my code no longer works!
 
-Read the [changes](https://github.com/processing/processing4/blob/main/build/shared/changes.md) file that's included with the download (or use that link to read the online version). Things change between releases, and something may have broken your code, or your code may be using something unsupported, which no longer behaves.
+Read the [revisions](https://github.com/processing/processing4/blob/main/build/shared/revisions.md) file that's included with the download (or use that link to read the online version). Things change between releases, and something may have broken your code, or your code may be using something unsupported, which no longer behaves.
 
 
 ## I'm trying to run some code I found on the web, and it doesn't work

@@ -79,7 +79,7 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 * Fixed aspect ratio option/“designed” width/height (done in beta 6)
     * Something like `aspect(1920, 1080)`, which would maintain that aspect ratio, no matter how the window might be resized. Mouse coordinates will be scaled to the original code, while aspect ratio is maintained even as the sketch window size is changed. I use this on a regular basis in my own work, but don't have a good idea for how to name it properly, otherwise we'd include it now.
-    * It's called `windowRatio()` in beta 6. Check out the [changes](https://github.com/processing/processing4/blob/master/build/shared/changes.md) page for more details on how to use it.
+    * It's called `windowRatio()` in beta 6. Check out the [revisions](https://github.com/processing/processing4/blob/master/build/shared/revisions.md) page for more details on how to use it.
 
 * Move more of the utility functions in `PApplet` into a `PUtil` class that doesn't require a `PApplet` instance. I often wind up building quasi versions of this in professional work, which undermines the point of reusable code.
 

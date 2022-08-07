@@ -42,7 +42,7 @@ When you're creating a new issue, there is an “issue template” which includ
 
 If your code worked in version 3 and has a problem in version 4, read the [Changes in 4.0](https://github.com/processing/processing4/wiki/Changes-in-4.0) page.
 
-If it worked in a previous version of Processing 4, read the [release notes](https://github.com/processing/processing4/blob/main/build/shared/changes.md) page for clues about what might be different.
+If it worked in a previous version of Processing 4, read the [revisions](https://github.com/processing/processing4/blob/main/build/shared/revisions.md) page for clues about what might be different.
 
 
 ## Processing won't start! Nothing happens when I click “Run”!
