@@ -79,10 +79,11 @@ This means that the application is not fully signed and notarized. To fix, there
 
 * Use this code to set the icon used in the title bar:
 
-```processing
-PImage titlebaricon = loadImage("myicon.png");
-surface.setIcon(titlebaricon);
-```
+    ```processing
+    PImage icon = loadImage("myicon.png");
+    surface.setIcon(icon);
+    ```
+
 
 # Linux
 
