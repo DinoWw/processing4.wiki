@@ -74,9 +74,26 @@ If it worked in a previous version of Processing 4, read the [revisions](https:/
 
 * **When using P2D and P3D** – If you're having trouble with P2D or P3D (which use OpenGL graphics), update your graphics drivers. This is almost always the cause of problems in P2D and P3D.
 
-* **(Temporarily) disable virus scanning** Try disabling any virus scanning software. It might be holding things up, especially when libraries have been imported. Bitdefender is [known to cause problems](https://github.com/processing/processing/issues/4757) that we cannot fix. And Windows Defender sometimes delays the Processing download or breaks the software before it can be used, by removing files that are incorrectly marked as “malicious.”
+* **(Temporarily) disable virus scanning** Try disabling any virus scanning software. More about this below, but it might be holding things up, especially when libraries have been imported. Bitdefender is [known to cause problems](https://github.com/processing/processing/issues/4757) that we cannot fix. 
 
-**macOS**
+### Viruses and Trojans
+
+**Windows Defender says this software is a virus! Microsoft Windows says it's a trojan!**
+
+It's not. Unfortunately, each Processing release seems to eventually get tagged as a virus or trojan on Windows. This seems to be [getting](https://github.com/processing/processing4/issues?q=is%3Aissue+sort%3Aupdated-desc+virus+is%3Aclosed+) [more](https://github.com/processing/processing4/issues?q=is%3Aissue+sort%3Aupdated-desc+trojan+is%3Aclosed+) [frequent](https://github.com/processing/processing/issues?q=is%3Aissue+sort%3Aupdated-desc+trojan+is%3Aclosed+) over time. I'd be more concerned if Microsoft agreed with itself on *what* virus or trojan the software included, but it's different each time.
+
+Windows Defender sometimes delays the Processing download (at the end of the download, your browser may keep spinning), or even breaks the software before it can be used, by removing files that are incorrectly marked as “malicious.”
+
+We’ve started submitting each release to Microsoft so that it won't flag us in error. If you see an error like this, make sure you're using the latest version of the software. 
+
+But then again, why trust me? I'm just an anonymous voice inside a wiki document. I could be the virus itself! Or am I a trojan? If you don't trust me (especially now), please submit the software download to Microsoft yourself using [this link](https://www.microsoft.com/en-us/wdsi/filesubmission). They will investigate and hopefully remove the detection.
+
+Longer-term we probably need to [sign the software](https://github.com/processing/processing4/issues/25) but we haven’t had time to figure it all out, and it may also cost us a few hundred dollars a year.
+
+Also note that Processing releases for Windows are done inside a Virtual Machine that are only used for Processing releases. No other connections to the internet, so it’d be super hard to get a virus in there. It's not *impossible*, but over 280 releases, 21 years, and tens of millions of downloads, we’ve had just one—in maybe 2002?—that was infected (and that was before the virtual machine was an option, and I couldn't afford a dedicated Windows machine for testing). It was removed and replaced within a couple hours.
+
+
+## macOS
 
 * Make sure your version of OS X is supported. See the [Supported Platforms](Supported-Platforms) page for more information.
 
