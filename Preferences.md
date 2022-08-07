@@ -1,4 +1,4 @@
-# Customization Options
+# Customizing the PDE
 
 **What's included, what's not** – Not all preferences are available in the “Preferences” window from the software. We try to make a decision about which items to include based on maximum utility for the highest number of people, and leave out extra options that are less necessary for day-to-day use. More options just makes things more confusing for users, so for each option, we have to ask ourselves whether adding the option to the Preferences window is helpful enough that it is worth the additional clutter or making the window more overwhelming.
 
@@ -10,6 +10,27 @@
 ### Completion
 
 * `pdex.completion.trigger = false` – Setting this to `true` will show completions automatically, not just after ctrl-space.
+
+
+### Sketchbook and Settings Location
+
+The sketchbook folder location can always be changed from the Preferences window, which is enough for most users. The default location for the user's “sketchbook” is a subfolder of the “Documents” folder in their home directory. 
+
+To use a different *default* location, you can modify the Processing download by adding `sketchbook.path.four` to `defaults.txt` before distributing the application itself. This can be used for school computer labs or other places that it might be necessary to override the location without user involvement.
+
+The default location for `preferences.txt` is unique to each operating system. The location is listed at the bottom of the Preferences window, but is generally: 
+
+* Users → [username] → AppData → Roaming → Processing → preferences.txt (on Windows)
+
+* ~/Library/Processing/preferences.txt (on macOS)
+
+* ~/.config/processing/preferences.txt (on Linux)
+
+To change the *default* location of the `preferences.txt` file (as well as the rest of that `Processing` folder that contains other required settings and information), create a file inside the `lib` folder of the Processing download called `settings.txt`. In that file, add a line that reads `settings.path=/your/settings/location` (replacing `/your/settings/location` with the place you'd like the settings folder to live).
+
+> On macOS, to find the `lib` folder you'll need to right-click Processing.app, select “Show Package Contents” and navigate to Contents → Java → lib.
+
+Changing the settings path and the default sketchbook location will even give you a completely portable version of Processing that can be run from a USB stick.
 
 
 ### Tabs and Spaces
