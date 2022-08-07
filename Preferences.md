@@ -20,4 +20,4 @@
 
 ### Proxies
 
-This section needs to be written. There are a few notes [defaults.txt]() but also a few open issues regarding proxy support ([#3891](https://github.com/processing/processing/issues/3891), [#438](https://github.com/processing/processing4/issues/438)). Please help!
+This section needs to be written. There are a few notes [defaults.txt](https://github.com/processing/processing4/blob/main/build/shared/lib/defaults.txt). However, there are also a few open issues regarding proxy support such as [3891](https://github.com/processing/processing/issues/3891) and [438](https://github.com/processing/processing4/issues/438). Please help!
