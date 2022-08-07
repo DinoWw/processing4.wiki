@@ -42,3 +42,7 @@ Changing the settings path and the default sketchbook location will even give yo
 ### Proxies
 
 This section needs to be written. There are a few notes [defaults.txt](https://github.com/processing/processing4/blob/main/build/shared/lib/defaults.txt). However, there are also a few open issues regarding proxy support such as [3891](https://github.com/processing/processing/issues/3891) and [438](https://github.com/processing/processing4/issues/438). Please help!
+
+If your proxy requires a username/password, that's not currently supported. There's an [open issue](https://github.com/processing/processing/issues/5203) about that too. 
+
+Again, we need help from people who are working in proxied environments to help us implement and test these features. We don't have access to such an environment, but know that it's important for many schools and places that we'd like to support.
