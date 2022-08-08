@@ -402,9 +402,11 @@ The system clock sometimes goes weird, especially when using `frameRate()` or `d
 According to someone on the site: “This bug has been fixed in bug no 4500388 and one requires a PRODUCT FLAG to use the fix. This flag and fix are available in 1.3.1\_4, 1.4.0\_2, 1.4.1 and 1.4.2. But for Java to actually use the fix, open your Java Plug-in Control Panel in the section 'Java Runtime Parameters' just enter: `-XX:+ForceTimeHighResolution`”
 
 
-### `hs_err_pidXXXX.txt` Files
+### `EXCEPTION_ACCESS_VIOLATION` and `hs_err_pidXXXX.txt` Files
 
-Hard crashses that write `hs_err_pid10XX.txt` files are errors inside the Java VM, and almost always something that's out of our control.
+Hard crashes that write `hs_err_pid10XX.txt` files are errors inside the Java VM, and almost always something that's out of our control.
+
+In some cases, we can find things that might trigger the problem, but it's more likely than not to be a Java problem, or something inside native code from a library that's included.
 
 
 ### “Cannot convert string … to type FontStruct” on Linux
