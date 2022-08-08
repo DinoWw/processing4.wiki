@@ -1,5 +1,7 @@
 # Customizing the PDE
 
+A (very) partial list of some of the things that can be configured in the `preferences.txt` file.
+
 **What's included, what's not** – Not all preferences are available in the “Preferences” window from the software. We try to make a decision about which items to include based on maximum utility for the highest number of people, and leave out extra options that are less necessary for day-to-day use. More options just makes things more confusing for users, so for each option, we have to ask ourselves whether adding the option to the Preferences window is helpful enough that it is worth the additional clutter or making the window more overwhelming.
 
 **Where is preferences.txt?** – The location for the `preferences.txt` file can be seen at the bottom of the Preferences window. Click the link to view the file's parent folder. Do not edit the file while Processing is running, because your changes will be overwritten.
@@ -10,6 +12,15 @@
 ### Completion
 
 * `pdex.completion.trigger = false` – Setting this to `true` will show completions automatically, not just after ctrl-space.
+
+
+### Sketch Tabs and Underscores
+
+In Processing 4.0, underscores are not shown by default in tab names. This makes the tabs look a little cleaner, especially for the default sketch naming scheme (`sketch_YYMMDD` with the year, month, and day).
+
+If you miss the underscores, you can bring them back with:
+
+    sketch.name.replace_underscore = false
 
 
 ### Sketchbook and Settings Location
