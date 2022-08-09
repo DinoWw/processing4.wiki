@@ -1,1 +1,10 @@
-Welcome to the processing4 wiki!
+## Welcome to the processing4 wiki!
+
+- **[[FAQ|FAQ]]**: 
+- **[[Changes in 4.0|Changes-in-4.0]]**: What changed in Processing 4.0 from 2.x
+- **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
+- **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
+- **[[Preferences|Preferences]]**: 
+- **[[Themes|Themes]]**: 
+- **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
+- **[[Exorcising AWT|Exorcising-AWT]]**: 
