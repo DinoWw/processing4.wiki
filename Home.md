@@ -7,4 +7,4 @@
 - **[[Preferences|Preferences]]**: A (very) partial list of some things that can be configured
 - **[[Themes|Themes]]**: Processing 4 has a new set of colors and overall design
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
-- **[[Exorcising AWT|Exorcising-AWT]]**: 
+- **[[Exorcising AWT|Exorcising-AWT]]**: Disconnecting Java AWT (Abstract Window Toolkit)
