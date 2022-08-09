@@ -4,7 +4,7 @@
 - **[[Changes in 4.0|Changes-in-4.0]]**: What changed in Processing 4.0 from 3.x
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
 - **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
-- **[[Preferences|Preferences]]**: 
+- **[[Preferences|Preferences]]**: A (very) partial list of some things that can be configured
 - **[[Themes|Themes]]**: 
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
 - **[[Exorcising AWT|Exorcising-AWT]]**: 
