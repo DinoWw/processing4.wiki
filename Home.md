@@ -5,6 +5,6 @@
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
 - **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
 - **[[Preferences|Preferences]]**: A (very) partial list of some things that can be configured
-- **[[Themes|Themes]]**: 
+- **[[Themes|Themes]]**: Processing 4 has a new set of colors and overall design
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
 - **[[Exorcising AWT|Exorcising-AWT]]**: 
