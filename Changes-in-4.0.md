@@ -24,6 +24,8 @@ The primary goal of Processing 4.0 is to keep your code running for a long time.
 
 * The move to Java 17 instead of Java 8 is a significant shift, and may cause things to break. We've done our best to minimize that! For most people, it will seem like nothing is different.
 
+* If you're using the `FX2D` renderer, you'll need to use Sketch → Import Library to add the JavaFX library to your sketch. Newer JavaFX releases are *significantly* larger, so we had to make it an optional library.
+
 * It is possible that some Library, Mode, or Tool contributions won't work with this release. You may want to use a separate sketchbook folder for your Processing 4 projects, so that you can install Libraries, Modes, and Tools that you know will work properly.
 
 * There is no 32-bit support, except for on the Raspberry Pi. The supported platforms will be Windows 10 (64-bit), Linux (Ubuntu 20.04, 64-bit), and macOS Big Sur and Monterey. 
