@@ -3,13 +3,13 @@ The primary goal of Processing 4.0 is to keep your code running for a long time.
 
 ## What's New in Processing 4?
 
-* Visit *Tools → Theme Selector* to choose a color theme. We've implemented the new themes so that the environment feels more personal. You can also customize them yourself. More details [here](https://github.com/processing/processing4/wiki/Themes).
+* Visit *Tools → Theme Selector* to choose a color theme. We like how this helps the environment feel more personal. You can also customize them yourself! More details [here](https://github.com/processing/processing4/wiki/Themes).
 
 * Not fond of the default `sketch_220809a` naming system? You can also select an alternate naming scheme in the Preferences window. It's also possible to create your own word list for generating sketch names.
 
 * We've added a new `windowRatio()` command that helps automatically resize your sketches whenever the window size changes. Youn can read about it in the [release notes for beta 7](https://github.com/processing/processing4/releases/tag/processing-1282-4.0b7), but a reference page is coming soon.
 
-* There's a new Movie Maker tool (based on ffmpeg) that can create animated GIFs as well as high-resolution lossless MPEG videos. Visit *Tools → Movie Maker* to try it out.
+* There's a new Movie Maker tool (based on [ffmpeg](https://ffmpeg.org/)) that can create animated GIFs as well as high-resolution lossless MPEG videos. Visit *Tools → Movie Maker* to try it out.
 
 * Apple Silicon is now supported (and very speedy!)
 
@@ -20,13 +20,15 @@ The primary goal of Processing 4.0 is to keep your code running for a long time.
 * Processing 4.0 also includes hundreds of bug fixes and usability updates. You can see the gory details in the [revisions](https://github.com/processing/processing4/blob/master/build/shared/revisions.md) document.
 
 
-## Troubleshooting 3.0 sketches in 4.0
+## Troubleshooting 3.0 sketches
 
 * The move to Java 17 instead of Java 8 is a significant shift, and may cause things to break. We've done our best to minimize that! For most people, it will seem like nothing is different.
 
 * It is possible that some Library, Mode, or Tool contributions won't work with this release. You may want to use a separate sketchbook folder for your Processing 4 projects, so that you can install Libraries, Modes, and Tools that you know will work properly.
 
 * There is no 32-bit support, except for on the Raspberry Pi. The supported platforms will be Windows 10 (64-bit), Linux (Ubuntu 20.04, 64-bit), and macOS Big Sur and Monterey. 
+
+* Please, please, please use the 4.0 release. It's drastically better, and we don't have time to support 3.x as well. If you run into problems, [let us know](https://github.com/processing/processing4/issues) and we'll try to fix it.
 
 
 ## Changes in every 4.0 release
