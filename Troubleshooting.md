@@ -9,16 +9,7 @@ Please use the [forum](https://discourse.processing.org/) for general troublesho
 
 * Second, check [the Forum](https://discourse.processing.org). **The Forum is the place for “why isn't this working?” questions.** 
 
-* Third, search the [issues list](https://github.com/processing/processing4/issues) to see if your problem has already been reported. 
-
-
-## What *Not* To Do
-
-Please do not:
-
-*  That's not helpful (see below).
-
-* Reinstall Java, it [does nothing](https://github.com/processing/processing4/wiki/Supported-Platforms#java) and just adds to the noise.
+* Third, search the [issues list](https://github.com/processing/processing4/issues) to see if your problem has already been reported.
 
 
 ## If it's a bug…
@@ -51,7 +42,7 @@ If it worked in a previous version of Processing 4, read the [revisions](https:/
 
     1. Create an empty folder.
     2. In the Preferences window, set the sketchbook folder to point to this location.
-    3. Try restarting Processing.
+    3. Restart Processing.
 
     If that works, you can start moving code and libraries back, bit by bit.
 
