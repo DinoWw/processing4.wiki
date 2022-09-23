@@ -42,9 +42,9 @@ Read the [revisions](https://github.com/processing/processing4/blob/main/build/s
 
 ## I'm trying to run some code I found on the web, and it doesn't work
 
-The code may be using syntax from an older release of Processing. Information about updating your code can be found at the [changes](Changes in 4.0 "wikilink") page which covers the differences between version 4 and version 3 and earlier.
+The code may be using syntax from an older release of Processing. Information about updating your code can be found at the [changes page](https://github.com/processing/processing4/wiki/Changes-in-4.0) that covers the differences between version 4 and version 3 and earlier.
 
-Also check [revisions.md](https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.md), which covers incremental differences between 4.0 releases.
+Also check [revisions.md](https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.md), which covers incremental differences between each release that we post (4.0, 4.0.1, etc).
 
 
 ## On what platforms can I run Processing?
