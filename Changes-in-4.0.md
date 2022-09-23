@@ -5,7 +5,7 @@ The primary goal of Processing 4.0 is to keep your code running for a long time.
 
 * Visit *Tools → Theme Selector* to choose a color theme. We like how this helps the environment feel more personal. You can also customize them yourself! More details [here](https://github.com/processing/processing4/wiki/Themes).
 
-* Not fond of the default `sketch_220809a` naming system? You can also select an alternate naming scheme in the Preferences window. It's also possible to create your own word list for generating sketch names.
+* Not fond of the default `sketch_220809a` naming system? You can also select an alternate naming scheme in the Preferences window. It's also possible to [create your own word list](https://github.com/processing/processing4/wiki/Naming-Sketches) for generating sketch names.
 
 * We've added a new `windowRatio()` command that helps automatically resize your sketches whenever the window size changes. Youn can read about it in the [release notes for beta 7](https://github.com/processing/processing4/releases/tag/processing-1282-4.0b7), but a reference page is coming soon.
 
