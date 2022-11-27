@@ -1,6 +1,7 @@
-This is an update of the [Localization](https://github.com/processing/processing/wiki/Localization) wiki page for Processing 3. 
+This is an update of the [Localization](https://github.com/processing/processing/wiki/Localization) wiki page from Processing 3. This page covers Localization and Internationalization for Processing 4.
 
-We've put a huge amount of work into making it possible for Processing to run in multiple languages. It's been great to see all the help from the community, which has provided several new languages and continued to refine them. Join us and contribute!
+We've put a huge amount of work into making it possible for Processing to run in multiple languages. Initially developed in the United States and first used publicly in a course in Japan, support for multiple locales has always been a huge priority. It's been great to see all the help from the community, which has provided several new languages and continued to refine them. Join us and contribute!
+
 
 ## Two ways to get started
 
@@ -10,6 +11,7 @@ If you'd like to help the community by adding a new language or improving an exi
 
 2. If you're not comfortable with building from source, simply make a folder called `languages` inside your sketchbook. Then copy a `.properties` file from the `languages` folder inside your Processing download, and edit away. You'll need to restart Processing to see the changes. 
 
+
 ## Translating Processing to a new language
 
 If you are translating to a new language, there are a couple of things you will need to setup first before it works.
@@ -18,6 +20,14 @@ If you are translating to a new language, there are a couple of things you will 
  * Add your new language code to the `build/shared/lib/languages/languages.txt` file.
  * Translate strings in the file you just copied (change only the text after the `=` sign)
  * Rebuild the project and restart Processing to see the changes
+
+
+## Language Tags
+
+Processing 4.1 adds support for extended language tags, which made available a Traditional Chinese (`zh_TW`) translation in addition to the previously available Simplified Chinese translation (originally `zh`, now renamed to `zh_CN`). 
+
+You can see the full list of supported language tags [here](https://www.oracle.com/java/technologies/javase/jdk17-suported-locales.html#modules). We will keep the existing two-digit tags in place for now, and update them as needed when new language translations are added.
+
 
 ## Improving an existing translation
 
@@ -47,6 +57,7 @@ If you call it with a language code as an argument:
 It will compare the keys for that language against the keys in the default language .properties file. Again, the behavior with regards to indented lines is similar: those lines appear in the corresponding language file but were removed from the default one.
 
 You can get false positives occasionally from this tool, depending on how the actual code is split into lines. Be sure to check for usages in the source code before removing or renaming any obsolete key.
+
 
 ## Shortcuts and Key Bindings
 
