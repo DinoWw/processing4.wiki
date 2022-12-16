@@ -14,10 +14,13 @@ If you'd like to help the community by adding a new language or improving an exi
 
 ## Translating Processing to a new language
 
-If you are translating to a new language, there are a couple of things you will need to setup first before it works.
+Translations are stored in the `lib/languages` folder inside the Processing download. If you'd like to see existing translations, you can see an online version [here](https://github.com/processing/processing4/tree/main/build/shared/lib/languages).
 
- * Copy the default translation at `build/shared/lib/languages/PDE.properties` to `build/shared/lib/languages/PDE_xx.properties` where `xx` is the Java code for your language (usually the ISO 639-1 code).
- * Add your new language code to the `build/shared/lib/languages/languages.txt` file.
+To translate to a new language, follow these steps:
+
+ * Copy the default translation at `build/shared/lib/languages/PDE.properties` to `build/shared/lib/languages/PDE_xx.properties` where `xx` is the Java code for your language.
+    * This should be the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
+    * If needed, you can also specify a variant, for instance we have `PDE_zh-CN.properties` for Chinese (Simplified) and `PDE_zh-TW.properties` (for Chinese (Traditional).
  * Translate strings in the file you just copied (change only the text after the `=` sign)
  * Rebuild the project and restart Processing to see the changes
 
