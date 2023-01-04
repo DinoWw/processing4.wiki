@@ -165,7 +165,7 @@ Unfortunately, there's no obvious language to move to: JavaScript gives us the w
 A few approaches, sometimes with pros and cons:
 
 * A full port of Processing to JavaScript/Node/etc
-    * p5.js is not a port (nor should it be!)
+    * p5.js [is not a port](https://github.com/processing/p5.js/wiki/p5.js-overview) (nor should it be)
     * …though done the wrong way, this could be a lot of duplicate effort
     * It would be nice to be able to translate existing projects in a more line-by-line way
     * Sharing via the web is hugely important
