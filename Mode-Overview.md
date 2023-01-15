@@ -1,14 +1,14 @@
-Modes, also called _language modes_, allow Processing users to code and run sketches in different code languages and on different platforms. The default mode built-in to the Processing Development Environment (PDE) is called "Java", and compiles Processing code (with its Java-like syntax) to run sketches on the Java Virtual Machine (JVM). The name of the selected mode for each sketch appears in the small drop-down menu in the corner of that sketch. To begin a sketch in a different mode, create a new blank sketch and then select a different mode type from that drop-down before editing the sketch contents.
+Modes allow Processing users to code and run sketches in different languages and on different platforms. The default Mode in the Processing Development Environment (PDE) is called “Java Mode”, and compiles Processing code (with its Java-like syntax) to run sketches on the Java Virtual Machine (JVM). The name of the selected mode for each sketch appears in the small drop-down menu in the upper-right corner of the sketch window. To begin a sketch in a different mode, create a new blank sketch and then select a different mode type from that drop-down before editing the sketch contents.
 
-Additional modes may be installed and include Android Mode, Coffeescript mode, Python mode, p5.js, and Processing.R, among others.
+Additional modes may be installed and include Android Mode, Python Mode, p5.js Mode, CoffeeScript, Processing.R, among others.
 
 
 ## Installing modes
 
-In PDE, modes may be installed via via the Contributions Manager "Modes" tab. A shortcut to this tab from any sketch window is the mode dropdown menu > Add Mode. For more on Modes in the PDE interface, see [Environment > Programming modes](https://processing.org/reference/environment/#Programming_modes).
+In PDE, modes may be installed via via the Contributions Manager "Modes" tab. A shortcut to this tab from any sketch window is the mode dropdown menu → Manage Modes. For more on Modes in the PDE interface, see the [Environment](https://processing.org/environment/#adding-libraries-tools-and-modes) reference page.
 
-> Note: Modes are distributed through PDE, however there are some modes, like CoffeeScript mode and Processing.py which are no longer compatible with PDE 3 - they only run on PDE 2 and earlier.
->
+> Note: Modes are distributed through PDE, however there are some Modes, like CoffeeScript, which are no longer compatible with Processing 3 and later. (They only run on Processing 2 and earlier.)
+
 > Other projects are related to or inspired by Processing but that are not distributed as modes. They are available as stand-alone applications. Examples include JRubyArt, p5py, and pyp5js.
 
 
@@ -20,7 +20,7 @@ Modes also target different platforms: p5.js runs in the web browser, Android mo
 
 Modes are compiled anr/or run on diffent platforms. This affects whether and how modes can access Processing (Java) libraries -- or libraries in their own language. The following table lists some currently available modes in PDE, what platform they run on, and their access to P5 libs and/or native libs.
 
-| Mode    | Language   | Runs on    | P5 libs | language libs |
+| Mode    | Language   | Runs on    | Processing libraries | Language libraries |
 | ------- | ---------- |----------- | ------- | ------------- |
 | Java    | Processing | Java JVM   | all     | any Java      |
 | Android | Java       | Android    | many    | Android Java  |
@@ -29,9 +29,9 @@ Modes are compiled anr/or run on diffent platforms. This affects whether and how
 | Python  | Python 2   | Jython/JVM | many    | any Java, pure Python 2 |
 | R       | R          | Renjin/JVM | many    | any Java, some R |
 
-Differences in how and where a mode runs affect how that mode can access other Processing code or language libraries. p5.js runs in JavaScript, so it can interact natively with other JavaScript libraries developed for the web--but it cannot use Processing contributed libraries developed in Java, as they will not run in a browser JavaScript engine. By contrast, the Python and R modes run as Java, so they can load many of the same Java libraries that are available for the default Processing mode. However, unlike p5.js these modes are limited in what libraries they can use from their "native" language: Python mode's Jython interpreter [can import](https://www.jython.org/faq3.html) most "pure" (uncompiled) Python 2 packages without compiled dependencies, while R mode's Renjin maintains a [list compatible R packages](http://packages.renjin.org/). Compiled libraries, scientific libraries, and libraries with many dependencies tend not to work.
+Differences in how and where a mode runs affect how that mode can access other Processing code or language libraries. p5.js runs in JavaScript, so it can interact natively with other JavaScript libraries developed for the web—but it cannot use Processing contributed libraries developed in Java, as they will not run in a browser JavaScript engine. By contrast, the Python and R modes run as Java, so they can load many of the same Java libraries that are available for the default Processing mode. However, unlike p5.js these modes are limited in what libraries they can use from their "native" language: Python mode's Jython interpreter [can import](https://www.jython.org/faq3.html) most "pure" (uncompiled) Python 2 packages without compiled dependencies, while R mode's Renjin maintains a [list compatible R packages](http://packages.renjin.org/). Compiled libraries, scientific libraries, and libraries with many dependencies tend not to work.
 
-> Note: some libraries are published for multiple modes, with e.g. a Java mode and p5.js version.
+> Note: some libraries are published for multiple modes, with e.g. a Java Mode and p5.js version.
 
 
 ## Where to Put Modes
@@ -111,11 +111,13 @@ maxRevision =
 
 The file may be hand-edited. However, many modes generate them automatically at build time. For example, Python mode uses a [mode.properties](https://github.com/jdf/processing.py/blob/master/mode/mode.properties) template file which is filed out during the build process, e.g. using Eclipse.
 
+> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that using ISO 8859-1 encoding.
+
 #### 2. Build and package: the mode .zip file
 
 This is the downloadable and installable release of your mode. It is created during your build process, e.g. using Eclipse.
 
-> **Documentation on how to author and build a mode is currently incomplete.**
+> **Documentation on how to author and build a Mode is currently incomplete.**
 
 #### 3. Release: publishing the mode
 

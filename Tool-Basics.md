@@ -120,8 +120,6 @@ ColorSelectorPlusTool/tool/ColoSelectorPlusTool.jar
 ```
 In `tool.properties`, you should include the following attributes:
 ```
-# UTF-8 supported.
-
 # The name of your tool as you want it formatted.
 name = HelloTool
 
@@ -177,6 +175,9 @@ prettyVersion = 0.1.1  # This is treated as a String
 minRevision = 0
 maxRevision = 227
 ```
+
+> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that using ISO 8859-1 encoding.
+
 ## Advertising Your Tool
 Starting with Processing 2.0, tools that are advertised on [Processing's website](http://processing.org/reference/tools) also have the option of being advertised through the PDE. To support this, you'll need to include a `tool.properties` file with your tool and make a few changes to how it's hosted on your server.
 

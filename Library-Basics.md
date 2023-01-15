@@ -1,4 +1,4 @@
-A very basic example to build a Processing library from scratch. Note that there are significant changes in 2.0 (starting with beta 7 in particular) to how events are handled.
+A very basic example to build a Processing library from scratch. 
 
 ```java
 package libraryexample;
@@ -20,12 +20,12 @@ public class BasicLibrary {
 }
 ```
 
-Usually you'll need to pass "this" to a library's constructor so that the library can access functions from PApplet, e.g. graphics methods like line() and stroke() or loadImage().
+Usually you'll need to pass `this` to a library's constructor so that the library can access functions from `PApplet`, e.g. graphics methods like `line()` and `stroke()` or `loadImage()`.
 
-Using a static initializer such as ```javaYourLibrary.init(this)``` is discouraged because it's not a good way to write OOP code, and makes assumptions about how your library connects to a sketch, and it encourages bad style that implies a single instance of your library. If you need to share information across library instances, use static variables or methods behind the scenes, but don't expose them to the user through the initializer.
+Using a static initializer such as `javaYourLibrary.init(this)` is discouraged because it's not a good way to write OOP code, and makes assumptions about how your library connects to a sketch, and it encourages a problematic assumption of a single instance of your library. If you need to share information across library instances, use static variables or methods behind the scenes, but don't expose them to the user through the initializer.
 
 
-## Using PConstants
+## Using `PConstants`
 
 If you'd like to use constants such as RGB, use the following:
 
@@ -34,13 +34,6 @@ public class BoringLibrary implements PConstants {
 ```
 
 which will make all the constants available to that class.
-
-
-## Subclassing PGraphics
-
-Release 0148 included many changes to how libraries that implement PGraphics are handled. You can read about the changes in the developer's reference for PGraphics. Libraries that use the old PGraphics constructors will not work with release 0148 or later until these changes have been made to their API.
-
-The changes may be a little confusing at first, but a quick look at the source to other PGraphics implementations, such as PGraphicsOpenGL or PGraphicsPDF should clarify the way the new methods are used.
 
 
 ## Library Methods
@@ -99,9 +92,9 @@ public void resume()
 
 Called on Android when the sketch is resumed.
 
-To register any of these methods with the parent, call parent.registerMethod("_methodname_", this), replacing _methodname_ with the name of the function (pre, draw, post, etc) that you'd like to use.
+To register any of these methods with the parent, call `parent.registerMethod("_methodname_", this)`, replacing `_methodname_` with the name of the function (pre, draw, post, etc) that you'd like to use.
 
-Note that making these methods "public" is extremely important. When running inside Processing, anything left blank has public added by the preprocessor, meaning "void draw()" actually becomes "public void draw()".
+Note that making these methods `public` is extremely important. When running inside Processing, anything left blank has public added by the preprocessor, meaning `void draw()` actually becomes `public void draw()` after preprocessing.
 
 
 ### When drawing (or code that manipulates a sketch) can occur
@@ -110,7 +103,7 @@ You can only draw inside of `pre()`, `draw()`, `mouseEvent()`, or `keyEvent()` o
 
 For this reason, you should use `registerMethod("mouseEvent")` and `mouseEvent()` (and same for the keys) to handle your events, rather than your class implementing `MouseListener` from Java's AWT. (In addition, AWT is not available with OpenGL, nor with Android, so your code wouldn't work properly there.) 
 
-Note that method `mouseEvent(MouseEvent event)` has a parameter of type [MouseEvent](http://processing.org/reference/javadoc/core/processing/event/MouseEvent.html) (javadoc link). Because the `MouseEvent` is a subclass of `processing.event.Event` it is independent from Java's AWT.
+Note that method `mouseEvent(MouseEvent event)` has a parameter of type [MouseEvent](http://processing.org/reference/javadoc/core/processing/event/MouseEvent.html). Because the `MouseEvent` is a subclass of `processing.event.Event` it is independent from Java's AWT.
 
 To figure out what the mouse event is throwing back at you, this would be an example handler:
 
@@ -139,89 +132,37 @@ public void mouseEvent(MouseEvent event) {
 }
 ```
 
-Check out the code and API for the processing.event package for more advanced features. And again, as of 2.0b7, these are no longer AWT events, so you cannot use AWT methods on them.
+Check out the code and API for the `processing.event` package for more advanced features. Since 2.x, these are no longer AWT events, so you cannot use AWT methods on them.
 
 
 ## Structure of a Library Folder
 
-The ancient [Sonia library](http://sonia.pitaru.com/) by Amit Pitaru is a fine (if no longer supported) example here. To make a library called sonia, you create a folder called `sonia` and within that, a subfolder named `library`. The `sonia` folder should be placed inside the Processing `libraries` folder, or a user can place it inside their sketchbook folder.
+Let's say you have a library named Babel. It would be distributed in a file called `babel.zip` which contains a folder called `babel`. That contents of `babel.zip` would look like:
 
-Inside `library`, you'll find `sonia.jar`. Anything that is found inside `library` will be exported with your sketch. For Sonia, the files are laid out as follows:
+The properties file:
 
-```
-/sonia.zip/sonia/library/export.txt
-/sonia.zip/sonia/library/sonia.jar
-/sonia.zip/sonia/library/JSynClasses.jar
-/sonia.zip/sonia/library/JSynV142.dll
-/sonia.zip/sonia/library/libJSynV142.jnilib
-```
+    babel/library.properties
 
-If different sets of files should be exported with applets versus applications, you have two options. You can create a file called `export.txt` that specifies files to export for different scenarios, or you can create separate folders for each operating system your library supports and partition the files accordingly.
+The main library code:
 
-### Using export.txt
+    babel/library/babel.jar
 
-Sonia uses an `export.txt` file, which looks like this:
+Any other supporting `.jar` files:
 
-```
-# only export the jar file for applets..
-# everything else is installed as a separate browser plugin
-applet=sonia.jar
-# application needs everything
-application=sonia.jar,JSynClasses.jar,JSynV142.dll,libJSynV142.jnilib
-```
+    babel/library/support.jar
 
-This will include sonia.jar for applets, because in a web browser, the DLL files must be installed separately along with `JSynClasses.jar`. The # sign in front of a line means that the line is a comment, and it'll be ignored by the PDE.
+The `core` library included with Processing is a thorough example of how a more complicated library directory should be laid out. 
 
-As of revision 0097, you can also specify what to export for other platforms as well (at least Mac OS X, Windows, Linux). For the example above, the application line could instead be changed to:
+Processing 4 includes significant changes to how native libraries are loaded, because of the proliferation of new platforms (Apple Silicon, Raspberry Pi devices) that need to be supported. Read more about native code handling [here](https://github.com/processing/processing4/wiki/Supported-Platforms#native-libraries).
+
+The `export.txt` file is not longer used in Processing 4. It was a relic of the “applet” era of Processing 1.x and 2.x, and is better handled by the folder layout described at the link above.
+
+
+## <a name='DescribingYourLibrary'/>Describing Your Library</a> with `library.properties`
+
+You must add a file named `library.properties` to the base directory of your library. That file should look something like this:
 
 ```
-application.macosx=sonia.jar,JSynClasses.jar,libJSynV142.jnilib
-application.windows=sonia.jar,JSynClasses.jar,JSynV142.dll
-```
-
-Platform-specific exports will be checked first, and if they don't exist, the `application` line will be used. If neither exist (or `export.txt` doesn't exist), the entire contents of the `library` folder will be copied during export.
-
-You can optional further differentiate between 32 and 64 bit systems by appending 32 or 64 to the property. For example, if Sonia had a special DLL for working with 64 bit Windows, the `export.txt` file might look as follows:
-
-```
-application.windows=sonia.jar,JSynClasses.jar,JSynV142.dll
-application.windows64=special64stuff.dll
-```
-
-In this example, the PDE on 64 bit Windows would export `special64stuff.dll` in addition to exports listed in `applications.windows`, and for 32 bit Windows, it would only export files from the `application.windows` list.
-
-### Specifying exports using folders alone
-
-When possible, it's better to use folders to determine which files are copied. In this case, no `export.txt` file is necessary. For instance:
-
-```
-/sonia.zip/sonia/library/sonia.jar
-/sonia.zip/sonia/library/macosx/JSynClasses.jar
-/sonia.zip/sonia/library/macosx/libJSynV142.jnilib
-/sonia.zip/sonia/library/windows/JSynClasses.jar
-/sonia.zip/sonia/library/windows/JSynV142.dll
-/sonia.zip/sonia/library/windows64/JSynClasses.jar
-/sonia.zip/sonia/library/windows64/JSynV142.dll
-/sonia.zip/sonia/library/windows64/special64stuff.dll
-```
-
-As with the properties in the `export.txt` file, these can be optionally separated to distinguish exports between 32 and 64 bit versions of an operating system. However, only one folder will ever be used at a time for the classpath. This means that if you provide a specific `library/windows64` folder, the `library/windows` folder will not be used when exporting applications for 64 bit Windows.
-
-## <a name='DescribingYourLibrary'/>Describing Your Library – library.properties</a>
-
-Processing 2.0+ supports installing libraries from within the PDE using the Contribution Manager. To make the installation of your library possible, you must add a file named `library.properties` to the base directory of your library. For example, if we were to extract `sonia.zip`, we should see the following file structure:
-
-```
-sonia/library.properties
-sonia/library/sonia.jar
-...
-```
-
-In `library.properties`, you should include the following attributes:
-
-```
-# UTF-8 supported.
-
 # The name of your library as you want it formatted.
 name = Most Pixels Ever
 
@@ -279,9 +220,12 @@ minRevision = 0
 maxRevision = 227
 ```
 
-## Advertising Your Library
+> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that using ISO 8859-1 encoding.
 
-Starting with Processing 2.0, libraries that are advertised on [Processing's website](http://processing.org/reference/libraries/) also have the option of being advertised through the PDE. To support this, you'll need to include a `library.properties` file with your library and make a few changes to how it's hosted on your server.
+
+## Sharing Your Library
+
+Since Processing 2.0, libraries that are advertised on [Processing's website](http://processing.org/reference/libraries/) also have the option of being advertised through the PDE. 
 
 You must include the following attributes in `library.properties`: 
 * `name`
@@ -291,13 +235,13 @@ You must include the following attributes in `library.properties`:
 * `sentence`
 * `version`
 
-You should also set the `minRevision` and `maxRevision` attributes to indicate the Processing revisions compatible with your library. Note that these fields use the [revision](https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.txt) and not the version of Processing (e.g. the revision number for 2.2.1 is 227). Only use `maxRevision` (or `minRevision`), when your library is known to break in a later (or earlier) release. Otherwise, use the default value `0`.
+You should also set the `minRevision` and `maxRevision` attributes to indicate the Processing revisions compatible with your library. Note that these fields use the [revision](https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.txt) and not the version of Processing (e.g. the revision number for 2.2.1 is 227). Only use `maxRevision` (or `minRevision`), when your library is known to break in a later (or earlier) release. Otherwise, use `0`, which is the default value.
 
-You will need to provide a static link to the latest version of your library, and host a copy of your `library.properties` alongside it. The result on your server should look something like this:
+You will need to provide a link to the latest version of your library, and host a copy of your `library.properties` alongside it. The result on your server should look something like this:
 
 ```
-http://www.example.com/awesomelib.zip (The latest version of awesomelib)
-http://www.example.com/awesomelib.txt (A copy of the library.properties file contained in awesomelib.zip)
+https://www.example.com/awesomelib.zip (The latest version of awesomelib)
+https://www.example.com/awesomelib.txt (A copy of the library.properties file contained in awesomelib.zip)
 ```
 
 Once everything is in place, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries.
@@ -315,7 +259,7 @@ When you want to release a new version of your library, here's what you'll need 
 1. Copy your latest release to the static address you gave us earlier (e.g. http://www.example.com/awesomelib.zip)
 1. Copy the `library.properties` file from your latest release to a `.txt` file hosted at an address by the same name as your `.zip`, except instead ending in `.txt` (e.g. http://www.example.com/awesomelib.txt)
 
-### Option 2: Update using the [Processing Library Template for Eclipse](https://github.com/processing/processing-library-template)
+### Option 2: Update using the [Processing Library Template](https://github.com/processing/processing-library-template)
 1. Update your `build.properties` file from the `resources` folder.
   * Increment the value of `library.version`. This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
   * Write whatever you want for the new value of `library.prettyVersion` (as long as it's a single word with no spaces).
@@ -441,28 +385,25 @@ To open files for use with a library, use the `createInput()` method. This is th
 The functions `sketchPath()`, `sketchFile()`, `savePath()`, `dataPath()`, and `createPath()` also facilitate reading and writing files relative to the sketch folder. They should be used to ensure that file I/O works consistently between your library and functions like `loadImage()` or `loadStrings()`. Their documentation can be seen as part of the developer's reference for `PApplet`. The variable `sketchPath` is also available for convenience, but in nearly all cases, the `sketchPath()` method is a better (and more compatible) route. The `sketchFile()` method works like `sketchPath()`, except that it wraps the path as a `java.io.File` object instead of the full path as a `String`.
 
 
-## Getting an !UnsupportedClassVersionError?
+## Getting an `UnsupportedClassVersionError`?
 
-Processing currently uses Java 1.6. If you compile your library code with a later Java release, it may be incompatible with the Java 1.6 class file format, which will give users a message like the following:
+Processing 4.x uses Java 17. If you compile your library code with a later Java release, it may be incompatible with the Java 17 class file format, which will give users a message like:
 
-```
-java.lang.UnsupportedClassVersionError: blah/SomeClass (Unsupported major.minor version 49.0)
-```
+    java.lang.UnsupportedClassVersionError: blah/SomeClass (Unsupported major.minor version 62.0)
  
 This is because later versions of Java use their own class file format that's not backwards compatible.
 
 When compiling a library, use something like:
 
-```
-javac -source 1.6 -target 1.6 -d . -classpath /path/to/core.jar path/to/java/source/*.java
-```
+    javac -source 17 -target 17 -d . -classpath /path/to/core.jar path/to/java/source/*.java
+
 
 ## Library Naming Rules
 
-Libraries, or classes inside them, should not be prefixed with "P" the way that the core Processing classes are (`PImage`, `PGraphics`, etc). It's tempting to prefix everything that way to identify it with Processing, but we'd like to reserve that naming for "official" things that are inside `processing.core` and other associated classes.
+Libraries, or classes inside them, should not be prefixed with "P" the way that the core Processing classes are (`PImage`, `PGraphics`, etc). It's tempting to prefix everything that way to identify it with Processing, but we'd like to reserve that naming for “official” things that are inside `processing.core` and other associated classes.
 
-Same goes for using "Processing", "Pro", or "P5" just like "P", or whether it's a prefix or a suffix.
+Same goes for using “Processing”, “Pro”, or “P5” just like “P”, or whether it's a prefix or a suffix.
 
-If, however, your library is a Processing port of or a bridge to another framework, you can name it something along the lines of "XXX for Processing". 
+If, however, your library is a Processing port of or a bridge to another framework, you can name it something along the lines of “XXX for Processing”. 
 
-Similarly, please don't use `processing` as the prefix for your library packages. We'd like to keep that name space clear for official things as well. * 
+Similarly, please don't use `processing` as the prefix for your library packages. We need to keep that name space clear for official things as well.
