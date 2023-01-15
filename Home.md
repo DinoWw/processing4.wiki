@@ -9,6 +9,10 @@
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
 - **[[Exorcising AWT|Exorcising-AWT]]**: Disconnecting Java AWT (Abstract Window Toolkit)
 
+
 ## Contributions
 
-- Library [[Basics|Library-Basics]], [[Guidelines|Library-Guidelines]], and [[Overview|Library-Overview]]
+- **Libraries** – [[Basics|Library-Basics]], [[Guidelines|Library-Guidelines]], and [[Overview|Library-Overview]]
+- **Tools** - [[Basics|Tool-Basics]], [[Guidelines|Tool-Guidelines]], and [[Overview|Tool-Overview]]
+- **Modes** – [[Overview|Mode-Overview]]
+- **Examples** – [[Overview|Examples-Overview]]
