@@ -1,4 +1,4 @@
-A very basic example to build a Processing library from scratch. 
+A very basic example to build a Processing library from scratch.
 
 ```java
 package libraryexample;
@@ -13,7 +13,7 @@ public class BasicLibrary {
   }
 
   public void dispose() {
-    // Anything in here will be called automatically when 
+    // Anything in here will be called automatically when
     // the parent sketch shuts down. For instance, this might
     // shut down a thread used by this library.
   }
@@ -57,16 +57,16 @@ public void post()
 Method called after draw has completed and the frame is done. No drawing allowed.
 
 ```java
-public void mouseEvent(MouseEvent e) 
+public void mouseEvent(MouseEvent e)
 ```
 
-Called when a mouse event occurs in the parent applet. Drawing is allowed because mouse events are queued, unless the sketch has called noLoop().
+Called when a mouse event occurs in the parent sketch. Drawing is allowed because mouse events are queued, unless the sketch has called noLoop().
 
 ```java
 public void keyEvent(KeyEvent e)
 ```
 
-Called when a key event occurs in the parent applet. Drawing is allowed because key events are queued, unless the sketch has called noLoop().
+Called when a key event occurs in the parent sketch. Drawing is allowed because key events are queued, unless the sketch has called noLoop().
 
 ```java
 public void stop()
@@ -78,7 +78,7 @@ Called to halt execution. Can be called by users, for instance movie.stop() will
 public void dispose()
 ```
 
-Called to free resources before shutting down. This should only be called by PApplet. The dispose() method is what gets called when the host applet is being shut down, so this should stop any threads, disconnect from the net, unload memory, etc.
+Called to free resources before shutting down. This should only be called by `PApplet` (do not call it from your own code). The `dispose()` method is what gets called when the host sketch is being shut down, so this should stop any threads, disconnect from the net, unload memory, etc.
 
 ```java
 public void pause()
@@ -99,9 +99,9 @@ Note that making these methods `public` is extremely important. When running ins
 
 ### When drawing (or code that manipulates a sketch) can occur
 
-You can only draw inside of `pre()`, `draw()`, `mouseEvent()`, or `keyEvent()` otherwise you will run into problems. If using OpenGL to render, for instance, you can easily make your machine (or at least the sketch) crash hard if you mess with the drawing surface when you're not supposed to. `pre()` and `draw()` happen while legitimate drawing is taking place, and the mouse/key events happen just before `draw()` events are called, they're queued up by the host applet until it's safe to draw. The exception is when `noLoop()` has been called, and events have to fire immediately (otherwise a sketch wouldn't be able to restart itself on key or mouse input). 
+You can only draw inside of `pre()`, `draw()`, `mouseEvent()`, or `keyEvent()` otherwise you will run into problems. If using OpenGL to render, for instance, you can easily make your machine (or at least the sketch) crash hard if you mess with the drawing surface when you're not supposed to. `pre()` and `draw()` happen while legitimate drawing is taking place, and the mouse/key events happen just before `draw()` events are called, they're queued up by the host sketch until it's safe to draw. The exception is when `noLoop()` has been called, and events have to fire immediately (otherwise a sketch wouldn't be able to restart itself on key or mouse input).
 
-For this reason, you should use `registerMethod("mouseEvent")` and `mouseEvent()` (and same for the keys) to handle your events, rather than your class implementing `MouseListener` from Java's AWT. (In addition, AWT is not available with OpenGL, nor with Android, so your code wouldn't work properly there.) 
+For this reason, you should use `registerMethod("mouseEvent")` and `mouseEvent()` (and same for the keys) to handle your events, rather than your class implementing `MouseListener` from Java's AWT. (In addition, AWT is not available with OpenGL, nor with Android, so your code wouldn't work properly there.)
 
 Note that method `mouseEvent(MouseEvent event)` has a parameter of type [MouseEvent](http://processing.org/reference/javadoc/core/processing/event/MouseEvent.html). Because the `MouseEvent` is a subclass of `processing.event.Event` it is independent from Java's AWT.
 
@@ -151,7 +151,7 @@ Any other supporting `.jar` files:
 
     babel/library/support.jar
 
-The `core` library included with Processing is a thorough example of how a more complicated library directory should be laid out. 
+The `core` library included with Processing is a thorough example of how a more complicated library directory should be laid out.
 
 Processing 4 includes significant changes to how native libraries are loaded, because of the proliferation of new platforms (Apple Silicon, Raspberry Pi devices) that need to be supported. Read more about native code handling [here](https://github.com/processing/processing4/wiki/Supported-Platforms#native-libraries).
 
@@ -173,19 +173,19 @@ authors = [Daniel Shiffman](http://www.shiffman.net/) and Chris Kairalla
 url = http://www.mostpixelsever.com/
 
 # The category (or categories) of your library, must be from the following list:
-#   "3D"            "Animation"     "Compilations"      "Data"          
-#   "Fabrication"   "Geometry"      "GUI"               "Hardware"      
-#   "I/O"           "Language"      "Math"              "Simulation"    
+#   "3D"            "Animation"     "Compilations"      "Data"
+#   "Fabrication"   "Geometry"      "GUI"               "Hardware"
+#   "I/O"           "Language"      "Math"              "Simulation"
 #   "Sound"         "Utilities"     "Typography"        "Video & Vision"
-# 
-# If a value other than those listed is used, your library will listed as 
+#
+# If a value other than those listed is used, your library will listed as
 # "Other". Many categories must be comma-separated.
 categories = Hardware
 
-# A short sentence (or fragment) to summarize the library's function. This will 
-# be shown from inside the PDE when the library is being installed. Avoid 
-# repeating the name of your library here. Also, avoid saying anything redundant 
-# like mentioning that it's a library. This should start with a capitalized 
+# A short sentence (or fragment) to summarize the library's function. This will
+# be shown from inside the PDE when the library is being installed. Avoid
+# repeating the name of your library here. Also, avoid saying anything redundant
+# like mentioning that it's a library. This should start with a capitalized
 # letter, and end with a period.
 sentence = Framework for spanning Processing sketches across multiple screens.
 
@@ -193,28 +193,28 @@ sentence = Framework for spanning Processing sketches across multiple screens.
 # 'sentence' always will be prepended, so you should start by writing the
 # second sentence here. If your library only works on certain operating systems,
 # mention it here.
-paragraph =  
+paragraph =
 
 # Links in the 'sentence' and 'paragraph' attributes can be inserted using the
-# same syntax as for authors. 
+# same syntax as for authors.
 # That is, [here is a link to Processing](http://processing.org/)
 
-# A version number that increments once with each release. This is used to 
-# compare different versions of the same library, and check if an update is 
-# available. You should think of it as a counter, counting the total number of 
+# A version number that increments once with each release. This is used to
+# compare different versions of the same library, and check if an update is
+# available. You should think of it as a counter, counting the total number of
 # releases you've had.
 version = 22  # This must be parsable as an int
 
-# The version as the user will see it. If blank, the version attribute will be 
+# The version as the user will see it. If blank, the version attribute will be
 # used here. This should be a single word, with no spaces.
 prettyVersion = 0.98a  # This is treated as a String
 
 # The min and max revision of Processing compatible with your library.
-# Note that these fields use the revision and not the version of Processing, 
-# parsable as an int. For example, the revision number for 2.2.1 is 227. 
-# You can find the revision numbers in the change log: 
+# Note that these fields use the revision and not the version of Processing,
+# parsable as an int. For example, the revision number for 2.2.1 is 227.
+# You can find the revision numbers in the change log:
 # https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.txt
-# Only use maxRevision (or minRevision), when your library is known to 
+# Only use maxRevision (or minRevision), when your library is known to
 # break in a later (or earlier) release. Otherwise, use the default value 0.
 minRevision = 0
 maxRevision = 227
@@ -225,9 +225,9 @@ maxRevision = 227
 
 ## Sharing Your Library
 
-Since Processing 2.0, libraries that are advertised on [Processing's website](http://processing.org/reference/libraries/) also have the option of being advertised through the PDE. 
+Since Processing 2.0, libraries that are advertised on [Processing's website](http://processing.org/reference/libraries/) also have the option of being advertised through the PDE.
 
-You must include the following attributes in `library.properties`: 
+You must include the following attributes in `library.properties`:
 * `name`
 * `authors`
 * `url`
@@ -330,6 +330,7 @@ or with a command line zip utility:
 zip -r core.jar processing
 ```
 
+
 ## The "Import Library" Menu Item
 
 All "Import Library" does is add the `import yourlibrary.*`; statement to the top of your sketch. If you've handwritten the import statements, then there's no need to use "Import Library".
@@ -348,7 +349,7 @@ public class FancyLibrary {
   public FancyLibrary(PApplet parent) {
     // your library init code here...
 
-    // check to see if the host applet implements
+    // check to see if the host sketch implements
     // public void fancyEvent(FancyLibrary f)
     try {
       fancyEventMethod =
@@ -374,9 +375,11 @@ public class FancyLibrary {
 }
 ```
 
+
 ## Using Built-in Functions From processing.core
 
 Many methods in `PApplet` are made static for use by other libraries and code that interfaces with Processing. For instance, `createInput()` requires an applet object, but there's a version of `loadStrings() `that is a static method that can be run on any `InputStream`. See the developer's reference for more information about which methods are available.
+
 
 ## Accessing Files From Inside a Library
 
@@ -390,7 +393,7 @@ The functions `sketchPath()`, `sketchFile()`, `savePath()`, `dataPath()`, and `c
 Processing 4.x uses Java 17. If you compile your library code with a later Java release, it may be incompatible with the Java 17 class file format, which will give users a message like:
 
     java.lang.UnsupportedClassVersionError: blah/SomeClass (Unsupported major.minor version 62.0)
- 
+
 This is because later versions of Java use their own class file format that's not backwards compatible.
 
 When compiling a library, use something like:
@@ -404,6 +407,6 @@ Libraries, or classes inside them, should not be prefixed with "P" the way that 
 
 Same goes for using “Processing”, “Pro”, or “P5” just like “P”, or whether it's a prefix or a suffix.
 
-If, however, your library is a Processing port of or a bridge to another framework, you can name it something along the lines of “XXX for Processing”. 
+If, however, your library is a Processing port of or a bridge to another framework, you can name it something along the lines of “XXX for Processing”.
 
 Similarly, please don't use `processing` as the prefix for your library packages. We need to keep that name space clear for official things as well.

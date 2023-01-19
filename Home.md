@@ -12,7 +12,9 @@
 
 ## Contributions
 
-- **Libraries** – [[Basics|Library-Basics]], [[Guidelines|Library-Guidelines]], and [[Overview|Library-Overview]]
-- **Tools** - [[Basics|Tool-Basics]], [[Guidelines|Tool-Guidelines]], and [[Overview|Tool-Overview]]
+- **Libraries** – [[Overview|Library-Overview]], [[Basics|Library-Basics]], and [[Guidelines|Library-Guidelines]]
+- **Tools** - [[Overview|Tool-Overview]], [[Basics|Tool-Basics]], and [[Guidelines|Tool-Guidelines]]
 - **Modes** – [[Overview|Mode-Overview]]
 - **Examples** – [[Overview|Examples-Overview]]
+
+The **Overview* pages cover what a Library/Mode/Tool is, the **Basics** pages describe how to build one, and the **Guidelines** pages cover how to package and distribute your creations.
