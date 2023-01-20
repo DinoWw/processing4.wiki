@@ -213,14 +213,14 @@ prettyVersion = 0.98a  # This is treated as a String
 # Note that these fields use the revision and not the version of Processing,
 # parsable as an int. For example, the revision number for 2.2.1 is 227.
 # You can find the revision numbers in the change log:
-# https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.txt
+# https://raw.githubusercontent.com/processing/processing4/master/build/shared/revisions.md
 # Only use maxRevision (or minRevision), when your library is known to
 # break in a later (or earlier) release. Otherwise, use the default value 0.
 minRevision = 0
 maxRevision = 227
 ```
 
-> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that using ISO 8859-1 encoding.
+> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that use ISO 8859-1 encoding.
 
 
 ## Sharing Your Library

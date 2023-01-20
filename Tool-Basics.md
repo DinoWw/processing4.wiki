@@ -13,13 +13,13 @@ public class DestructiveTool implements Tool {
     // Store a reference to the Processing application itself
     this.base = base;
   }
-  
+
   public void run() {
     // Run this Tool on the currently active Editor window
     Editor editor = base.getActiveEditor();
     editor.setText("Deleted your code. What now?");
   }
-  
+
   public String getMenuTitle() {
     return "A Destructive Tool";
   }
@@ -42,16 +42,17 @@ public interface Tool extends Runnable {
   public void run();
 
   public String getMenuTitle();
-  
+
 }
 ```
+
 
 ## Tool Methods
 
 ```java
 public void init(Base base)
 ```
-This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should store the `base` object so that you can get the current Editor object from inside your `run()` method. 
+This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should store the `base` object so that you can get the current Editor object from inside your `run()` method.
 
 Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, and in beta 7 the API was changed to pass the `Base` object around. Use the `getActiveEditor()` method to get the frontmost window. However, do not store that Editor object in your class, otherwise you'll cause a memory leak. It should live as a local variable inside your `run()` method.
 
@@ -73,10 +74,10 @@ This method simply returns the title for what should appear in the Tools menu. T
 
 We've yet to implement shortcut assignment for contributed tools. Resolving keystroke collisions between user contributed tools and the rest of the environment is [tougher than it might appear](https://github.com/processing/processing/issues/83).
 
+
 ## What Tools Can and Cannot Do
 
 The following classes have been sufficiently documented for use in `Tool` classes:
-
 
 [`processing.app.Base`](https://github.com/processing/processing/blob/master/app/src/processing/app/Base.java)
 
@@ -98,7 +99,8 @@ Stores information about files in the current sketch
 
 Represents a single tab of a sketch.
 
-For the most part, your code should use the methods provided by the Editor API. Of course, you're welcome to explore the documentation and leverage objects that Editor's methods might return (most notably `JEditTextArea`). Developers should use caution when accessing/manipulating these objects as they might disrupt existing PDE interface elements or features. 
+For the most part, your code should use the methods provided by the Editor API. Of course, you're welcome to explore the documentation and leverage objects that Editor's methods might return (most notably `JEditTextArea`). Developers should use caution when accessing/manipulating these objects as they might disrupt existing PDE interface elements or features.
+
 
 ## Structure of a Tool Folder
 
@@ -110,6 +112,7 @@ MyTool/src/
 The `tool` folder contains the tool's `.jar` file (and if necessary, any additional `.jar`, `.dll`, `.so`, or `.jnilib` files). The name of the outermost folder must conform to the name of the class implementing the `Tool` interface. The name of the JAR contained in `/tool/` must have the same name as the outermost folder. When Processing loads, the JAR will be searched for `MyToolClass.class`. Once again, package names are required.
 
 See the [Eclipse Tool Template](https://github.com/processing/processing-templates/wiki/Eclipse-Tool-Template) for information on compiling a JAR for your tool.
+
 
 ## Describing Your Tool – tool.properties
 
@@ -130,12 +133,12 @@ authors = [Your Name](http://yoururl.com)
 url = http://yourtoolname.com
 
 # The category (or categories) of your tool, must be from the following list:
-#   "3D"            "Animation"     "Compilations"      "Data"          
-#   "Fabrication"   "Geometry"      "GUI"               "Hardware"      
-#   "I/O"           "Language"      "Math"              "Simulation"    
+#   "3D"            "Animation"     "Compilations"      "Data"
+#   "Fabrication"   "Geometry"      "GUI"               "Hardware"
+#   "I/O"           "Language"      "Math"              "Simulation"
 #   "Sound"         "Utilities"     "Typography"        "Video & Vision"
-# 
-# If a value other than those listed is used, your library will listed as 
+#
+# If a value other than those listed is used, your library will listed as
 # "Other". Many categories must be comma-separated.
 categories = Other
 
@@ -150,38 +153,49 @@ sentence = A collection of utilities for solving this and that problem.
 # 'sentence' always will be prepended, so you should start by writing the
 # second sentence here. If your tool only works on certain operating systems,
 # mention it here.
-paragraph =  
+paragraph =
 
 # Links in the 'sentence' and 'paragraph' attributes can be inserted using the
-# same syntax as for authors. 
+# same syntax as for authors.
 # That is, [here is a link to Processing](http://processing.org/)
 
-# A version number that increments once with each release. This is used to 
-# compare different versions of the same tool, and check if an update is 
-# available. You should think of it as a counter, counting the total number of 
+# A version number that increments once with each release. This is used to
+# compare different versions of the same tool, and check if an update is
+# available. You should think of it as a counter, counting the total number of
 # releases you've had.
 version = 1  # This must be parsable as an int
 
-# The version as the user will see it. If blank, the version attribute will be 
+# The version as the user will see it. If blank, the version attribute will be
 # used here. This should be a single word, with no spaces.
 prettyVersion = 0.1.1  # This is treated as a String
 
 # The min and max revision of Processing compatible with your tool.
-# Note that these fields use the revision and not the version of Processing, 
-# parsable as an int. For example, the revision number for 2.2.1 is 227. 
-# You can find the revision numbers in the change log: https://raw.githubusercontent.com/processing/processing/master/build/shared/revisions.txt
-# Only use maxRevision (or minRevision), when your tool is known to break in a 
+# Note that these fields use the revision and not the version of Processing,
+# parsable as an int. For example, the revision number for 2.2.1 is 227.
+# You can find the revision numbers in the change log:
+# https://raw.githubusercontent.com/processing/processing4/master/build/shared/revisions.md
+# Only use maxRevision (or minRevision), when your tool is known to break in a
 # later (or earlier) release. Otherwise, use the default value 0.
 minRevision = 0
 maxRevision = 227
+
+# (Optional) List of packages that should be imported when a user selects
+# this library from the "Import Library" sub-menu. This is helpful for libraries
+# that include a lot of packages, but only a few that users will need to see.
+imports = org.processing.something,org.processing.something_else
+
+# (Optional) List of packages that can be used to identify your library.
+# If there is a line in a user's sketch that imports any of these packages,
+# but no library is available, users will be prompted to install this library.
+exports = org.processing.awesome,org.processing.something
 ```
 
-> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that using ISO 8859-1 encoding.
+> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that use ISO 8859-1 encoding.
 
 ## Advertising Your Tool
 Starting with Processing 2.0, tools that are advertised on [Processing's website](http://processing.org/reference/tools) also have the option of being advertised through the PDE. To support this, you'll need to include a `tool.properties` file with your tool and make a few changes to how it's hosted on your server.
 
-First, you must include the following attributes in `tool.properties`: 
+First, you must include the following attributes in `tool.properties`:
 * `name`
 * `authors`
 * `url`

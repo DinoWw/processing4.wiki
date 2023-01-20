@@ -41,7 +41,7 @@ PDE Contributions Manager automatically places downloaded and installed modes in
 
 ## Creating Your Own Mode
 
-> **Documentation on how to author and build a mode is currently incomplete.**
+> **Documentation on how to author and build a Mode is currently incomplete.**
 
 Mode developers currently learn by examining the structure and layout existing modes on their public code repositories.
 
@@ -51,29 +51,21 @@ Mode developers currently learn by examining the structure and layout existing m
 
 > There is also a [mode template for PDE 3](https://github.com/soir20/processing-mode-template).
 
-If you are building your own mode, Eclipse is the recommended development environment. It's not possible to build modes from within the Processing application. Like libraries, **creating a mode with the PDE will cause problems** because the JAR file exported from the PDE will contain the current version of the `processing.core` classes, which will cause major conflicts when trying to use the PDE. Modes that contain `processing` packages in this manner will have to be rejected or removed from the site. Use an IDE such as Eclipse for to build new modes.
-
-### How mode distribution works
-
-On startup PDE Contributions Manager checks the internet for update  sources.conf information. It then uses the source entry line, such as:
-
-    169 \ https://py.processing.org/3/PythonMode.txt
-
-...and downloads the listed mode properties txt file. It uses the information in this file to display the mode in the Contributions Manager and to check for updates against any currently installed mode version. For example, here are the name and version number from PythonMode.txt
-
-	name = Python Mode for Processing 3
-	version = 3056
-
-When the user clicks "Download" on a mode, the Contribution Manager looks for a zip file with the same path / name as the properties file, but a ".zip" extension:
-
-    https://py.processing.org/3/PythonMode.zip
-
-PDE then downloads, the mode, unzips it, verifies it as valid, and installs it into the folder Processing/Modes/PythonMode. The mode is now installed in PDE.
-
-When the mode is updated, Contributions Manager detects a new version available (generally on restart) when it re-downloads PythonMode.txt and notes that the version has changed. It marks the mode in Contributions Manager as available for update.
+If you are building your own mode, IntelliJ is the recommended development environment. It's not possible to build Modes from within the Processing application. Like libraries, **creating a Mode with the PDE will cause problems** because the JAR file exported from the PDE will contain the current version of the `processing.core` classes, which will cause major conflicts when trying to use the PDE. Modes that contain `processing` packages in this manner will have to be rejected or removed from the site. Use an IDE such as IntelliJ or Eclipse to build new Modes.
 
 
-### Distributing a Mode through PDE Contributions Manager
+### How Distribution Works
+
+On startup, the PDE Contributions Manager downloads the latest [contribs.txt](https://download.processing.org/contribs.txt) file. It uses this information to display the Mode in the Contributions Manager and to check for updates against any currently installed version.
+
+When the user clicks "Download" on a mode, the Contribution Manager looks for a zip file at the `download` link specified in `contribs.txt`, such as:
+
+    https://py.processing.org/4/PythonMode.txt
+
+The PDE then downloads the Mode, unzips it, verifies it as valid, and installs it into the folder Processing/Modes/PythonMode.
+
+
+### Distributing a Mode with the Contributions Manager
 
 In order for modes to be distributed via PDE Contributions Manager, the mode must:
 
@@ -98,28 +90,36 @@ This enables discovery, download, and update of your mode through PDE. Each time
 A properties .txt file looks like this:
 
 ```
-name = Python Mode for Processing 3
-authorList = [Jonathan Feinberg](http://MrFeinberg.com/)
-url = https://github.com/jdf/processing.py
-sentence = Write Processing sketches in Python.
-paragraph =
-version = 3056
-prettyVersion = 3056
-minRevision = 246
-maxRevision = 
+name=p5.js Mode
+category=Unknown
+authors=[Fathom Information Design](http://fathom.info/)
+url=https://github.com/fathominfo/processing-p5js-mode
+sentence=Adds a simple editor for p5.js code
+paragraph=p5jsMode is a simple editor for p5.js
+version=16
+prettyVersion=1.5.1
+minRevision=1280
+maxRevision=0
+imports=processing.mode.java.JavaMode
 ```
 
-The file may be hand-edited. However, many modes generate them automatically at build time. For example, Python mode uses a [mode.properties](https://github.com/jdf/processing.py/blob/master/mode/mode.properties) template file which is filed out during the build process, e.g. using Eclipse.
+Use the `minRevision` and `maxRevision` entries to restrict your Mode to certain Processing revisions. For instance, if your Mode requires the final version of Processing 4.0, that's revision 1285 (the revision numbers can be found in the [`revisions.md`](https://raw.githubusercontent.com/processing/processing4/master/build/shared/revisions.md) file). Set either of these to `0` (or leave them out entirely) to specify no minimum (or maximum).
 
-> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that using ISO 8859-1 encoding.
+Use the `imports` line if your Mode depends on an existing Mode. In the example above, p5.js Mode extends the class `processing.mode.java.JavaMode`, so this makes sure that the necessary class files are loaded.
 
-#### 2. Build and package: the mode .zip file
+The file may be hand-edited. However, many modes generate them automatically at build time. For example, Python Mode uses a [mode.properties](https://github.com/jdf/processing.py/blob/master/mode/mode.properties) template file which is filed out during the build process, e.g. using Eclipse.
+
+> Note: The `.properties` file should be encoded as UTF-8. This is different from other `.properties` files in Java ([reference](https://docs.oracle.com/javase/8/docs/api/java/util/Properties.html)) that use ISO 8859-1 encoding.
+
+
+#### 2. Build and package: the `.zip` file
 
 This is the downloadable and installable release of your mode. It is created during your build process, e.g. using Eclipse.
 
 > **Documentation on how to author and build a Mode is currently incomplete.**
 
-#### 3. Release: publishing the mode
+
+#### 3. Release: publishing the Mode
 
 In order to publish your mode (and update it thereafter) in a way that is compatible with PDE discovery, you may upload your latest txt and zip file to any public URL, so long as they have the same exact name/path with different extensions.
 
@@ -150,13 +150,13 @@ Your mode is now available via two URLs:
 -  https://github.com/foo/mymode/releases/download/v1.0.7/mymode.txt
 -  https://github.com/foo/mymode/releases/download/latest/mymode.txt
 
-This second URL is stable -- it always refers to whatever the attachment on the latest release. That will be important for later listing in PDE.
+This second URL is stable—it always refers to whatever the attachment on the latest release. That will be important for later listing in PDE.
 
 To update your mode, follow the numbered steps above again. Your new release will have a new tag and release URL, e.g. `v1.1`, but it will also be available at GitHub `latest`, replacing the old release. You do not need to submit any changes to sources.conf after your first release --  all future updates to your public .txt + .zip URLs will be automatically discovered by PDE Contributions Manager, generally on PDE restart.
 
 
 ### List in PDE: appearing in the Contributions Manager for install
 
-Once you have published your stable mode properties .txt URL, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries. New listings are discovered by PDE Contributions Manager -- generally on restart -- and available for download.
+Once you have published your `.txt` and `.zip` files to a stable URL, send those links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list. New listings are discovered by the Contributions Manager—generally on restart—and available for download.
 
-> Note: Submitting your mode for listing in PDE only needs to be done once, the very first time you publish your mode--not every time you make a new release. All future updates to your public .txt + .zip will be automatically discovered by PDE Contributions Manager through that listing, although the may require a PDE restart to be detected.
+> Note: Submitting your mode for listing in PDE only needs to be done once, not every time you make a new release. All future updates to your public `.txt` and `.zip` will be automatically discovered by a script that auto-generates `contribs.txt` on a daily basis.
