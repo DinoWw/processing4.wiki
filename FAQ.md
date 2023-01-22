@@ -142,14 +142,17 @@ At the time (between 1998-2000), work at the ACG was usually developed via sketc
 
 
 ## Checking for Updates
-### …or “Why is Processing connecting to the network?”
 
-After you double-click Processing, it will check the site for updates. This is helpful so that we can keep people aware of the frequent updates to Processing.
+After you double-click Processing, it will connect to the network to check the site for updates. This is helpful so that we can keep people aware of the frequent updates to Processing.
 
-In so doing, it also sends a random number that identifies yours as a unique machine (but sends no personal information to us). This really helps us get a general idea of how many people are using the software, which is very important for things like writing grants so that we can keep Processing free.
+During this process, the software sends a random number that identifies yours as a unique machine (but sends no personal information to us). This really helps us get a general idea of how many people are using the software, which is very important for things like writing grants so that we can keep Processing free.
 
-Starting with Processing 3, we also send a list of what Libraries, Modes, and Tools that you have installed. We added this because of the difficulty we had during the 3.0 release process because we had no information about what's used most commonly across the hundreds of thousands of people who use Processing. We wanted to figure out where to concentrate what little volunteer time we had toward helping authors of contributions to get them updated, or knowing when we might need to pick up the slack if an author had disappeared.
+Starting with Processing 3.0, the software also sends a list of what Libraries, Modes, and Tools that you have installed. We added this because of the difficulty we had while working on 3.0 because we had no information about what Libraries, Modes, and Tools were installed most commonly across the hundreds of thousands of people who use Processing. We wanted to figure out where to concentrate what little volunteer time we had toward helping authors of contributions to get them updated, or knowing when we might need to pick up the slack if an author had disappeared.
 
-During the 4.0 release process, those stats were used were used extensively to help us prioritize compatibility and guide our testing. You can see the statistics at <https://download.processing.org/stats/> or read more about them on the [[Usage Statistics]] page.
+> Bottom line, the information is used for no other purpose. Before this addition, we had erred on the side of collecting too little information (compared with essentially every other piece of software or web site you might use), but it was a major error because it hurt our ability to better understand the community and make our decisions based on what people were doing.
 
-If the network connection causes you trouble, or if you're ~~exceptionally paranoid~~ uncomfortable with sharing the list of things you've installed using the Contribution Manager (the dialog box that shows up when you do *Manage Libraries…* or *Manage Modes…*, it can be shut off inside the Preferences window. Shutting off the update checks also means that the Contribution Manager will not work, because it needs access to the network as well. This also means that you'll need to manually install Libraries, Modes, and Tools.
+During the 4.0 release process, those stats were invaluable, and used extensively to help us prioritize compatibility and guide our testing. You can see the statistics at <https://download.processing.org/stats/> or read more about them on the [[Usage Statistics]] page.
+
+If the network connection causes you trouble, or if you're ~~exceptionally paranoid~~ uncomfortable with sharing the list of things you've installed using the Contribution Manager (the dialog box that shows up when you do *Manage Libraries…* or *Manage Modes…*, it can be shut off inside the Preferences window. 
+
+Shutting off the update checks also means that the Contribution Manager will not work, because it will not be able to… check for updates. This means that you will need to manually install Libraries, Modes, and Tools.
