@@ -141,7 +141,8 @@ While working on DBN, Ben developed several experimental versions that included 
 At the time (between 1998-2000), work at the ACG was usually developed via sketches written in Java and later moved to applications written in C++ using OpenGL. We were interested in melding the idea of "sketching" in code with the pedagogical aspect of DBN. Development of Processing began formally in the Spring of 2001 with discussions between Casey and Ben about API and feature set, and the first few versions of Processing (releases 0001, 0003, and 0005) were used in August 2001 at a [workshop](http://dbn.media.mit.edu/workshops/musabi/) at Musashino Art University in Japan.
 
 
-## Checking for updates, or “why is Processing connecting to the network?”
+## Checking for Updates
+### …or “Why is Processing connecting to the network?”
 
 After you double-click Processing, it will check the site for updates. This is helpful so that we can keep people aware of the frequent updates to Processing.
 
