@@ -17,7 +17,7 @@ http://download.processing.org/stats/modes
 http://download.processing.org/stats/tools
 http://download.processing.org/stats/examples
 ```
-So for instance, visiting [http://download.processing.org/stats/libraries](http://download.processing.org/stats/libraries) will provide a list of Libraries (up to 100), ranked in order of how often they've been used in the past month, along with the number of users for each. Divide this number by the 'users' link above to get the percentage of the Processing community that's using your contribution. 
+So for instance, visiting [http://download.processing.org/stats/libraries](http://download.processing.org/stats/libraries) will provide a list of Libraries, ranked in order of how often they've been used in the past month, along with the number of users for each. Divide this number by the 'users' link above to get the percentage of the Processing community that's using your contribution. 
 
 These are all in TSV format (tab separated values) for you numberly-minded folks to visualize to your hearts' content. The stats will be updated every 24 hours, and again, are relevant for the last 30 days (not calendar month). 
 
