@@ -59,7 +59,7 @@ void draw() {
   cursor(HAND);
   
   // get the highest number from the first line, second column
-  int highest = stats.getInt(0, 1);
+  int highest = stats.getInt(0, 2);
   
   textAlign(LEFT, CENTER);
   strokeCap(SQUARE);
