@@ -69,8 +69,8 @@ void draw() {
   currentRow = -1;
   for (int row = 0; row < visibleRows; row++) {
     String title = stats.getString(row, 0);
-    int count = stats.getInt(row, 1);
-    //String url = stats.getString(row, 2);
+    int count = stats.getInt(row, 2);
+    //String url = stats.getString(row, 1);
     
     float x = map(count, 0, highest, chartLeft, chartRight);
     float y = map(row, 0, visibleRows-1, chartTop, chartBottom);
@@ -90,7 +90,7 @@ void draw() {
 void mousePressed() {
   if (currentRow != -1) {
     // open the url in a browser
-    link(stats.getString(currentRow, 2));
+    link(stats.getString(currentRow, 1));
   }
 }
 ```
