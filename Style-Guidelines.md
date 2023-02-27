@@ -1,4 +1,4 @@
-As the project grows and has more contributors, it's no longer possible to just tell people to “follow the formatting you see in the code.” Then again, that never worked anyway. 
+As the project grows and has more contributors, it's no longer possible to just tell people to “follow the formatting you see in the code.” Then again, that never worked anyway.
 
 This is an attempt to describe how the source code should be formatted. It's mostly a collection of my notes, but will get better over time as I add to it and organize it further.
 
@@ -26,22 +26,22 @@ Always spaces, two of them. Never tabs.
     instead use
 
         if (this) {
-          // something 
+          // something
         } else {
           // blah blah blah
         }
 
-* No spaces inside parens. 
+* No spaces inside parens.
 
         if( blah )  // BAD
         if ( blah ){  // BADDER
         if (blah) {  // good
 
-* Use a space after the paren and before the curly brace: 
+* Use a space after the paren and before the curly brace:
 
         if (blah) {
 
-    not 
+    not
 
         if (blah){
 
@@ -69,8 +69,8 @@ Always spaces, two of them. Never tabs.
 * Spaces before/after operators in nearly all cases:
 
         if (a == b)
-        
-    but not 
+
+    but not
 
         if (a==b)
 
@@ -78,10 +78,10 @@ Always spaces, two of them. Never tabs.
 
         for (int i = 0; i < 10; i++) {
 
-    ...with an exception for cases where it helps clarify order of operations: 
+    ...with an exception for cases where it helps clarify order of operations:
 
         int a = 13 + b*12 + c*7 + d
-        
+
     …is ok to keep the `*` adjacent for easier reading
 
 
@@ -95,21 +95,21 @@ Always use braces:
 
 never this:
 
-    for (int i = 0; i < 10; i++) 
+    for (int i = 0; i < 10; i++)
       println(i);
 
 Not using braces is too prone to causing subtle errors when merging code from multiple people.
 
-The rare exception is the occasional `continue` statement at the top of a for-loop, or sometimes a single line `if (somethingOrOther) return;` if it just doesn't make sense to have a lot of extras. 
+The rare exception is the occasional `continue` statement at the top of a for-loop, or sometimes a single line `if (somethingOrOther) return;` if it just doesn't make sense to have a lot of extras.
 
 Starting brace goes on same line, end brace goes on its own. An else statement should look like `} else {`
 
 
 ## Blank lines
 
-Use two blank lines between function blocks. 
+Use two blank lines between function blocks.
 
-One blank line after the package declaration. 
+One blank line after the package declaration.
 
 Two blank lines between the imports and the class definition.
 
@@ -120,7 +120,7 @@ No blank line after the function definition or before the closing brace.
 
 * Use `String[] lines` instead of `String lines[]`.
 
-* Use `if (blah == null)` instead of `if (null == blah)`. It reads better to most people. Putting `null` on the left is good practice in C, C++, and perhaps other languages, but the error that it avoids is impossible in Java anyway. And if you want to be really pedantic, the compiler may even produce less efficient code with `if (null ==` because `if_acmpne` is used, which requires two variables, instead of `ifnonnull`. 
+* Use `if (blah == null)` instead of `if (null == blah)`. It reads better to most people. Putting `null` on the left is good practice in C, C++, and perhaps other languages, but the error that it avoids is impossible in Java anyway. And if you want to be really pedantic, the compiler may even produce less efficient code with `if (null ==` because `if_acmpne` is used, which requires two variables, instead of `ifnonnull`.
 
 * Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately, i.e. `return (something == null) ? 0 : Integer.parseInt(something)`
 
@@ -129,7 +129,7 @@ No blank line after the function definition or before the closing brace.
 * `static` goes first (before `public` et al) (This is also different from Oracle style)
 
 
-## Functions 
+## Functions
 
 When adding parameters to a function, add to the end. Don't change order, even if it feels more intuitive for that variation. Only increase the number, don't have alternate forms with the same basic number of arguments.
 
@@ -147,7 +147,7 @@ When adding parameters to a function, add to the end. Don't change order, even i
 
 ## New lines
 
-* Keep code under 80 columns. Even better, under 72 if it makes sense. Break up statements if you must. 
+* Keep code under 80 columns. Even better, under 72 if it makes sense. Break up statements if you must.
     * There are some exceptions (the `PreferencesFrame` class, for instance) where breaking things up is even messier, so the 80 column limit is occasionally ignored.
 
 * Avoid the chaining madness that has afflicted Java programming of late, where dots are placed at the end (or even beginning) of multi-line indented poetry.
@@ -175,7 +175,7 @@ Because someday, we're gonna remove `STATUS_INFO` and it will be difficult to se
 
 If importing many (more than 4 or 5) items inside a single package, consider using * instead of listing out a dozen individual classes.
 
-Please do not expand the imports in source that you’re editing. 
+Please do not expand the imports in source that you’re editing.
 
 Where possible, make sure text files checked into the repo are text files, and are marked as such so they can use the correct encoding for the platform. Right now, we’re not doing this consistently in the repo, but please use this convention for newer files (or help us fix the others).
 
