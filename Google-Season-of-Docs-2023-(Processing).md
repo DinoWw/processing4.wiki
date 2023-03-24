@@ -36,15 +36,14 @@ While our current documentation covers the essential aspects of the contribution
 By improving our contributor documentation, we hope to make the Processing project more appealing to beginners and seasoned contributors alike, ultimately expanding our core contributor team and fostering a stronger and more diverse community.
 
 ### Skills Required 
-* Familiarity with Java and Processing: Understanding of the core concepts and principles of the Processing programming language and environment, in order to create accurate and relevant documentation.
+* **Familiarity with Java and Processing:** Understanding of the core concepts and principles of the Processing programming language and environment, in order to create accurate and relevant documentation.
 Experience with GitHub: Proficiency in using GitHub for version control, issue tracking, and collaboration, as the Processing project is hosted on this platform.
-* Experience teaching Processing to beginners: Prior work teaching Processing to beginners in various educational settings.
-* Experience writing coding tutorials for beginners: Ability to create clear and engaging coding tutorials for beginners.
-* Technical Writing Skills: Strong skills in creating well-organized, concise, and accessible documentation.
-* Communication Skills: Excellent skills for effective collaboration with the Processing Foundation team and Processing community.
-* Interest in community building: A genuine interest in fostering a diverse and inclusive community of contributors.
-* Project Management Skills: Ability to manage time and resources effectively, ensuring the project is completed on schedule and within scope.
-* Familiarity with web development and design principles: Basic understanding of web development and design principles to collaborate effectively with designers and web developers in creating the online documentation portal.
+* **Experience teaching Processing to beginners:** Prior work teaching Processing to beginners in various educational settings.
+* **Experience writing coding tutorials for beginners:** Ability to create clear and engaging coding tutorials for beginners.
+* **Technical Writing Skills:** Strong skills in creating well-organized, concise, and accessible documentation.
+* **Communication Skills:** Excellent skills for effective collaboration with the Processing Foundation team and Processing community.
+* **Interest in community building:** A genuine interest in fostering a diverse and inclusive community of contributors.
+* **Project Management Skills:** Ability to manage time and resources effectively, ensuring the project is completed on schedule and within scope.
 
 ### Personnel
 Possible Writer: We do not have a writer on board for the Season of Docs yet, but we will be putting out a call for writers and aim to select one in time for the start of the program.
