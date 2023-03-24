@@ -68,7 +68,7 @@ We will track these indicators before and after the release of the new documenta
 
 ## Timeline
 <!--THow long do you estimate this work will take? Are you able to breakdown the tech writer tasks by month/week?-->
-The project itself will take approximately about six months to complete, with 250 working hours in total. Once the technical writer is hired, we'll spend a month on technical writer orientation and project mapping, then move onto the audit and friction log, and spend the last few months focusing on improving the documentation.
+The project itself will take approximately six months to complete, with 250 working hours in total. Once the technical writer is hired, we'll spend a month on technical writer orientation and project mapping, then move onto the audit and friction log, and spend the last few months focusing on improving the documentation.
 
 | Dates          | Action Items                                                                                                                                              |
 |----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
