@@ -3,6 +3,8 @@ Hello! [Processing](http://processing.org) is applying for [Season of Docs](http
 Onboarding Docs for New Contributors to Processing - Processing Foundation
 =======================================
 
+Processing seeks to enhance its documentation for third-party contributions, focusing on inclusivity and accessibility for all skill levels. By refining the onboarding experience and updating our contributor documentation, we aim to foster a diverse and engaged community, empowering users to expand Processing's features, and ultimately ensuring the project's long-term relevance and success.
+
 # About your organization
 <!--In this section, tell us about your organization or project in a few short paragraphs. What problem does your project solve? Who are your users and contributors? How long has your organization or project been in existence? Give some context to help us understand why funding your proposal would create a positive impact in open source and the world.-->
 
