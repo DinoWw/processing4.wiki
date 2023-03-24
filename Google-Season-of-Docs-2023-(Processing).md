@@ -75,7 +75,7 @@ The project itself will take approximately six months to complete, with 250 work
 | May            | Orientation and project mapping with mentor, review the existing contributor documentation                                                              |
 | June           | Audit existing documentation, conduct interviews and tests with community testers, create friction log, and identify gaps and areas for improvement.      |
 | July - October | Improve the documentation structure, and content based on the friction log                                                                    |
-| November       | Project completion, and share project findings presentation (live-presentation or blog-post to Processing Foundation Medium publication and social media) |
+| November       | Project completion. Measure success with community testers, and share project findings presentation (live-presentation or blog-post to Processing Foundation Medium publication and social media) |
 
 
 
