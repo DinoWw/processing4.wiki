@@ -53,17 +53,23 @@ Possible Mentors: [Kenneth Lim](https://www.arts.ac.uk/creative-computing-instit
 
 With support from Processing Community Lead: [Raphaël de Courville](https://twitter.com/sableraph)
 
-## Measuring your project’s success
+## Project Metrics for Evaluating the New Documentation
 <!--THow will you know that your new documentation has helped solve your problem? What metrics will you use, and how will you track them?-->
 
-To evaluate the effectiveness of the new documentation and its impact on addressing the identified issues, we will establish a set of indicators focused on assessing the onboarding experience, community growth, and contribution quality.
- 
-The following metrics will be used to gauge the success of the new documentation:
-* Contributor growth: Track the number of new contributors joining the project (on GitHub) before and after the release of the new documentation.
-* Contribution volume: Measure the number of contributions made to the project, with a special emphasis on new libraries, tools, and modes.
-* Community engagement: Monitor the engagement levels of community members on forums, social media (Twitter and Instagram), and visits to Processing website.
-* User feedback: Collect feedback from users through surveys, interviews, and direct communication.
-We will track these indicators before and after the release of the new documentation, enabling us to make informed comparisons.
+To evaluate the effectiveness of the new documentation and its impact on addressing the identified issues, we will establish a set of indicators focused on assessing the onboarding experience, community growth, and contribution quality. We believe that the improved documentation will result in more contributions, particularly in libraries, tools, and modes, and attract a diverse range of new contributors.
+
+The following metrics will be tracked monthly after the release of the new documentation:
+
+1. **Contributor growth:** Aim for a 15% increase in the number of new contributors joining the project (on GitHub) after the release of the new documentation.
+2. **Contribution volume:** Target a 20% increase in the number of contributions made to the project, with a special emphasis on new libraries, tools, and modes.
+3. **Community engagement:** Monitor the engagement levels of community members on forums, social media (Twitter and Instagram), and visits to the Processing website.
+4. We will also gather user feedback through surveys, interviews, and direct communication, and track the number of contributors who have made more than three contributions overall, starting quarterly after the documentation is published.
+
+We would consider the project successful if, after publication of the new documentation:
+
+* The number of new contributors increases by 15%
+* The number of contributions in libraries, tools, and modes increases by 20%
+* The number of contributors who have made >3 contributions increases by 10% (beginning the quarter after the documentation is published)
 
 
 ## Timeline
