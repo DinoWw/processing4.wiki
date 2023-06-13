@@ -1,4 +1,4 @@
-To develop a tool for Processing, the [Eclipse Tool Template](https://github.com/processing/processing-templates/wiki/Eclipse-Tool-Template) project provides an Eclipse template.
+To develop a tool for Processing, the [Eclipse Tool Template](https://github.com/processing/processing-tool-template) project provides an Eclipse template.
 
 Please inform us about the existence of your tool by posting your contribution to the forum in the [Libraries and Tool Development](http://forum.processing.org/library-and-tool-development) topic. Be sure to let us know where we can find the tool's web page online.
 
