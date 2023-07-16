@@ -7,9 +7,14 @@ We've put a huge amount of work into making it possible for Processing to run in
 
 If you'd like to help the community by adding a new language or improving an existing translation, there are two options: 
 
-1. You can [build the code](https://github.com/processing/processing4/blob/main/build/README.md) and modify the `.properties` files inside `processing/build/shared/lib/languages` to add or modify an existing language. When you have updates, submit a [pull request](https://github.com/processing/processing/wiki/Contributing-to-Processing-with-Pull-Requests) with the updates.
+1. You can [build the code](https://github.com/processing/processing4/blob/main/build/README.md) and modify the `.properties` files inside `processing/build/shared/lib/languages` to add or modify an existing language. When you have updates, submit a [pull request](https://github.com/processing/processing/wiki/Contributing-to-Processing-with-Pull-Requests) with the updates. 
 
-2. If you're not comfortable with building from source, simply make a folder called `languages` inside your sketchbook. Then copy a `.properties` file from the `languages` folder inside your Processing download, and edit away. You'll need to restart Processing to see the changes. 
+2. If you're not comfortable with building from source, look for the `languages` folder inside the Processing download. 
+
+    * On Windows and Linux, this is inside `lib/languages`
+    * On macOS, this is inside `Processing.app/Contents/Java/lib/languages`. (You'll need to right-click Processing.app and select “Show Package Contents”)
+
+    Then modify the `.properties` file from inside that folder, and edit away. (First make a backup!) You'll need to restart Processing to see the changes. 
 
 
 ## Translating Processing to a new language
@@ -18,7 +23,7 @@ Translations are stored in the `lib/languages` folder inside the Processing down
 
 To translate to a new language, follow these steps:
 
- * Copy the default translation at `build/shared/lib/languages/PDE.properties` to `build/shared/lib/languages/PDE_xx.properties` where `xx` is the Java code for your language.
+ * Copy the default translation from `languages/PDE.properties` to `languages/PDE_xx.properties` where `xx` is the Java code for your language.
     * This should be the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
     * If needed, you can also specify a variant, for instance we have `PDE_zh-CN.properties` for Chinese (Simplified) and `PDE_zh-TW.properties` (for Chinese (Traditional).
  * Translate strings in the file you just copied (change only the text after the `=` sign)
