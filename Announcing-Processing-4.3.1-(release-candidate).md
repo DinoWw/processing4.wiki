@@ -10,7 +10,7 @@ We have tested this release on Windows, macOS, Linux, and Raspberry Pi, but ther
 
 You will notice a new toggle on the Processing Download page. With this toggle, you can choose whether you want to download the stable release or the latest beta. Select “Beta (4.3.1)” then click the download button. If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
 
-Here are a few things you can do to test: run your existing sketches, run some of the included examples, and explore existing tools, libraries, and modes. If you encounter any issues or have feedback, please [report them as issues](https://github.com/processing/processing4-carbon-aug-19/issues/new/choose) on the new Processing4 repository.
+Here are a few things you can do to test: run your existing sketches, run some of the included examples, and explore existing tools, libraries, and modes. If you encounter any issues or have feedback, please [report them as issues](https://github.com/processing/processing4/issues/new/choose) on the new Processing4 repository.
 
 ![Alt text: Screenshot of the Processing Download page showing a toggle with options for 'Stable (4.3)' and 'Beta (4.3.1)' above a blue download button labeled 'Download Processing 4.3.1 for macOS.' Below the button, additional information indicates compatibility with macOS, Apple Silicon, and the file size of 191 MB.](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdVgIWS5R2dS3bgREWdtYZscvcGITcGnWpQjh7wQ9kJLdDSe3wkXIAjgzxFh0iqZ1q8D1sIX9VaQOzBWPfL8QZu1BcKxXcitFOsDd3lsfsMlT6Ds1iDHGlCh2yxNlM_WzMAmHuD?key=dYJMtrYLcAaAOjOMZ_fMxw)
 
@@ -22,11 +22,11 @@ Though you might not notice big visible changes yet, this version makes Processi
 
 #### Simplified Feedback and Bug Reporting
 
-Our new [issue templates](https://github.com/processing/processing4-carbon-aug-19/issues/new/choose) offer a more consistent way for users to share feedback and report bugs. This will make it easier for maintainers to review bug reports and address issues.
+Our new [issue templates](https://github.com/processing/processing4/issues/new/choose) offer a more consistent way for users to share feedback and report bugs. This will make it easier for maintainers to review bug reports and address issues.
     
 #### Automated Builds
 
-Processing now builds and signs code automatically using GitHub Actions. This will make future updates simpler and more reliable, by reducing the chances of human error and speeding up the build process. Curious developers can find the [release script on GitHub](https://github.com/processing/processing4-carbon-aug-19/blob/main/.github/workflows/release.yml).
+Processing now builds and signs code automatically using GitHub Actions. This will make future updates simpler and more reliable, by reducing the chances of human error and speeding up the build process. Curious developers can find the [release script on GitHub](https://github.com/processing/processing4/blob/main/.github/workflows/release.yml).
     
 #### Processing Core on Maven
 
@@ -34,11 +34,11 @@ Processing’s core libraries are now available through Maven! Maven is a popula
     
 #### Simplified Local Setup
 
-We’ve made it easier to set up a local development environment, including configuration files for IntelliJ and updated documentation. Learn more [here](https://github.com/processing/processing4-carbon-aug-19/blob/main/build/README.md#intellij-idea-ce).
+We’ve made it easier to set up a local development environment, including configuration files for IntelliJ and updated documentation. Learn more [here](https://github.com/processing/processing4/blob/main/build/README.md#intellij-idea-ce).
     
 #### Adopting the All-Contributors Specification
 
-Processing is adopting the [all-contributors](https://allcontributors.org/) specification, recognizing all forms of contributions, not just code! This includes teaching, writing tutorials/curriculums, creating examples, offering community support, and many other ways. Check the [contributors list](https://github.com/processing/processing4-carbon-aug-19?tab=readme-ov-file#contributors) on the Readme, and if you don’t see your name, please add yourself by commenting on [this GitHub issue](https://github.com/processing/processing4-carbon-aug-19/issues/839).
+Processing is adopting the [all-contributors](https://allcontributors.org/) specification, recognizing all forms of contributions, not just code! This includes teaching, writing tutorials/curriculums, creating examples, offering community support, and many other ways. Check the [contributors list](https://github.com/processing/processing4?tab=readme-ov-file#contributors) on the Readme, and if you don’t see your name, please add yourself by commenting on [this GitHub issue](https://github.com/processing/processing4/issues/839).
 
 ### Contributor Community
 
