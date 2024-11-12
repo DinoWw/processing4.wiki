@@ -16,7 +16,7 @@ Here are a few things you can do to test: run your existing sketches, run some o
 
 ## What’s new in 4.3.1?
 
-Though you might not notice big visible changes yet, this version makes Processing easier to maintain and release. Here are some of the key improvements happening alongside with this release that will create a better experience for contributors and make updates smoother.
+Though you might not notice big visible changes yet, this version makes Processing easier to maintain and release. Here are some of the key improvements happening with this release that will create a better experience for contributors and make updates smoother.
 
 ### Repo and Tooling 
 
