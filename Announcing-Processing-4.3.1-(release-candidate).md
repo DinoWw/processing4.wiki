@@ -8,7 +8,7 @@ Processing has come a long way thanks to an incredible community. Just in the la
 
 We have tested this release on Windows, macOS, Linux, and Raspberry Pi, but there may still be bugs we didn’t catch. To address any remaining issues, we need you to test this release before it goes live!
 
-[**Download Processing 4.3.1 here!**](https://processing.org/download)
+👉 [**Download Processing 4.3.1 here!**](https://processing.org/download)
 
 You will notice a new toggle on the [Processing Download page](https://processing.org/download). With this toggle, you can choose whether you want to download the stable release or the latest beta. Select “Beta (4.3.1)” then click the download button. If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
 
