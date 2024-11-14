@@ -2,13 +2,13 @@
 
 Today, we’re excited to announce the release candidate for Processing 4.3.1! We’re sharing this preview to invite feedback from our community, address any potential bugs, and welcome new contributors to join our project. 
 
-[**Download Processing 4.3.1 here!**](https://processing.org/download)
-
 Processing has come a long way thanks to an incredible community. Just in the last year, it’s seen almost a million downloads! To support this extensive worldwide community, the Processing Foundation is working with a dedicated group of contributors, but we need your help!
 
 ## Download Processing 4.3.1
 
 We have tested this release on Windows, macOS, Linux, and Raspberry Pi, but there may still be bugs we didn’t catch. To address any remaining issues, we need you to test this release before it goes live!
+
+[**Download Processing 4.3.1 here!**](https://processing.org/download)
 
 You will notice a new toggle on the [Processing Download page](https://processing.org/download). With this toggle, you can choose whether you want to download the stable release or the latest beta. Select “Beta (4.3.1)” then click the download button. If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
 
