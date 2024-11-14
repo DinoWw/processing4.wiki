@@ -1,6 +1,6 @@
 # Announcing the Release Candidate for Processing 4.3.1
 
-Today, we’re excited to announce the release candidate for Processing 4.3.1! We’re sharing this preview to invite feedback from our community, address any potential bugs, and welcome new contributors to join our project. 
+Today, we’re excited to announce the release candidate for Processing 4.3.1! We’re sharing this preview to invite feedback from our community, address any potential bugs, and welcome new contributors to join our project. [Download it here!](https://processing.org/download)
 
 Processing has come a long way thanks to an incredible community. Just in the last year, it’s seen almost a million downloads! To support this extensive worldwide community, the Processing Foundation is working with a dedicated group of contributors, but we need your help!
 
@@ -8,7 +8,7 @@ Processing has come a long way thanks to an incredible community. Just in the la
 
 We have tested this release on Windows, macOS, Linux, and Raspberry Pi, but there may still be bugs we didn’t catch. To address any remaining issues, we need you to test this release before it goes live!
 
-You will notice a new toggle on the Processing Download page. With this toggle, you can choose whether you want to download the stable release or the latest beta. Select “Beta (4.3.1)” then click the download button. If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
+You will notice a new toggle on the [Processing Download page](https://processing.org/download). With this toggle, you can choose whether you want to download the stable release or the latest beta. Select “Beta (4.3.1)” then click the download button. If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
 
 Here are a few things you can do to test: run your existing sketches, run some of the included examples, and explore existing tools, libraries, and modes. If you encounter any issues or have feedback, please [report them as issues](https://github.com/processing/processing4/issues/new/choose) on the new Processing4 repository.
 
