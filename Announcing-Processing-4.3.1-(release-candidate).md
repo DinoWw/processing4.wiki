@@ -1,6 +1,8 @@
 # Announcing the Release Candidate for Processing 4.3.1
 
-Today, we’re excited to announce the release candidate for Processing 4.3.1! We’re sharing this preview to invite feedback from our community, address any potential bugs, and welcome new contributors to join our project. [Download it here!](https://processing.org/download)
+Today, we’re excited to announce the release candidate for Processing 4.3.1! We’re sharing this preview to invite feedback from our community, address any potential bugs, and welcome new contributors to join our project. 
+
+[**Download Processing 4.3.1 here!**](https://processing.org/download)
 
 Processing has come a long way thanks to an incredible community. Just in the last year, it’s seen almost a million downloads! To support this extensive worldwide community, the Processing Foundation is working with a dedicated group of contributors, but we need your help!
 
