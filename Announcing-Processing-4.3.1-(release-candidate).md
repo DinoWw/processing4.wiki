@@ -48,7 +48,7 @@ Beyond the tech and the code, we believe it matters who builds the tools we use,
 
 #### Improved Contributor Documentation
 
-We are working on our contributor documentation to make it easier for first time contributors to get started. We are starting with a more inviting README, a new Code of Conduct, and improved Contribution Guidelines.
+We are working on our contributor documentation to make it easier for first time contributors to get started. We are starting with a more inviting README, a new Code of Conduct, and improved [Contribution Guidelines](https://github.com/processing/processing4/blob/main/CONTRIBUTING.md).
     
 #### Creating Libraries Made Easier
 
