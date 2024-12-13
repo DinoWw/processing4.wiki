@@ -244,7 +244,7 @@ https://www.example.com/awesomelib.zip (The latest version of awesomelib)
 https://www.example.com/awesomelib.txt (A copy of the library.properties file contained in awesomelib.zip)
 ```
 
-Once everything is in place, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries.
+Once everything is in place, send your static links to the Processing Librarian at [contributions@processing.org](mailto:contributions@processing.org). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries.
 
 On our end, we'll only record the location of `awesomelib.txt`, and we'll assume that a copy of the library file is hosted at an address by the same name, except ending in `zip`. Each day, a script on processing.org will scrape the information from all the .txt files and aggregate it into a single file, which is then used by each user to browse what's available and check for updates. Even if your library is not being advertised, you should still include the `library.properties` file inside your zip.
 
