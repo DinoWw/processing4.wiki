@@ -6,7 +6,8 @@ Today, we’re excited to announce the release of Processing 4.3.1!
 
 If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
 
-![Alt text: Screenshot of the Processing Download page showing a toggle with options for 'Stable (4.3.1)' and 'Beta (4.3.2)' above a blue download button labeled 'Download Processing 4.3.1 for macOS.' Below the button, additional information indicates compatibility with macOS, Apple Silicon, and the file size of 196 MB.](https://github.com/user-attachments/assets/f7059c84-9413-4633-a5e4-cba0e5bac2a2)
+![Alt text: Screenshot of a desktop environment showing a browser with the Processing Download page, the Processing editor with the Embedding Iteration example open, and a running sketch of converging white lines on a black background](https://github.com/user-attachments/assets/94c5e37e-cfc5-4a47-9f8a-da5d1e3557f2)
+
 
 ## Testing this release
 
