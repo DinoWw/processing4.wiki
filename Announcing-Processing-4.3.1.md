@@ -1,20 +1,20 @@
-# Announcing the Release Candidate for Processing 4.3.1
+# Announcing the Release of Processing 4.3.1
 
-Today, we’re excited to announce the release candidate for Processing 4.3.1! We’re sharing this preview to invite feedback from our community, address any potential bugs, and welcome new contributors to join our project. 
-
-Processing has come a long way thanks to an incredible community. Just in the last year, it’s seen almost a million downloads! To support this extensive worldwide community, the Processing Foundation is working with a dedicated group of contributors, but we need your help!
-
-## Download Processing 4.3.1
-
-We have tested this release on Windows, macOS, Linux, and Raspberry Pi, but there may still be bugs we didn’t catch. To address any remaining issues, we need you to test this release before it goes live!
+Today, we’re excited to announce the release of Processing 4.3.1!
 
 👉 [**Download Processing 4.3.1 here!**](https://processing.org/download)
 
-You will notice a new toggle on the [Processing Download page](https://processing.org/download). With this toggle, you can choose whether you want to download the stable release or the latest beta. Select “Beta (4.3.1)” then click the download button. If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
+If you need help installing Processing on your machine, follow [these instructions](https://processing.org/tutorials/gettingstarted).
 
-Here are a few things you can do to test: run your existing sketches, run some of the included examples, and explore existing tools, libraries, and modes. If you encounter any issues or have feedback, please [report them as issues](https://github.com/processing/processing4/issues/new/choose) on the new Processing4 repository.
+![Alt text: Screenshot of the Processing Download page showing a toggle with options for 'Stable (4.3.1)' and 'Beta (4.3.2)' above a blue download button labeled 'Download Processing 4.3.1 for macOS.' Below the button, additional information indicates compatibility with macOS, Apple Silicon, and the file size of 196 MB.](https://github.com/user-attachments/assets/f7059c84-9413-4633-a5e4-cba0e5bac2a2)
 
-![Alt text: Screenshot of the Processing Download page showing a toggle with options for 'Stable (4.3)' and 'Beta (4.3.1)' above a blue download button labeled 'Download Processing 4.3.1 for macOS.' Below the button, additional information indicates compatibility with macOS, Apple Silicon, and the file size of 191 MB.](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdVgIWS5R2dS3bgREWdtYZscvcGITcGnWpQjh7wQ9kJLdDSe3wkXIAjgzxFh0iqZ1q8D1sIX9VaQOzBWPfL8QZu1BcKxXcitFOsDd3lsfsMlT6Ds1iDHGlCh2yxNlM_WzMAmHuD?key=dYJMtrYLcAaAOjOMZ_fMxw)
+## Testing this release
+
+We have tested this release on Windows, macOS, Linux, and Raspberry Pi to the best of our ability, but there may still be bugs we didn’t catch. This is where you come in! please download Processing 4.3.1 and take it for a spin.
+
+Here are a few things you can do to help: run your existing sketches, run some of the included examples, and explore existing tools, libraries, and modes.
+
+If you encounter any issues or have feedback, please [report them as issues](https://github.com/processing/processing4/issues/new/choose) on the new Processing4 repository.
 
 ## What’s new in 4.3.1?
 
@@ -62,12 +62,11 @@ This year, as part of our commitment to supporting the development of our softwa
 
 We have created a new space for conversations about the future of Processing. If you’re interested in getting involved, consider joining the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
     
-
 As Casey Reas and Ben Fry put it, "Most essentially, Processing is about people. It’s about individuals and collective learning and exploration; it’s about sharing ideas and giving what you can." We hope you’ll join us in this exciting new chapter for the project.
 
-## Coming Next
+## Project Roadmap
 
-Developers, stay tuned for our upcoming technical roadmap, which will outline our future goals and plans for Processing from a more technical standpoint, including more details about the CI/CD, migration to Gradle, Language Server Protocol, Command Line Interface, and possible ways forward for the PDE.
+Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint, including even better CI/CD, migration to Gradle, Language Server Protocol, Command Line Interface, and possible ways forward for the PDE. If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues or on the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
 
 ## Acknowledgments
 
@@ -79,7 +78,6 @@ Special thanks to Jérémy Laviole for his help with the org.processing namespac
 
 Additional thanks to my amazing Processing Foundation colleagues for their support, to the OSACC crowd for their ideas and enthusiasm, and to the Creative Code Berlin community for being a constant source of inspiration. My personal gratitude to Casey for his patient mentorship over the last two years, and to Dan for his kindness, encouragement, and for, you know, just being the best.
 
-  
 
 Raphaël de Courville
 
