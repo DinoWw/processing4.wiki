@@ -8,7 +8,6 @@ If you need help installing Processing on your machine, follow [these instructio
 
 ![Alt text: Screenshot of a desktop environment showing a browser with the Processing Download page, the Processing editor with the Embedding Iteration example open, and a running sketch of converging white lines on a black background](https://github.com/user-attachments/assets/94c5e37e-cfc5-4a47-9f8a-da5d1e3557f2)
 
-
 ## Testing this release
 
 We have tested this release on Windows, macOS, Linux, and Raspberry Pi to the best of our ability, but there may still be bugs we didn’t catch. This is where you come in! please download Processing 4.3.1 and take it for a spin.
@@ -26,6 +25,8 @@ Though you might not notice big visible changes yet, this version makes Processi
 #### Simplified Feedback and Bug Reporting
 
 Our new [issue templates](https://github.com/processing/processing4/issues/new/choose) offer a more consistent way for users to share feedback and report bugs. This will make it easier for maintainers to review bug reports and address issues.
+
+<img width="1533" alt="Screenshot of a browser window showing the processing/processing4 repository’s issue templates, including Found a bug, Existing Feature Enhancement, and New Feature Requests." src="https://github.com/user-attachments/assets/e8d8ec56-7152-4e67-b6de-ff7a819c4859" />
     
 #### Automated Builds
 
@@ -38,14 +39,24 @@ Processing’s core libraries are now available through Maven! Maven is a popula
 #### Simplified Local Setup
 
 We’ve made it easier to set up a local development environment, including configuration files for IntelliJ and updated documentation. Learn more [here](https://github.com/processing/processing4/blob/main/build/README.md#intellij-idea-ce).
-    
-#### Adopting the All-Contributors Specification
 
-Processing is adopting the [all-contributors](https://allcontributors.org/) specification, recognizing all forms of contributions, not just code! This includes teaching, writing tutorials/curriculums, creating examples, offering community support, and many other ways. Check the [contributors list](https://github.com/processing/processing4?tab=readme-ov-file#contributors) on the Readme, and if you don’t see your name, please add yourself by commenting on [this GitHub issue](https://github.com/processing/processing4/issues/839).
+#### Project Roadmap
+
+Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint. These plans include even better CI/CD, full migration to Gradle, a new Command Line Interface, and possible ways forward for the PDE, among other exciting developments.
+
+If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues or on the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
+
+<img width="1529" alt="Screenshot of a browser window showing the Processing Roadmap. With columns for Backlog, To do, In progress, Testing, and Done. Tasks are labelled with various priority levels target version, and other metadata." src="https://github.com/user-attachments/assets/27f23c1a-1793-4523-8422-8e0a8594e34e" />
 
 ### Contributor Community
 
 Beyond the tech and the code, we believe it matters who builds the tools we use, who gets to contribute, and how we define what constitutes a “contribution”. This is why we’re committed to inviting contributions from a diverse group of people, each bringing their unique skills and perspectives. Here are some of the most recent changes and initiatives aimed at supporting and welcoming contributors:
+
+#### Adopting the All-Contributors Specification
+
+Processing is adopting the [all-contributors](https://allcontributors.org/) specification, recognizing all forms of contributions, not just code! This includes teaching, writing tutorials/curriculums, creating examples, offering community support, and many other ways. Check the [contributors list](https://github.com/processing/processing4?tab=readme-ov-file#contributors) on the Readme, and if you don’t see your name, please add yourself by commenting on [this GitHub issue](https://github.com/processing/processing4/issues/839).
+
+<img width="1792" alt="Screenshot of a browser window showing the processing/processing4 repository’s README file, focused on the Contributors section, with a grid of contributors’ profiles pictures and names." src="https://github.com/user-attachments/assets/a85b2cb6-f670-4d08-8411-8b73b54be7d2" />
 
 #### Improved Contributor Documentation
 
@@ -64,12 +75,6 @@ This year, as part of our commitment to supporting the development of our softwa
 We have created a new space for conversations about the future of Processing. If you’re interested in getting involved, consider joining the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
     
 As Casey Reas and Ben Fry put it, "Most essentially, Processing is about people. It’s about individuals and collective learning and exploration; it’s about sharing ideas and giving what you can." We hope you’ll join us in this exciting new chapter for the project.
-
-## Project Roadmap
-
-Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint. These plans include even better CI/CD, full migration to Gradle, a new Command Line Interface, and possible ways forward for the PDE, among other exciting developments.
-
-If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues or on the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
 
 ## Acknowledgments
 
