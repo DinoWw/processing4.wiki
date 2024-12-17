@@ -56,9 +56,7 @@ Many Processing contributors got their start by building libraries. To make this
 
 ## What's Next? A Public Roadmap!
 
-Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint. These plans include even better CI/CD, full migration to Gradle, a new Command Line Interface, and possible ways forward for the PDE, among other exciting developments.
-
-If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues or on the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
+Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint. These plans include even better CI/CD, full migration to Gradle, a new Command Line Interface, and possible ways forward for the PDE, among other exciting developments. If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues.
 
 <img width="1529" alt="Screenshot of a browser window showing the Processing Roadmap. With columns for Backlog, To do, In progress, Testing, and Done. Tasks are labelled with various priority levels target version, and other metadata." src="https://github.com/user-attachments/assets/27f23c1a-1793-4523-8422-8e0a8594e34e" />
 
