@@ -31,10 +31,12 @@ Our new [issue templates](https://github.com/processing/processing4/issues/new/c
 #### Automated Builds
 
 Processing now builds and signs code automatically using GitHub Actions. This will make future updates simpler and more reliable, by reducing the chances of human error and speeding up the build process. Curious developers can find the [release script on GitHub](https://github.com/processing/processing4/blob/main/.github/workflows/release.yml).
+
+<img width="1445" alt="Screenshot of a GitHub Actions workflow for the repository `processing/processing` showing a successful run for Processing 4.3.1. The workflow name is `release.yml,` triggered by SableRaf publishing release `processing-1294-4.3.1.` The status indicates `Success`. A job summary is displayed on the left with 8 completed jobs, including publishing releases for Linux (arm, x64, aarch64), Windows (x64), macOS (x64, aarch64), and Maven Central. The flow diagram on the right shows `version` and publishing steps, concluding with all jobs completed. The interface includes standard GitHub navigation options at the top." src="https://github.com/user-attachments/assets/51d9a4d2-a862-4907-a665-9f815b749549" />
     
 #### Processing Core on Maven
 
-Processing’s core libraries are now [available on Maven Central](https://central.sonatype.com/artifact/org.processing/core)! This makes it easier to integrate Processing into your Java projects using tools like Maven or Gradle. Check out examples for adding Processing core to your build system [here](https://github.com/processing/processing4/tree/main/core#including-the-processing-core-library-on-your-project) (thanks @plopez01!).
+Processing’s core libraries are now [available on Maven Central](https://central.sonatype.com/artifact/org.processing/core)! This makes it easier to integrate Processing into your Java projects using tools like Maven or Gradle. Check out examples for adding Processing core to your build system [here](https://github.com/processing/processing4/tree/main/core#including-the-processing-core-library-on-your-project).
     
 #### Simplified Local Setup
 
@@ -80,7 +82,7 @@ If you have questions about any of the items listed in the roadmap, feel free to
 
 Processing was initiated in 2001 by Ben Fry and Casey Reas, who lead the development and maintenance of the project until 2023. We are grateful for their vision and dedication to the project. Processing is also indebted to over two decades of contributions from [the broader Processing community](http://processing.org/people).
 
-This 4.3.1 release would not be possible without the support and collective wisdom of the Processing Community. A heartfelt thanks to Sam Pottinger, Stef Tervelde, Kate Hollenbach, Andres Colubri, Xin Xin, Roxana Hadad, Kevin Stadler, Roopa Vasudevan, Rune Madsen, Claudine Chen, Diya Solanki, Dora Do, Sinan Ascioglu, Sam Lavigne, Ted Davis, Justin ‘Cacheflowe’ Gitlin, Kazik Pogoda, Abe Pazos, Amy Traylor, Jim Schmitz, Chris Coleman, Dave Pagurek, Edwin Jakobs, Jakub Valtar, Phoenix Perry, Qianqian Ye, Rachel Lim, Nick Fox-Gieg, Tim Rodenbröker, Stig Møller Hansen, Alexandre B A Villares, Nick McIntyre, Alex (SPACEFILLER), Tetsu Kondo, Katsuya Endoh and many more.
+This 4.3.1 release would not be possible without the support and collective wisdom of the Processing Community. A heartfelt thanks to Sam Pottinger, Stef Tervelde, Kate Hollenbach, Andres Colubri, Xin Xin, Roxana Hadad, Kevin Stadler, Roopa Vasudevan, Rune Madsen, Claudine Chen, Diya Solanki, Dora Do, Sinan Ascioglu, Sam Lavigne, Ted Davis, Justin ‘Cacheflowe’ Gitlin, Kazik Pogoda, Abe Pazos, Amy Traylor, Jim Schmitz, Chris Coleman, Dave Pagurek, Edwin Jakobs, Jakub Valtar, Phoenix Perry, Qianqian Ye, Rachel Lim, Nick Fox-Gieg, Tim Rodenbröker, Stig Møller Hansen, Alexandre B A Villares, Nick McIntyre, Alex (SPACEFILLER), Tetsu Kondo, Pau (plopez01), Katsuya Endoh and many more.
 
 Special thanks to Jérémy Laviole for his help with the org.processing namespace on Maven Central, and to the Sonatype support team for their assistance.
 
