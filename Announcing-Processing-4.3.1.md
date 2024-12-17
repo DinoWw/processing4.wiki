@@ -40,14 +40,6 @@ Processing’s core libraries are now available through Maven! Maven is a popula
 
 We’ve made it easier to set up a local development environment, including configuration files for IntelliJ and updated documentation. Learn more [here](https://github.com/processing/processing4/blob/main/build/README.md#intellij-idea-ce).
 
-#### Project Roadmap
-
-Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint. These plans include even better CI/CD, full migration to Gradle, a new Command Line Interface, and possible ways forward for the PDE, among other exciting developments.
-
-If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues or on the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
-
-<img width="1529" alt="Screenshot of a browser window showing the Processing Roadmap. With columns for Backlog, To do, In progress, Testing, and Done. Tasks are labelled with various priority levels target version, and other metadata." src="https://github.com/user-attachments/assets/27f23c1a-1793-4523-8422-8e0a8594e34e" />
-
 ### Contributor Community
 
 Beyond the tech and the code, we believe it matters who builds the tools we use, who gets to contribute, and how we define what constitutes a “contribution”. This is why we’re committed to inviting contributions from a diverse group of people, each bringing their unique skills and perspectives. Here are some of the most recent changes and initiatives aimed at supporting and welcoming contributors:
@@ -75,6 +67,14 @@ This year, as part of our commitment to supporting the development of our softwa
 We have created a new space for conversations about the future of Processing. If you’re interested in getting involved, consider joining the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
     
 As Casey Reas and Ben Fry put it, "Most essentially, Processing is about people. It’s about individuals and collective learning and exploration; it’s about sharing ideas and giving what you can." We hope you’ll join us in this exciting new chapter for the project.
+
+## What's Next? A Public Roadmap!
+
+Developers will appreciate our new [public roadmap](https://github.com/orgs/processing/projects/32)! It outlines priorities and plans for Processing from a more technical standpoint. These plans include even better CI/CD, full migration to Gradle, a new Command Line Interface, and possible ways forward for the PDE, among other exciting developments.
+
+If you have questions about any of the items listed in the roadmap, feel free to ask in the corresponding issues or on the Processing Contributors Community Discord: [https://discord.gg/8pFwMVATh8](https://discord.gg/8pFwMVATh8)
+
+<img width="1529" alt="Screenshot of a browser window showing the Processing Roadmap. With columns for Backlog, To do, In progress, Testing, and Done. Tasks are labelled with various priority levels target version, and other metadata." src="https://github.com/user-attachments/assets/27f23c1a-1793-4523-8422-8e0a8594e34e" />
 
 ## Acknowledgments
 
