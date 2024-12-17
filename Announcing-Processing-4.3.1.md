@@ -34,7 +34,7 @@ Processing now builds and signs code automatically using GitHub Actions. This wi
     
 #### Processing Core on Maven
 
-Processing’s core libraries are now available through Maven! Maven is a popular tool for Java projects. This will make it easier for developers to integrate Processing into their own Java-based projects. See [Processing core on Maven Central](https://central.sonatype.com/artifact/org.processing/core).
+Processing’s core libraries are now [available on Maven Central](https://central.sonatype.com/artifact/org.processing/core)! This makes it easier to integrate Processing into your Java projects using tools like Maven or Gradle. Check out examples for adding Processing core to your build system [here](https://github.com/processing/processing4/tree/main/core#including-the-processing-core-library-on-your-project) (thanks @plopez01!).
     
 #### Simplified Local Setup
 
