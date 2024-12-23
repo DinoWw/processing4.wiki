@@ -1,7 +1,7 @@
 ## Welcome to the Processing 4 wiki!
 
 - **[[FAQ|FAQ]]**: Frequently Asked Questions
-- **[[4.3.1 Release Candidate|Announcing-Processing-4.3.1-(release-candidate)]]**: Announcing Processing 4.3.1 (release candidate)
+- **[[4.3.1 Release Candidate|Announcing-Processing-4.3.1]]**: Announcing Processing 4.3.1 (release candidate)
 - **[[Changes in 4.0|Changes-in-4.0]]**: What changed in Processing 4.0 from 3.x
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
 - **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
