@@ -1,7 +1,7 @@
 > [!TIP]
 > To develop a library for Processing, the [Library Template](https://github.com/processing/processing-library-template) is a great starting point. It simplifies the setup process and helps you avoid many common pitfalls. 
 >
-> Once you're ready to publish your library, submit it through the [GitHub issue form for new contributions](https://github.com/processing/processing-contributions/issues/new?assignees=&labels=new-contribution&projects=&template=new-contribution.yaml).
+> Once you're ready to publish your library, submit it through the [GitHub issue form for new contributions](https://github.com/processing/processing-contributions/issues/new/choose).
 
 ## Requirements
 
