@@ -47,7 +47,7 @@ Same goes for using `Processing`, `Pro`, or `P5`, whether it's a prefix or a suf
 
 Similarly, please don't use `processing` as the prefix for your library packages. We need to keep that name space clear for official things as well.
 
-## Release artifacts
+## Release Artifacts
 > [!NOTE]
 > If you use the official [Library Template](https://github.com/processing/processing-library-template), the following files will be created for you by the [release workflow](https://github.com/processing/processing-library-template/blob/main/.github/workflows/release.yml). If you’re hosting your library on your own domain, please follow the guidelines below.
 
