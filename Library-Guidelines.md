@@ -69,7 +69,7 @@ For example, if your library is called `myLibrary` and the latest version is at 
     -   Contains the compiled library, documentation, and examples.
 2.  **`myLibrary.txt` file**
     
-    -   A direct copy of the `library.properties` file but with the extension changed to `.txt`
+    -   A direct copy of the `library.properties` file but with the name changed to `myLibrary.txt` (assuming your library is called `myLibrary`)
     -   Provides metadata such as the library's name, version, author, and dependencies.
     -   Required for library submission and indexing in Processing’s Contribution Manager.
 3.  **`myLibrary.pdex` file**
