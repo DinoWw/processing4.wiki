@@ -1,5 +1,3 @@
-# Network Configuration
-
 Processing works primarily offline but requires an internet connection to download the list of contributions and inform you when a new release is available. 
 
 If you're using Processing in an environment with a strict firewall or network filter, the Contribution Manager may not properly display the lists of libraries, tools, modes, or examples. You might also miss new releases. To resolve this, ensure the following network connections are allowed. You can share this information with your IT department.
