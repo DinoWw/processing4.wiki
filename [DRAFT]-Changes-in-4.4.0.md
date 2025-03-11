@@ -10,7 +10,7 @@ See: https://github.com/processing/processing4/pull/888
 # What's New in Processing 4.4.0?
 
 * New Gradle build system to the Processing IDE.
-* Installers for macOS (dmg), Widows (msi), linux (deb)
+* Installers for macOS (dmg), Widows (msi), linux (snap)
 * Windows: Start menu item
 * Jetpack Compose
 * Kotlin Support for the IDE
