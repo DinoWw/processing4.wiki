@@ -1,0 +1,17 @@
+[TBD]
+
+# About the Processing 4.4.0 Release
+
+[TBD]
+
+# What's New in Processing 4.4.0?
+
+[TBD]
+
+# Known Issues 
+
+* File and folder icons are missing in the Examples window [#956](https://github.com/processing/processing4/issues/956)
+* The title is not legible when the window is out of focus on macOS
+* It’s unclear where to click and drag the window
+* On Windows, when changing theme, the title bar color doesn't update until restart
+* ...
