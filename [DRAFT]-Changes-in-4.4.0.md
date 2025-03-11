@@ -1,5 +1,7 @@
 [TBD]
 
+Processing 4.4.0 focuses on modernizing the project's infrastructure to support future development. The key updates include migrating the build system from Ant to Gradle and beginning the transition from Swing to Jetpack Compose Multiplatform. Additionally, this release introduces various quality-of-life improvements for developers working on the codebase. With these changes, we hope to lower the barrier for contributing to the project.
+
 # About the Processing 4.4.0 Release
 
 See: https://github.com/processing/processing4/pull/888
