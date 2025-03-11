@@ -26,6 +26,7 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 * The title is not legible when the window is out of focus on macOS
 * On Windows, when changing theme, the title bar color doesn't update until restart
 * It’s unclear where to click and drag the window
+* JavaFX throws an error on macOS (arm)
 * ...
 
 # Build it Yourself
