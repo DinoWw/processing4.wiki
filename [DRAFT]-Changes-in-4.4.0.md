@@ -28,7 +28,7 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 * It’s unclear where to click and drag the window
 * ...
 
-# Try it Yourself
+# Build it Yourself
 
 Clone the repository and open it in IntelliJ. Building Processing now takes only one click :)
 
