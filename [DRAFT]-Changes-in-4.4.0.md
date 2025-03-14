@@ -5,8 +5,6 @@ Processing 4.4.0 focuses on modernizing the project's infrastructure to support 
 
 # About the Processing 4.4.0 Release
 
-See: https://github.com/processing/processing4/pull/888
-
 # What's New in Processing 4.4.0?
 
 * New Gradle build system for the Processing IDE.
@@ -16,6 +14,8 @@ See: https://github.com/processing/processing4/pull/888
 * Kotlin Support in the codebase
 * New Splash screen ✨
 * New `pde://` schema and functionality
+
+Most of the changes were done in [#888](https://github.com/processing/processing4/pull/888) and [#968](https://github.com/processing/processing4/pull/968).
 
 # Known Issues
 
