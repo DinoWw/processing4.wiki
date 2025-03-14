@@ -28,8 +28,8 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 * JavaFX throws an error on macOS (arm)
 * ...
 
-# Build it Yourself
+# Build it!
 
-We've done a lot of work to make it easier to build Processing for yourself. [Try it for yourself!](https://github.com/processing/processing4/blob/main/BUILD.md)
+We've done a lot of work to make it easier to build Processing for yourself. [Try it!](https://github.com/processing/processing4/blob/main/BUILD.md)
 
 ![Building Processing Locally with Gradle in IntelliJ](https://github.com/user-attachments/assets/3165cf8d-c449-4383-8833-5cadfffeb94e)
