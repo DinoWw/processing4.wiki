@@ -1,9 +1,8 @@
-Processing 4.4.0 focuses on modernizing the project's infrastructure to support future development. The key updates include migrating the build system from Ant to Gradle and beginning the transition from Swing to Jetpack Compose Multiplatform. Additionally, this release introduces various quality-of-life improvements for developers working on the codebase. With these changes, we hope to lower the barrier for contributing to the project.
-
-
 # About the Processing 4.4.0 Release
 
-## What's New in Processing 4.4.0?
+Processing 4.4.0 focuses on modernizing the project's infrastructure to support future development. The key updates include migrating the build system from Ant to Gradle and beginning the transition from Swing to Jetpack Compose Multiplatform. Additionally, this release introduces various quality-of-life improvements for developers working on the codebase. With these changes, we hope to lower the barrier for contributing to the project.
+
+# What's New in Processing 4.4.0?
 
 * New Gradle build system for the Processing IDE.
 * Installers for macOS (dmg), Widows (msi), linux (snap)
@@ -15,7 +14,7 @@ Processing 4.4.0 focuses on modernizing the project's infrastructure to support 
 
 Most of the changes were done in [#888](https://github.com/processing/processing4/pull/888) and [#968](https://github.com/processing/processing4/pull/968).
 
-## Known Issues
+# Known Issues
 
 Nobody's perfect, and that goes for this release too. We've done our best to spot and address any regressions and new bugs, but there are still a few that couldn't be addressed in time for this release. Here are some issues we're aware of in 4.4.0.
 
@@ -24,7 +23,7 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 * It’s unclear where to click and drag the window
 * JavaFX throws an error on macOS (arm)
 
-## Build it!
+# Build it!
 
 We've done a lot of work to make it easier to build Processing for yourself. [Try it!](https://github.com/processing/processing4/blob/main/BUILD.md)
 
