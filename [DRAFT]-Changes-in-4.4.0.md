@@ -9,14 +9,13 @@ See: https://github.com/processing/processing4/pull/888
 
 # What's New in Processing 4.4.0?
 
-* New Gradle build system to the Processing IDE.
+* New Gradle build system for the Processing IDE.
 * Installers for macOS (dmg), Widows (msi), linux (snap)
 * Windows: Start menu item
-* Jetpack Compose
-* Kotlin Support for the IDE
-* Splash screen Refactor + Animation
+* Part of the UI is now using Jetpack Compose
+* Kotlin Support in the codebase
+* New Splash screen ✨
 * New `pde://` schema and functionality
-* ...
 
 # Known Issues
 
@@ -26,7 +25,6 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 * On Windows, when changing theme, the title bar color doesn't update until restart
 * It’s unclear where to click and drag the window
 * JavaFX throws an error on macOS (arm)
-* ...
 
 # Build it!
 
