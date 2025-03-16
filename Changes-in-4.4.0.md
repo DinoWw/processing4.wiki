@@ -20,6 +20,8 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 * On Windows, when changing theme, the title bar color doesn't update until restart
 * It’s unclear where to click and drag the window
 * JavaFX throws an error on macOS (arm)
+* The splash screen doesn't fade in completely on some configurations
+* 
 
 # Build it!
 
