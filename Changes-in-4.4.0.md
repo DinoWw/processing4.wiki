@@ -5,7 +5,7 @@ Key updates include migrating the build system from Ant to Gradle and beginning 
 # What's New in Processing 4.4.0?
 
 * New Gradle build system for the Processing IDE.
-* Installers for macOS (dmg), Widows (msi), linux (snap)
+* Installers for macOS (dmg), Windows (msi), linux (snap)
 * Windows: Start menu item
 * Part of the UI is now using Jetpack Compose
 * Kotlin Support in the codebase
