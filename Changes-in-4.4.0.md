@@ -19,12 +19,13 @@ Most of the changes were done in [#888](https://github.com/processing/processing
 Nobody's perfect, and that goes for this release too. We've done our best to spot and address any regressions and new bugs, but there are still a few that couldn't be addressed in time for this release. Here are some issues we're aware of in 4.4.0. Many of them have been patched already and will be gone in 4.4.1.
 
 * The beta welcome message is displaying `beta.window.title`, `beta.title`, and `beta.message` instead of the actual content.
-* The title is not legible when the window is out of focus on macOS
-* On Windows, when changing theme, the title bar color doesn't update until restart
-* Because the title bar is the same as the theme color, it’s unclear where to click and drag the window
-* JavaFX throws an error on macOS (arm)
-* The splash screen doesn't fade in completely on some configurations
-* The top of the editor window is higher than normal on Windows and Linux
+* The Movie Maker tool is missing.
+* The title is not legible when the window is out of focus on macOS.
+* On Windows, when changing theme, the title bar color doesn't update until restart.
+* Because the title bar is the same as the theme color, it’s unclear where to click and drag the window.
+* JavaFX throws an error on macOS (arm).
+* The splash screen doesn't fade in completely on some configurations.
+* The top of the editor window is higher than normal on Windows and Linux.
 
 # Build it!
 
