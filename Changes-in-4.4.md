@@ -1,8 +1,8 @@
-Processing 4.4.0 focuses on modernizing the project's infrastructure to support future development. 
+Processing 4.4 focuses on modernizing the project's infrastructure to support future development. 
 
 Key updates include migrating the build system from Ant to Gradle and beginning the transition from Swing to Jetpack Compose Multiplatform. Additionally, this release introduces various quality-of-life improvements for developers working on the codebase. With these changes, we hope to lower the barrier for contributing to the project.
 
-# What's New in Processing 4.4.0?
+# What's New in Processing 4.4?
 
 * New Gradle build system for the Processing IDE.
 * Installers for macOS (dmg), Windows (msi), linux (snap)
