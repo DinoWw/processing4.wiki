@@ -3,6 +3,7 @@
 - **[[FAQ|FAQ]]**: Frequently Asked Questions
 - **[[4.3.1 Release Candidate|Announcing-Processing-4.3.1]]**: Announcing Processing 4.3.1
 - **[[Changes in 4.0|Changes-in-4.0]]**: What changed in Processing 4.0 from 3.x
+- **[[Changes in 4.4|Changes-in-4.4]]**: What changed in Processing 4.4 (Gradle build)
 - **[[Legacy Installation Instructions (pre 4.4)|Legacy-Installation-Instructions-(pre-4.4)]]**: installing older versions of Processing
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
 - **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
