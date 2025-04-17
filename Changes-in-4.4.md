@@ -18,14 +18,21 @@ Most of the changes were done in [#888](https://github.com/processing/processing
 
 Nobody's perfect, and that goes for this release too. We've done our best to spot and address any regressions and new bugs, but there are still a few that couldn't be addressed in time for this release. Here are some issues we're aware of in 4.4.0. Many of them have been patched already and will be gone in 4.4.1.
 
-* The beta welcome message is displaying `beta.window.title`, `beta.title`, and `beta.message` instead of the actual content.
 * The Movie Maker tool is missing.
 * The title is not legible when the window is out of focus on macOS.
 * On Windows, when changing theme, the title bar color doesn't update until restart.
-* Because the title bar is the same as the theme color, it’s unclear where to click and drag the window.
+* Because the title bar is the same as the theme color, it can be unclear where to click and drag the window.
 * JavaFX throws an error on macOS (arm).
 * The splash screen doesn't fade in completely on some configurations.
-* The top of the editor window is higher than normal on Windows and Linux.
+
+# Open in Processing
+
+Processing 4.4 supports [a new schema](https://github.com/processing/processing4/blob/main/SCHEMA.md) for opening sketches in Processing from a link. As a demonstration of this new feature, we've added  an `Open With Processing` button to all the examples on the website. (see [processing/processing-website#618](https://github.com/processing/processing-website/pull/618)).
+
+➡️ [Try it now!](https://processing.org/examples)
+
+![openInProcessing_demo](https://github.com/user-attachments/assets/ee938052-f8ec-4064-b5b5-af3fbda94733)
+
 
 # Build it!
 
