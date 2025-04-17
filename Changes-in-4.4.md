@@ -29,7 +29,7 @@ Nobody's perfect, and that goes for this release too. We've done our best to spo
 
 Processing 4.4 supports [a new schema](https://github.com/processing/processing4/blob/main/SCHEMA.md) for opening sketches in Processing from a link. 
 
-As a demonstration of this new feature, we've added  an `Open With Processing` button to all the examples on the website. (see [processing/processing-website#618](https://github.com/processing/processing-website/pull/618)).
+As a demonstration of this new feature, we've added  an `Open With Processing` button to all the examples on the website. 
 
 ➡️ [Try it now!](https://processing.org/examples)
 
