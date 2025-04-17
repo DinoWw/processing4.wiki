@@ -14,17 +14,6 @@ Key updates include migrating the build system from Ant to Gradle and beginning 
 
 Most of the changes were done in [#888](https://github.com/processing/processing4/pull/888) and [#968](https://github.com/processing/processing4/pull/968).
 
-# Known Issues
-
-Nobody's perfect, and that goes for this release too. We've done our best to spot and address any regressions and new bugs, but there are still a few that couldn't be addressed in time for this release. Here are some issues we're aware of in 4.4.0. Many of them have been patched already and will be gone in 4.4.1.
-
-* The Movie Maker tool is missing.
-* The title is not legible when the window is out of focus on macOS.
-* On Windows, when changing theme, the title bar color doesn't update until restart.
-* Because the title bar is the same as the theme color, it can be unclear where to click and drag the window.
-* JavaFX throws an error on macOS (arm).
-* The splash screen doesn't fade in completely on some configurations.
-
 # Open in Processing
 
 Processing 4.4 supports [a new schema](https://github.com/processing/processing4/blob/main/SCHEMA.md) for opening sketches in Processing from a link. 
@@ -41,3 +30,14 @@ As a demonstration of this new feature, we've added  an `Open With Processing` b
 We've done a lot of work to make it easier to build Processing for yourself. To get started, check out the [build instructions](https://github.com/processing/processing4/blob/main/BUILD.md).
 
 ![Building Processing Locally with Gradle in IntelliJ](https://github.com/user-attachments/assets/3165cf8d-c449-4383-8833-5cadfffeb94e)
+
+# Known Issues
+
+Nobody's perfect, and that goes for this release too. We've done our best to spot and address any regressions and new bugs, but there are still a few that couldn't be addressed in time for this release. Here are some issues we're aware of in 4.4.0. Many of them have been patched already and will be gone in 4.4.1.
+
+* The Movie Maker tool is missing.
+* The title is not legible when the window is out of focus on macOS.
+* On Windows, when changing theme, the title bar color doesn't update until restart.
+* Because the title bar is the same as the theme color, it can be unclear where to click and drag the window.
+* JavaFX throws an error on macOS (arm).
+* The splash screen doesn't fade in completely on some configurations.
