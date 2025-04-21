@@ -1,3 +1,6 @@
+> [!NOTE]
+> As of April 2024 this no longer works
+
 In an attempt to ~~grossly violate people's privacy~~ get a sense of how people are using Processing, we keep a tally of what Libraries, Modes, Tools, and Examples that are installed when the PDE checks for updates for those items. (This can, of course, be turned off in Preferences, or by simply never using the Contribution Manager.) This is really helpful information for us to help understand the community, and to help us prioritize where we should put our very limited resources and time toward helping folks out.
 
 Those stats are now available so that other developers can see what's being used via a simple set of endpoints. You could call it a REST API in the Cloud, which might be correct, but overdoing it. 
