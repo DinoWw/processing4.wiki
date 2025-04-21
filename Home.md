@@ -6,7 +6,7 @@
 - **[[Changes in 4.4|Changes-in-4.4]]**: What changed in Processing 4.4 (Gradle build)
 - **[[Legacy Installation Instructions (pre 4.4)|Legacy-Installation-Instructions-(pre-4.4)]]**: installing older versions of Processing
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
-- **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
+- **[[Supported Platforms|Supported-Platforms]]**
 - **[[Preferences|Preferences]]**: A (very) partial list of some things that can be configured
 - **[[Themes|Themes]]**: Processing 4 has a new set of colors and overall design
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
