@@ -2,21 +2,15 @@ This page describes how Processing works on the different platforms we support a
 
 The Processing Development Environment (PDE) is currently tested on:
 
-1. macOS 10.15.7 (Catalina), 11 (Big Sur), and 12 (Monterey) on Intel hardware 
+1. macOS Sequoia 15 on Apple Silicon
 
-2. macOS 12 (Monterey) on Apple Silicon – We're now shipping an Apple Silicon version as of 4.0 beta 8!
+1. Windows 11 (AMD) & Windows 10 (Intel)
 
-3. Windows 10 (64-bit Intel) – support for Windows 7 ended in 2018. Most people would like to forget about Windows 8. We are not currently (as of 5 August 2022) testing on Windows 11 and therefore cannot exactly recommend it, but it should work fine.
+1. Linux (Ubuntu 22.04, 64-bit Intel)
 
-4. Linux (Ubuntu 22.04, 64-bit Intel) – If you're using a different Linux (or different window manager), please help us make improvements so that it runs on your platform of choice. We just can't do everything.
+1. Linux on Raspberry Pi (64-bit ARM)
 
-5. Linux on Raspberry Pi (32-bit ARM) – We don't currently have a maintainer, but we're doing releases. This is the only 32-bit platform that is supported with Processing 4.
-
-6. Linux on Raspberry Pi (64-bit ARM) – Not a ton of people are 64-bit with their RPi devices yet, but releases are happening.
-
-If something is broken on one of those platforms, we'll try to fix it. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. As of August 2022, that developer spends most of their time using macOS on Apple Silicon, followed by macOS on Intel and several Linux linux versions across ARM and Intel. Windows, not so much.
-
-Things that can't be tested from a VM are run from machines at the Processing Release Testing And Quality Assurance Center (the PRTAQAC, which is currently a number of machines laying about [Fathom's studio](https://fathom.info)).
+If something is broken on one of those platforms, we'll try to fix it. 
 
 *Also check out the [Troubleshooting](Troubleshooting "wikilink") page for platform-specific issues.*
 
