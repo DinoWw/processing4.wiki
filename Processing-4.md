@@ -62,9 +62,9 @@ Some of these items have been started, or are covered in more detail on the [Pro
     * The amount of time necessary for the changes is probably better spent on a Language Server implementation (see below)
     * Final decision: after spending several more hours exploring a move to `RSyntaxArea`, it's just not gonna happen. The gory details can be found in the README [here](https://github.com/processing/processing4/tree/master/app/src/processing/app/syntax).
 
-* Add a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
-    * This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.
-    * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions, and exposing the code handling via a series of Language Server endpoints.
+* Add a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc. (done)
+    * ~~This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.~~
+    * ~~This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions, and exposing the code handling via a series of Language Server endpoints.~~
     * More discussion can be seen [here](https://github.com/processing/processing4/issues/117).
 
 * Remove requirement for the strict sketch folder layout (done, details below)
