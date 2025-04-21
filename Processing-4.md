@@ -134,8 +134,8 @@ Some of these items have been started, or are covered in more detail on the [Pro
 * Automatic version control of sketches
     * Some sort of semi-automated way of running Git behind the scenes for sketches, but without requiring people to learn Git. This would harken back to the “History” feature we started with in 2001, but never finally implemented.
 
-* HTML/CSS/JavaScript version of the PDE
-    * If we move to a Language Server implementation, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors. [Theia](https://theia-ide.org/) seems like a good starting point.
+* ~~HTML/CSS/JavaScript version of the PDE~~
+    * ~~If we move to a Language Server implementation, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors. [Theia](https://theia-ide.org/) seems like a good starting point.~~
 
 * Sketchbook sync to Box or S3 or Dropbox or…
 
@@ -149,7 +149,6 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 * Create paid app store versions of Processing to support the Foundation
     * Build a nice version of the software that's available from the Mac App Store or Windows Store. Using these releases would be optional, but provide a subscription-based way for people to support the project.
-    * [Multiple](https://codea.io/) [projects](http://omz-software.com/pythonista/) have released paid, closed-source software that use our API and approach (even to the point of copying our documentation), received significant recognition and revenue for it, and also failed to attribute where it all came from. It'd be nice to at least have a venue for paid support of the project outside of asking for donations.
     * This would automate update handling too, which isn't fun at the moment.
     * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
 
@@ -157,8 +156,6 @@ Some of these items have been started, or are covered in more detail on the [Pro
 
 
 ## Goodbye Java?
-
-Sun has never been supportive of our project in spite of the large number of users we bring to the platform. And they've never made up their mind about how much they do/do not care about Java on the desktop. In recent years, it's been even more frustrating watching Oracle make a mess of Java in general. 
 
 Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (e.g. working with a lot of data) or mature (e.g. working with threads, etc) as Java in many places. Python is terrific, but there aren't a lot of readily available pieces in place for doing interactive graphics (i.e. a well-supported, complete OpenGL implementation). When we started in 2001, Java was the best of both worlds (well sorta) because we had decent performance (a lot better than JS or ActionScript) and could easily distribute over the web (with applets). 
 
@@ -173,9 +170,9 @@ A few approaches, sometimes with pros and cons:
 * Porting the entire library to Python
     * The [Jython implementation](https://py.processing.org/) is great, but it'd be awesome to have available NumPy and all those other things that make Python wonderful.
 
-* Implement things on Apple's Swift
-    * Excellent performance, works on iOS, macOS, watchOS tvOS… but Apple's rules are [antithetical](https://benfry.com/writing/archives/608/) to many of our core values. App store approval is a gateway to distribution, everyone must use Xcode, etc.
-    * I've made [some progress](https://twitter.com/ben_fry/status/1233775154523770882) on this, and there's also been a Google Summer of Code project that looked at it, but nothing formal or finished yet. 
+* Kotlin
+    * Full backwards compatibility 
+    * After full transition supports exporting sketches to web again through WASM
 
 * Rust seems excellent
     * Provides C/C++ level performance without… making everyone learn C++.
