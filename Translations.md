@@ -11,8 +11,8 @@ If you'd like to help the community by adding a new language or improving an exi
 
 2. If you're not comfortable with building from source, look for the `languages` folder inside the Processing download. 
 
-    * On Windows and Linux, this is inside `lib/languages`
-    * On macOS, this is inside `Processing.app/Contents/Java/lib/languages`. (You'll need to right-click Processing.app and select “Show Package Contents”)
+    * On Windows and Linux, this is inside `app/resources/lib/languages`
+    * On macOS, this is inside `Processing.app/app/resources/lib/languages`. (You'll need to right-click Processing.app and select “Show Package Contents”)
 
     Then modify the `.properties` file from inside that folder, and edit away. (First make a backup!) You'll need to restart Processing to see the changes. 
 
