@@ -36,8 +36,7 @@ We've done a lot of work to make it easier to build Processing for yourself. To 
 Nobody's perfect, and that goes for this release too. We've done our best to spot and address any regressions and new bugs, but there are still a few that couldn't be addressed in time for this release. Here are some issues we're aware of in 4.4.0. Many of them have been patched already and will be gone in 4.4.1.
 
 * The Movie Maker tool is missing.
-* The title is not legible when the window is out of focus on macOS.
-* On Windows, when changing theme, the title bar color doesn't update until restart.
+* On Windows, when changing theme, the title bar color doesn't update until opening a new sketch.
 * Because the title bar is the same as the theme color, it can be unclear where to click and drag the window.
 * JavaFX throws an error on macOS (arm).
 * The splash screen doesn't fade in completely on some configurations.
