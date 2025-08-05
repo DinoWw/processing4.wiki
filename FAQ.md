@@ -74,7 +74,7 @@ Processing also relies on (and is indebted to) other open projects, namely:
 * a fork of [appbundler](https://github.com/TheInfiniteKind/appbundler) which itself is a fork of Oracle's Java Application Bundler
 * …and probably a few others, let us know if we're missing something.
 
-## Is there a Command Line Interface for Processing?
+## Is there a Command Line Interface (CLI) to run Processing commands?
 There is a Processing command-line interface (CLI) that can compile and run sketches. To see a list of available options, run `./Processing --help` on the Processing executable inside the application bundle. For example, on macOS, the executable is located at Processing.app/Contents/MacOS/Processing.
 
 ## Do I have to cite Processing? Do I have to share my code? Can I distribute my sketches?
