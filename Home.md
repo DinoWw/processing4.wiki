@@ -8,6 +8,7 @@
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
 - **[[Supported Platforms|Supported-Platforms]]**
 - **[[Preferences|Preferences]]**: A (very) partial list of some things that can be configured
+- **[[Keybindings|Keybindings]]**: Modifying keybindings of the Processing Editor
 - **[[Themes|Themes]]**: Processing 4 has a new set of colors and overall design
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
 - **[[Exorcising AWT|Exorcising-AWT]]**: Disconnecting Java AWT (Abstract Window Toolkit)
