@@ -12,6 +12,7 @@
 - **[[Themes|Themes]]**: Processing 4 has a new set of colors and overall design
 - **[[Exporting Applications|Exporting-Applications]]**: Application export and present mode
 - **[[Exorcising AWT|Exorcising-AWT]]**: Disconnecting Java AWT (Abstract Window Toolkit)
+- For more please take a look at the sidebar on the right
 
 ## Contributions
 
