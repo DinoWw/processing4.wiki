@@ -9,6 +9,8 @@ With Processing 4.1 (late November 2022), a “Download Offline Reference” it
 
 If you have that `reference.zip` file, you can also manually copy it to another sketchbook. Put `reference.zip` in the root of your sketchbook and restart Processing so that it picks up the new file. For instance, in a class situation, you might put the file on a shared server and tell people where to find it.
 
+With Processing 4.4.5 we build and distribute the reference with every release and we modified the editor to download the appropriate reference for the current version.
+
 
 ## Size of the downloaded file
 
