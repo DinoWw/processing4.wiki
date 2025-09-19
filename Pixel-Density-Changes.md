@@ -11,7 +11,7 @@ If your sketch behaves incorrectly on a high-DPI display, you have two main opti
 * Set `pixelDensity(1)` in `setup()` to keep the old behavior everywhere.
 * Or, adapt your code to the screen’s density by using `displayDensity()`, so pixel operations scale consistently.
 
-## Possible fix
+## Proposed change: logical coordinates by default
 
 We are considering a change in [PR #1145](https://github.com/processing/processing4/pull/1145) that would make `get()`, `set()`, and similar functions always use **logical sketch coordinates**. In practice, this means that if your sketch is `400x400`, those functions would always treat it as a 400×400 grid, even on a high-DPI screen where the backing buffer might actually be 800×800 physical pixels. Processing would handle the scaling behind the scenes. However but this could introduce unexpected side effects, and some users may still want the ability to access physical pixels, so the change has not been implemented yet.
 
