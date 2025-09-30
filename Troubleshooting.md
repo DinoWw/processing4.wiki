@@ -106,6 +106,18 @@ Also note that Processing releases for Windows are done inside a Virtual Machine
 
 # Common Problems
 
+### My sketch has the wrong scale in newer versions of Processing (or when exporting a PDF/SVG)
+
+Since Processing 4.4.3, sketches automatically use `pixelDensity(2)` on Retina/HiDPI screens. This makes graphics look sharper, but it also means that sketches that use `get()`, `set()`, or export to PDF/SVG may not look the same as they did in earlier versions of Processing. If your sketch behaves incorrectly on a high-DPI display, try setting `pixelDensity(1)` in `setup()` to keep the old behavior everywhere OR adapt your code to the screen’s density by using `displayDensity()`, so pixel operations scale consistently. Read more about [Pixel Density Changes](https://github.com/processing/processing4/wiki/Pixel-Density-Changes).
+
+### RuntimeException: background image must be the same size as your application
+
+See above or read [Pixel Density Changes](https://github.com/processing/processing4/wiki/Pixel-Density-Changes).
+
+### mask() can only be used with an image that's the same size.
+
+See above or read [Pixel Density Changes](https://github.com/processing/processing4/wiki/Pixel-Density-Changes).
+
 ### Out Of Memory Errors (java.lang.OutOfMemoryError)
 
 If you get an `OutOfMemoryError` while running your program, use the Preferences window to increase the amount of available memory. Check the box next to "Increase maximum available memory" and enter an amount.
