@@ -3,6 +3,10 @@
 
 Running sketches in the Processing IDE is cool, but running them in the command-line is even cooler! Running in the command-line means you can automate your sketches, run them without opening the IDE, run sketches on embedded devices, or have sketches run on boot... all super useful!
 
+## Changes in Processing 4
+
+TBD
+
 ## Getting Started
 
 ### 
