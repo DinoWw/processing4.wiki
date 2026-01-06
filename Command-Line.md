@@ -1,5 +1,5 @@
->[!NOTE]
-> This page is a work in progress. For command line usage in Processing 3 and earlier versions, see [this wiki page](https://github.com/processing/processing/wiki/Command-Line).
+>[!WARNING]
+> This page is for Processing 4. For command line usage in Processing 3 and earlier versions, see [this wiki page](https://github.com/processing/processing/wiki/Command-Line).
 
 Running sketches in the Processing IDE is cool, but running them in the command-line is even cooler! Running in the command-line means you can automate your sketches, run them without opening the IDE, run sketches on embedded devices, or have sketches run on boot... all super useful!
 
